@@ -1,0 +1,621 @@
+{
+ "checked": "2026-12-01",
+ "states": {
+  "Andaman and Nicobar": [
+   {
+    "type": "sdma",
+    "title": "Directorate of Disaster Management, Andaman and Nicobar Administration",
+    "url": "https://ddm.andamannicobar.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Port Blair",
+    "url": "https://mausam.imd.gov.in/portblair/",
+    "verified": true
+   }
+  ],
+  "Andhra Pradesh": [
+   {
+    "type": "sdma",
+    "title": "Andhra Pradesh State Disaster Management Authority",
+    "url": "https://apsdma.ap.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Amaravati",
+    "url": "https://mausam.imd.gov.in/amaravati/",
+    "verified": true
+   },
+   {
+    "type": "heat",
+    "title": "Andhra Pradesh Heat Wave Action Plan 2026",
+    "url": "https://apsdma.ap.gov.in/files/7ccefae73384591bbf862fb9697c31b0.pdf",
+    "verified": true
+   }
+  ],
+  "Arunachal Pradesh": [
+   {
+    "type": "sdma",
+    "title": "State Disaster Management Authority, Arunachal Pradesh",
+    "url": "https://sdma-arunachal.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Itanagar",
+    "url": "https://mausam.imd.gov.in/itanagar/",
+    "verified": true
+   }
+  ],
+  "Assam": [
+   {
+    "type": "sdma",
+    "title": "Assam State Disaster Management Authority",
+    "url": "https://asdma.assam.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Regional Meteorological Centre Guwahati",
+    "url": "https://mausam.imd.gov.in/guwahati/",
+    "verified": true
+   },
+   {
+    "type": "flood",
+    "title": "Water Resources Department, Assam",
+    "url": "https://waterresources.assam.gov.in/",
+    "verified": true
+   }
+  ],
+  "Bihar": [
+   {
+    "type": "sdma",
+    "title": "Bihar State Disaster Management Authority",
+    "url": "https://bsdma.bihar.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Patna",
+    "url": "https://mausam.imd.gov.in/patna/",
+    "verified": true
+   },
+   {
+    "type": "heat",
+    "title": "Bihar Heat Wave Action Plan 2024-25",
+    "url": "https://betastate.bihar.gov.in/file_2/FileUpload/2026/Mar/23-Mar-2026/12/DyPage/187612c0-7f6d-4818-85fc-f8baa0831b40.pdf",
+    "verified": true
+   }
+  ],
+  "Chandigarh": [
+   {
+    "type": "sdma",
+    "title": "Disaster Management, Chandigarh Administration",
+    "url": "https://chandigarhdistrict.nic.in/departments/disaster-management/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Chandigarh",
+    "url": "https://mausam.imd.gov.in/chandigarh/",
+    "verified": true
+   }
+  ],
+  "Chhattisgarh": [
+   {
+    "type": "sdma",
+    "title": "Revenue and Disaster Management Department, Chhattisgarh",
+    "url": "https://revenue.cg.nic.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Raipur",
+    "url": "https://mausam.imd.gov.in/raipur/",
+    "verified": true
+   }
+  ],
+  "Dadra and Nagar Haveli": [
+   {
+    "type": "sdma",
+    "title": "State Disaster Management Authority, UT of Dadra and Nagar Haveli and Daman and Diu",
+    "url": "https://ddd.gov.in/state-disaster-management-authority/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Ahmedabad",
+    "url": "https://mausam.imd.gov.in/ahmedabad/",
+    "verified": true
+   }
+  ],
+  "Daman and Diu": [
+   {
+    "type": "sdma",
+    "title": "State Disaster Management Authority, UT of Dadra and Nagar Haveli and Daman and Diu",
+    "url": "https://ddd.gov.in/state-disaster-management-authority/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Ahmedabad",
+    "url": "https://mausam.imd.gov.in/ahmedabad/",
+    "verified": true
+   }
+  ],
+  "Delhi": [
+   {
+    "type": "sdma",
+    "title": "Delhi Disaster Management Authority",
+    "url": "https://ddma.delhi.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Regional Meteorological Centre New Delhi",
+    "url": "https://mausam.imd.gov.in/newdelhi/",
+    "verified": true
+   },
+   {
+    "type": "heat",
+    "title": "Delhi Heat Action Plan 2025 (DDMA)",
+    "url": "https://ddma.delhi.gov.in/sites/default/files/ddma/generic_multiple_files/hap_delhi_21.4.25_3.pdf",
+    "verified": true
+   }
+  ],
+  "Goa": [
+   {
+    "type": "sdma",
+    "title": "Goa State Disaster Management Authority",
+    "url": "https://sdma.goa.gov.in/",
+    "verified": false
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Goa",
+    "url": "https://mausam.imd.gov.in/goa/",
+    "verified": true
+   }
+  ],
+  "Gujarat": [
+   {
+    "type": "sdma",
+    "title": "Gujarat State Disaster Management Authority",
+    "url": "https://gsdma.org/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Ahmedabad",
+    "url": "https://mausam.imd.gov.in/ahmedabad/",
+    "verified": true
+   },
+   {
+    "type": "heat",
+    "title": "Gujarat State Heatwave Action Plan 2020-21 (GSDMA)",
+    "url": "https://gsdma.org/uploads/Assets/other/gujaratstateheatwaveactionplan2020-2104252020024137455.pdf",
+    "verified": true
+   }
+  ],
+  "Haryana": [
+   {
+    "type": "sdma",
+    "title": "Revenue and Disaster Management Department, Haryana",
+    "url": "https://revenueharyana.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Chandigarh",
+    "url": "https://mausam.imd.gov.in/chandigarh/",
+    "verified": true
+   },
+   {
+    "type": "heat",
+    "title": "Haryana Heat Wave Action Plan 2019",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2020/10/2020101187.pdf",
+    "verified": true
+   }
+  ],
+  "Himachal Pradesh": [
+   {
+    "type": "sdma",
+    "title": "Himachal Pradesh State Disaster Management Authority",
+    "url": "https://hpsdma.hp.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Shimla",
+    "url": "https://mausam.imd.gov.in/shimla/",
+    "verified": true
+   }
+  ],
+  "Jammu and Kashmir": [
+   {
+    "type": "sdma",
+    "title": "Jammu and Kashmir State Disaster Management Authority",
+    "url": "https://jksdma.jk.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Srinagar",
+    "url": "https://mausam.imd.gov.in/srinagar/",
+    "verified": true
+   }
+  ],
+  "Jharkhand": [
+   {
+    "type": "sdma",
+    "title": "Disaster Management Department, Jharkhand",
+    "url": "https://disaster.jharkhand.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Ranchi",
+    "url": "https://mausam.imd.gov.in/ranchi/",
+    "verified": true
+   }
+  ],
+  "Karnataka": [
+   {
+    "type": "sdma",
+    "title": "Karnataka State Disaster Management Authority",
+    "url": "https://ksdma.karnataka.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Bengaluru",
+    "url": "https://mausam.imd.gov.in/bengaluru/",
+    "verified": true
+   },
+   {
+    "type": "heat",
+    "title": "Karnataka Heat Wave Action Plan 2023 (KSDMA)",
+    "url": "https://ksdma.karnataka.gov.in/storage/pdf-files/Heatwaveactionplan2023%28r%29.pdf",
+    "verified": true
+   }
+  ],
+  "Kerala": [
+   {
+    "type": "sdma",
+    "title": "Kerala State Disaster Management Authority",
+    "url": "https://sdma.kerala.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Thiruvananthapuram",
+    "url": "https://mausam.imd.gov.in/thiruvananthapuram/",
+    "verified": true
+   },
+   {
+    "type": "heat",
+    "title": "Kerala Heat Action Plan and local HAP guidelines (KSDMA)",
+    "url": "https://sdma.kerala.gov.in/heat-actions/",
+    "verified": true
+   }
+  ],
+  "Ladakh": [
+   {
+    "type": "sdma",
+    "title": "Ladakh Disaster Management Authority",
+    "url": "https://ldma.ladakh.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Leh",
+    "url": "https://mausam.imd.gov.in/leh/",
+    "verified": true
+   }
+  ],
+  "Lakshadweep": [
+   {
+    "type": "sdma",
+    "title": "Disaster Management, Lakshadweep Administration",
+    "url": "https://lakshadweep.gov.in/disaster-management/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Thiruvananthapuram",
+    "url": "https://mausam.imd.gov.in/thiruvananthapuram/",
+    "verified": true
+   }
+  ],
+  "Madhya Pradesh": [
+   {
+    "type": "sdma",
+    "title": "Madhya Pradesh State Disaster Management Authority",
+    "url": "https://mpsdma.mp.gov.in/",
+    "verified": false
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Bhopal",
+    "url": "https://mausam.imd.gov.in/bhopal/",
+    "verified": true
+   }
+  ],
+  "Maharashtra": [
+   {
+    "type": "sdma",
+    "title": "Maharashtra State Disaster Management Authority",
+    "url": "https://sdma.maharashtra.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Regional Meteorological Centre Mumbai",
+    "url": "https://mausam.imd.gov.in/mumbai/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Regional Meteorological Centre Nagpur (Vidarbha)",
+    "url": "https://mausam.imd.gov.in/nagpur/",
+    "verified": true
+   }
+  ],
+  "Manipur": [
+   {
+    "type": "sdma",
+    "title": "Manipur State Disaster Management Authority",
+    "url": "https://msdma.mn.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Imphal",
+    "url": "https://mausam.imd.gov.in/imphal/",
+    "verified": true
+   }
+  ],
+  "Meghalaya": [
+   {
+    "type": "sdma",
+    "title": "Revenue and Disaster Management Department, Meghalaya",
+    "url": "https://megrevenuedm.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Shillong",
+    "url": "https://mausam.imd.gov.in/shillong/",
+    "verified": true
+   }
+  ],
+  "Mizoram": [
+   {
+    "type": "sdma",
+    "title": "Department of Disaster Management and Rehabilitation, Mizoram",
+    "url": "https://dmr.mizoram.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Aizawl",
+    "url": "https://mausam.imd.gov.in/aizawl/",
+    "verified": true
+   }
+  ],
+  "Nagaland": [
+   {
+    "type": "sdma",
+    "title": "Nagaland State Disaster Management Authority",
+    "url": "https://nsdma.nagaland.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Kohima",
+    "url": "https://mausam.imd.gov.in/kohima/",
+    "verified": true
+   }
+  ],
+  "Odisha": [
+   {
+    "type": "sdma",
+    "title": "Odisha State Disaster Management Authority",
+    "url": "https://www.osdma.org/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Bhubaneswar",
+    "url": "https://mausam.imd.gov.in/bhubaneswar/",
+    "verified": true
+   },
+   {
+    "type": "heat",
+    "title": "Odisha Heat Action Plan 2020 (OSDMA)",
+    "url": "https://www.osdma.org/wp-content/uploads/2020/03/Heat-action-plan-Book-2020.pdf",
+    "verified": true
+   },
+   {
+    "type": "eoc",
+    "title": "Special Relief Commissioner, Odisha",
+    "url": "https://srcodisha.nic.in/",
+    "verified": true
+   },
+   {
+    "type": "flood",
+    "title": "Department of Water Resources, Odisha",
+    "url": "https://dowr.odisha.gov.in/",
+    "verified": true
+   }
+  ],
+  "Puducherry": [
+   {
+    "type": "sdma",
+    "title": "Puducherry State Disaster Management Authority",
+    "url": "https://psdma.py.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Regional Meteorological Centre Chennai",
+    "url": "https://mausam.imd.gov.in/chennai/",
+    "verified": true
+   }
+  ],
+  "Punjab": [
+   {
+    "type": "sdma",
+    "title": "Punjab State Disaster Management Authority",
+    "url": "https://psdma.punjab.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Chandigarh",
+    "url": "https://mausam.imd.gov.in/chandigarh/",
+    "verified": true
+   }
+  ],
+  "Rajasthan": [
+   {
+    "type": "sdma",
+    "title": "Disaster Management and Relief Department, Rajasthan",
+    "url": "https://dmrelief.rajasthan.gov.in/content/raj/dmr/en/home.html",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Jaipur",
+    "url": "https://mausam.imd.gov.in/jaipur/",
+    "verified": true
+   },
+   {
+    "type": "heat",
+    "title": "Rajasthan Heat Wave Action Plan 2024",
+    "url": "https://dmrelief.rajasthan.gov.in/content/dam/dmr/files/documents/ACTION_PLAN_2024_30052024.pdf",
+    "verified": true
+   }
+  ],
+  "Sikkim": [
+   {
+    "type": "sdma",
+    "title": "Sikkim State Disaster Management Authority",
+    "url": "http://ssdma.nic.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Gangtok",
+    "url": "https://mausam.imd.gov.in/gangtok/",
+    "verified": true
+   }
+  ],
+  "Tamil Nadu": [
+   {
+    "type": "sdma",
+    "title": "Tamil Nadu State Disaster Management Authority",
+    "url": "http://tnsdma.tn.gov.in/pages/home",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Regional Meteorological Centre Chennai",
+    "url": "https://mausam.imd.gov.in/chennai/",
+    "verified": true
+   }
+  ],
+  "Telangana": [
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Hyderabad",
+    "url": "https://mausam.imd.gov.in/hyderabad/",
+    "verified": true
+   },
+   {
+    "type": "heat",
+    "title": "Telangana Heatwave Action Plan 2026",
+    "url": "https://tgdps.telangana.gov.in/Heatwave-Action-Plan-2026_updated.pdf",
+    "verified": true
+   }
+  ],
+  "Tripura": [
+   {
+    "type": "sdma",
+    "title": "Tripura Disaster Management Authority",
+    "url": "https://tdma.tripura.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Agartala",
+    "url": "https://mausam.imd.gov.in/agartala/",
+    "verified": true
+   }
+  ],
+  "Uttar Pradesh": [
+   {
+    "type": "sdma",
+    "title": "Uttar Pradesh State Disaster Management Authority",
+    "url": "https://sdma.up.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Lucknow",
+    "url": "https://mausam.imd.gov.in/lucknow/",
+    "verified": true
+   },
+   {
+    "type": "heat",
+    "title": "Uttar Pradesh State Heat Wave Action Plan 2025",
+    "url": "https://upsdma.up.nic.in/2025/STATE-HEAT-WAVE-ACTION-PLAN-2025.pdf",
+    "verified": true
+   }
+  ],
+  "Uttarakhand": [
+   {
+    "type": "sdma",
+    "title": "Uttarakhand State Disaster Management Authority",
+    "url": "https://usdma.uk.gov.in/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Dehradun",
+    "url": "https://mausam.imd.gov.in/dehradun/",
+    "verified": true
+   }
+  ],
+  "West Bengal": [
+   {
+    "type": "sdma",
+    "title": "Disaster Management and Civil Defence Department, West Bengal",
+    "url": "https://wbdmd.gov.in/",
+    "verified": false
+   },
+   {
+    "type": "imd",
+    "title": "IMD Regional Meteorological Centre Kolkata",
+    "url": "https://mausam.imd.gov.in/kolkata/",
+    "verified": true
+   }
+  ],
+  "Dadra and Nagar Haveli and Daman and Diu": [
+   {
+    "type": "sdma",
+    "title": "State Disaster Management Authority, UT of Dadra and Nagar Haveli and Daman and Diu",
+    "url": "https://ddd.gov.in/state-disaster-management-authority/",
+    "verified": true
+   },
+   {
+    "type": "imd",
+    "title": "IMD Meteorological Centre Ahmedabad",
+    "url": "https://mausam.imd.gov.in/ahmedabad/",
+    "verified": true
+   }
+  ]
+ }
+}

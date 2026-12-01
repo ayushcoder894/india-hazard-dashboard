@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Ccircle cx=%278%27 cy=%278%27 r=%277%27 fill=%27%23d32f2f%27/%3E%3C/svg%3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>India Hazard Dashboard (prototype)</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#0f5c8c">
+  <link rel="stylesheet" href="lib/leaflet.css">
+  <link rel="stylesheet" href="style.css?v=20261201055141">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-title" data-i18n="title">India Hazard Dashboard</span>
+      <span class="badge" data-i18n="badge">Prototype · indicative data</span>
+    </div>
+    <div class="search-wrap">
+      <input id="search" type="search" data-i18n-ph="search" placeholder="Search a state, district or tehsil / block…" autocomplete="off" aria-label="Search a state, district or sub-district">
+      <ul id="search-results" class="search-results" role="listbox" hidden></ul>
+    </div>
+    <div class="actions">
+      <label class="btn" for="upload" title="Upload a GeoJSON file or a zipped shapefile (.zip)" data-i18n="upload">Upload boundary</label>
+      <input id="upload" type="file" accept=".geojson,.json,.zip" hidden>
+      <a class="btn btn-ghost" href="sources.html" target="_blank" rel="noopener" data-i18n="sources">Data sources &amp; method</a>
+      <button type="button" class="btn btn-ghost" id="lang-btn" title="Switch language / भाषा बदलें">हिंदी</button>
+    </div>
+  </header>
+
+  <div class="tabs-row">
+    <nav class="hazard-tabs" id="hazard-tabs" aria-label="Hazard layer"></nav>
+    <div class="mode-toggle" id="mode-toggle" role="group" aria-label="What the map shows" hidden>
+      <span class="mode-label" data-i18n="mode_label">Map shows</span>
+      <button type="button" data-mode="level" aria-pressed="true" data-i18n="mode_level">Level</button>
+      <button type="button" data-mode="chance" aria-pressed="false" data-i18n="mode_chance">Chance</button>
+    </div>
+  </div>
+
+  <main class="layout">
+    <section class="map-wrap">
+      <div id="map" aria-label="Map of India"></div>
+      <div class="map-overlays">
+        <div class="legend" id="legend"></div>
+        <details class="layer-toggles" id="layers-box" open>
+          <summary data-i18n="layers">Map layers</summary>
+          <label><input type="checkbox" id="t-fprob"> <span data-i18n="t_fprob">Flood probability (AI model, 1 km)</span></label>
+          <div id="fprob-legend" class="imd-legend" hidden></div>
+          <label><input type="checkbox" id="t-seis"> <span data-i18n="t_seis">Seismic zones (BIS IS 1893)</span></label>
+          <div id="seis-legend" class="imd-legend" hidden>
+            <span><i style="background:#7cb342"></i>II</span><span><i style="background:#fdd835"></i>III</span>
+            <span><i style="background:#fb8c00"></i>IV</span><span><i style="background:#d32f2f"></i>V</span>
+          </div>
+          <label><input type="checkbox" id="t-pilot"> <span data-i18n="t_pilot">Building-level pilot – Delhi</span></label>
+          <label><input type="checkbox" id="t-alerts"> <span data-i18n="t_alerts">Active SACHET alerts</span></label>
+          <div id="alerts-legend" class="imd-legend" hidden></div>
+          <label><input type="checkbox" id="t-imd"> <span data-i18n="t_imd">IMD live district warnings (today)</span></label>
+          <div id="imd-legend" class="imd-legend" hidden>
+            <span><i style="background:#2e7d32"></i>No warning</span><span><i style="background:#fdd835"></i>Watch</span>
+            <span><i style="background:#fb8c00"></i>Alert</span><span><i style="background:#d32f2f"></i>Warning</span>
+          </div>
+          <label><input type="checkbox" id="t-osm"> <span data-i18n="t_osm">Street map background</span></label>
+        </details>
+      </div>
+    </section>
+
+    <aside class="panel" id="panel" aria-live="polite">
+      <div id="panel-body"></div>
+    </aside>
+  </main>
+
+  <script src="lib/leaflet.js"></script>
+  <script src="lib/turf.min.js"></script>
+  <script src="lib/shp.js"></script>
+  <script src="i18n.js?v=20261201055141"></script>
+  <script src="config.js?v=20261201055141"></script>
+  <script src="app.js?v=20261201055141"></script>
+</body>
+</html>

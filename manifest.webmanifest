@@ -1,0 +1,16 @@
+{
+  "name": "India Hazard Dashboard",
+  "short_name": "Hazards",
+  "description": "District and sub-district hazard levels, flood probability, advisories and alerts for India.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f9",
+  "theme_color": "#0f5c8c",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f5c8c'/%3E%3Ccircle cx='32' cy='32' r='18' fill='%23d32f2f'/%3E%3Ccircle cx='32' cy='32' r='8' fill='%23fdd835'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

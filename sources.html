@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Ccircle cx=%278%27 cy=%278%27 r=%277%27 fill=%27%23d32f2f%27/%3E%3C/svg%3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data sources &amp; method – India Hazard Dashboard</title>
+  <link rel="stylesheet" href="style.css?v=20261201055141">
+  <style>
+    body { display: block; background: var(--bg); }
+    .doc { max-width: 900px; margin: 0 auto; padding: 28px 22px 60px; line-height: 1.55; font-size: 15px; }
+    .doc h1 { font-size: 26px; margin: 0 0 4px; }
+    .doc h2 { font-size: 19px; margin: 32px 0 8px; }
+    .doc table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 8px; font-size: 13.5px; }
+    .doc th, .doc td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+    .doc th { background: #f1f3f5; font-weight: 600; }
+    .doc a { color: var(--accent); }
+    .doc .warn { background: #fff8e6; border: 1px solid #ffe0a3; border-radius: 8px; padding: 10px 14px; }
+    .doc code { background: #eef1f4; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+  </style>
+</head>
+<body>
+<div class="doc">
+  <p><a href="index.html">← Back to the map</a></p>
+  <h1>Data sources &amp; method</h1>
+  <p class="sub">India Hazard Dashboard – prototype built for SEEDS · data compiled 1 December 2026</p>
+
+  <p class="warn"><b>Prototype – indicative only.</b> Hazard levels combine official sources from different years and
+  different district boundaries. They are suitable for exploring and prioritising, not for official
+  declarations, engineering design or insurance. Always follow the latest IMD / NDMA / state advisories.</p>
+
+  <h2>Base map</h2>
+  <table>
+    <tr><th>Layer</th><th>Source</th><th>Notes</th></tr>
+    <tr><td>District boundaries (780)</td><td>Survey of India, Administrative Boundary Database (2025 edition, 1:50,000), used under the National Geospatial Guidelines 2021</td>
+      <td>India's official boundaries, current districts. 28 unnamed slivers along state borders (45 km² in total) are merged into the neighbouring district. Official lists published before recent district splits (cyclone 2023, landslide 2023, drought 2009, heat 2026, CWC flood) were matched to the earlier 2019 districts (DataMeet, MIT licence) and carried over: a district carved out of a listed one takes its parent's entry. Old 2019 names remain searchable.</td></tr>
+    <tr><td>Sub-districts (6,668 tehsils / taluks / blocks / mandals)</td><td>Survey of India, Administrative Boundary Database (2025 edition, 1:50,000), used under the National Geospatial Guidelines 2021</td>
+      <td>Shown when zoomed in and searchable. Each sub-district gets its own seismic zone and, where the CWC sub-district table has it (3,061 of 6,668), its own flood-affected share; the other hazards use the district's level. Development blocks and tehsils follow each state's own system (the "type" field).</td></tr>
+    <tr><td>Population</td><td>Census of India 2011 district totals (<a href="https://huggingface.co/datasets/indiaset/census-2011">indiaset/census-2011</a>, CC BY 4.0) on <a href="https://github.com/datameet/maps">DataMeet Census 2011 district boundaries</a></td>
+      <td>Re-allocated from the 640 Census 2011 districts to the 780 current districts in proportion to area (national total 1.206 bn; Census: 1.211 bn). The panels show the WorldPop 2025 estimate first.</td></tr>
+  </table>
+
+  <h2>Hazard layers and how levels are set</h2>
+  <table>
+    <tr><th>Hazard</th><th>Source</th><th>Level rule</th></tr>
+    <tr><td>Earthquake</td><td>BIS IS 1893 seismic zones (Zones II–V), from the NDEM / NRSC (ISRO) GeoServer layer <code>indiaseismiczones50dsc2018</code></td>
+      <td>Zone II = Low, III = Medium, IV = High, V = Severe. A district takes the highest zone covering at least 10% of its area. BIS issued a 2025 revision with a new Zone VI; reports say it was withdrawn in March 2026, so the long-standing zones are used.</td></tr>
+    <tr><td>Flood</td><td>Central Water Commission (2024), <a href="https://cwc.gov.in/sites/default/files/final-faa-website.pdf"><i>Assessment of Area Affected due to Floods in India, 1986–2022 (Part II)</i></a></td>
+      <td>Share of district area flood-affected. ≥50% = Severe and ≥15% = High (CWC's own reporting thresholds, Annexures III–IV); 5–15% = Medium; below 5% = Low. Values for districts under 15% are summed from the sub-district table; districts not listed are below 15%.</td></tr>
+    <tr><td>Cyclone</td><td>IMD (2023), <a href="https://rsmcnewdelhi.imd.gov.in/download.php?path=uploads/climatology/hazard.pdf"><i>Cyclone Hazard Prone Districts of India</i></a>, Tables 1.1–1.2</td>
+      <td>P1 very highly prone = Severe, P2 = High, P3 = Medium, P4 = Low. Only 100 coastal / near-coastal districts are classified; others are shown as not prone.</td></tr>
+    <tr><td>Drought</td><td><b>Official list:</b> Government of India, <i>Manual for Drought Management</i> (NIDM / Ministry of Agriculture, 2009), Table 7 – districts chronically affected by drought. The list uses 1970s–80s district names; districts later carved out of a listed district are included (using a 1951–2024 district lineage table).<br>
+      <b>Supporting:</b> IMD Pune, <a href="https://imdpune.gov.in/hazardatlas/">Climate Hazards &amp; Vulnerability Atlas</a> – drought vulnerability index (0–1)</td>
+      <td>On the official list = High; on the list and IMD index in the top 25% = Severe. Not on the list: IMD index in the top 10% = High, top 50% = Medium, rest = Low. 186 present-day districts descend from listed districts.</td></tr>
+    <tr><td>Heatwave</td><td><b>Official list:</b> Ministry of Health &amp; Family Welfare (NCDC), letter of 10 July 2026, Annexure II – top 100 vulnerable districts for heat stroke cases and deaths (2025, 2026). Transcribed by hand from the scanned PDF; a few unreadable entries were left out; districts created after 2019 are mapped to their parent district.<br>
+      <b>Supporting:</b> IMD Pune atlas – number of heat wave days</td>
+      <td>On the official list = High; on the list and a heat score in the top 25% = Severe. Not on the list: heat score in the top 10% = High, top 50% = Medium, rest = Low. The heat score averages the percentile ranks of two IMD measures: heat wave days in the IMD Pune atlas (which includes coastal heatwaves), and heatwave days per year by IMD's plains criteria from IMD gridded maximum temperature 1998–2022 (which covers the north-east but smooths desert extremes).</td></tr>
+    <tr><td>Landslide</td><td>NRSC / ISRO (2023), <a href="https://www.isro.gov.in/media_isro/pdf/LandslideAtlas_2023.pdf"><i>Landslide Atlas of India</i></a> – exposure ranking of 147 districts</td>
+      <td>Rank 1–25 = Severe, 26–75 = High, 76–147 = Medium. Districts outside the ranking are shown as not listed.</td></tr>
+    <tr><td>Overall</td><td>Combination of the six levels above</td>
+      <td>Severe = two or more severe hazards, or one severe plus two or more high · High = one severe or two or more high · Medium = one high or two or more medium · Low = the rest.</td></tr>
+  </table>
+
+
+
+  <h2>"How likely?" – historical probabilities</h2>
+  <table>
+    <tr><th>Hazard</th><th>Source</th><th>How it is calculated</th></tr>
+    <tr><td>Flood</td><td>AI model (see above)</td><td>Average modelled probability of significant flooding over a 25-year period, and the share of the area above 50%.</td></tr>
+    <tr><td>Cyclone</td><td>IMD RSMC New Delhi best-track data, 1982–2026 (409 systems)</td><td>Number of storms whose centre passed within 100 km while at cyclonic-storm strength (34 knots or more), and at severe-cyclonic-storm strength (48 knots or more), divided by the 45 years, turned into a chance per year (1 − e<sup>−rate</sup>). District and sub-district values are averaged over their area (a typical location).</td></tr>
+    <tr><td>Earthquake</td><td>USGS ComCat earthquake catalogue (magnitude 4.5+, 1900–2026)</td><td>Number of magnitude 5.0+ earthquakes within 100 km during 1964–2026 (the period with a reasonably complete record), turned into a chance per year and averaged over the area. The largest earthquake within 100 km of any part of the area since 1900 is also shown.</td></tr>
+    <tr><td>Drought</td><td>IMD Pune 0.25° gridded daily rainfall, 1998–2022</td><td>Share of years whose June–September rainfall was at least 26% below that place's 1998–2022 average (IMD's moderate-drought threshold), and the share more than 50% below (severe). Where June–September brings less than half the year's rain (for example south-east Tamil Nadu, which depends on the October–December monsoon), the whole year is used. High-Himalaya cells (average ground above 3,000 m) are left out because the rainfall grid has very few stations there; the islands are outside the grid.</td></tr>
+    <tr><td>Heatwave</td><td>IMD Pune 1° gridded daily maximum temperature, 1998–2022</td><td>Share of years with at least one heatwave by IMD's plains criteria on 2 or more consecutive days: maximum temperature 40 °C or more and at least 4.5 °C above the normal for that day, or 45 °C or more. Also the average number of heatwave days per year. IMD's separate hill (30 °C) and coastal (37 °C) rules are not applied, because a 1° cell mixes valleys, mountains and coast; hill-station and coastal heatwaves are therefore under-counted.</td></tr>
+  </table>
+  <p class="sub">These are historical frequencies: they say how often something has happened, not when it will happen next. Earthquakes cannot be predicted; the seismic zone remains the official measure.</p>
+
+
+
+
+  <h2>Social vulnerability (Census 2011)</h2>
+  <p>Hazard is only half of risk: the same flood hurts more where people have fewer resources to prepare and recover.
+  The Social Vulnerability Index combines eight Census 2011 district indicators: illiteracy, share of Scheduled Castes and
+  Scheduled Tribes, households without electricity, without a toilet in the premises, living in dilapidated houses,
+  without any phone (which matters for early warnings), drawing drinking water from unsafe sources, and agricultural
+  labourers among workers. Each indicator is ranked across districts (0–100) and the index is the average rank; districts
+  are then split into five equal groups from Very low to Very high. Values are carried from the 640 Census 2011 districts
+  to the 780 current districts by population-weighted overlay.</p>
+  <p class="sub">The dashboard shows ranks rather than raw percentages, because the household-amenity counts in the source
+  table do not share a base with total households, while the ranking between districts is consistent. The table's income
+  columns repeat state-level values, so income is not used. The "Overall level × social vulnerability" ranking in the
+  priority list multiplies the overall hazard level by the index.</p>
+
+
+
+
+<!-- flood-model:start -->
+  <h2>Flood probability – AI / machine-learning model</h2>
+  <p>A gradient-boosting model (LightGBM) estimates, for every 1 km cell in India, the probability that the cell has
+  significant flood-affected area (at least 10% of the cell) in the NRSC / ISRO flood atlas for 1998–2022. In plain words:
+  <b>how likely this place is to be flooded in a 25-year period, judging by places with similar terrain, rivers and rainfall.</b></p>
+  <table>
+    <tr><th>Item</th><th>Detail</th></tr>
+    <tr><td>Learns from</td><td>NRSC / ISRO all-India flood-affected areas 1998–2022 (NDEM): 2,903,572 land cells, 7.8% flooded.</td></tr>
+    <tr><td>Inputs (21)</td><td>Terrain from open elevation data (height, slope, height above nearby low ground and above the nearest river); rivers from HydroSHEDS (distance, size, density); IMD gridded daily rainfall 1998–2022 (annual, monsoon, heaviest 1-day and 3-day rain, heavy-rain days); distance to the coast. Latitude and longitude are deliberately not used, so the model must learn from the landscape rather than memorise places.</td></tr>
+    <tr><td>How it was tested</td><td>India was cut into 2°×2° blocks split into 5 groups; each group was predicted by a model that never saw any cell from it (spatial cross-validation). <b>The map shows these held-out predictions</b>, so every value is an out-of-sample estimate.</td></tr>
+    <tr><td>Accuracy</td><td>AUC 0.9585 (1.0 = perfect, 0.5 = guessing; per group 0.9419–0.9686). Average precision 0.692 (random guessing would score 0.08). Probability error (Brier score) 0.0376, about half that of a no-skill guess (0.0723). The best single input alone (elevation) reaches AUC 0.878.</td></tr>
+    <tr><td>Independent check</td><td>Compared with the Central Water Commission's district figures (1986–2022), a source the model never saw: rank agreement (Spearman) 0.736 across 717 districts; it separates CWC's officially listed districts (more than 15% flood-affected, 153 districts) from the rest with AUC 0.946; 47 of the model's 50 highest districts are on CWC's list. The biggest misses are urban flooding (Mumbai) and the 2014 Kashmir valley flood (Srinagar), which satellite flood maps capture poorly.</td></tr>
+    <tr><td>Most important inputs</td><td><ul style="margin:0"><li>Elevation – 34%</li><li>Height above the lowest point within 5 km – 13%</li><li>Height above the nearest large river – 12%</li><li>Average annual rainfall (IMD) – 9%</li><li>Distance to the coast – 5%</li><li>Height above the lowest point within 25 km – 5%</li><li>Monsoon rainfall (IMD) – 3%</li><li>Distance to a large river – 3%</li></ul></td></tr>
+  </table>
+  <h3 style="font-size:15px;margin-top:16px">Calibration – does "60%" really mean 60%?</h3>
+  <table style="max-width:460px"><tr><th>Model says</th><th>Cells</th><th>Actually flooded</th></tr><tr><td>0.0-0.1</td><td>2,452,572</td><td>1%</td></tr><tr><td>0.1-0.2</td><td>104,183</td><td>15%</td></tr><tr><td>0.2-0.3</td><td>64,763</td><td>24%</td></tr><tr><td>0.3-0.4</td><td>39,120</td><td>35%</td></tr><tr><td>0.4-0.5</td><td>53,583</td><td>45%</td></tr><tr><td>0.5-0.6</td><td>52,044</td><td>55%</td></tr><tr><td>0.6-0.7</td><td>42,888</td><td>66%</td></tr><tr><td>0.7-0.8</td><td>53,586</td><td>75%</td></tr><tr><td>0.8-0.9</td><td>33,864</td><td>85%</td></tr><tr><td>0.9-1.0</td><td>6,969</td><td>92%</td></tr></table>
+  <h3 style="font-size:15px;margin-top:16px">Limits of the model</h3>
+  <ul>
+    <li>It learns from satellite-mapped riverine and coastal floods; flash floods, urban waterlogging and dam-break floods are under-represented.</li>
+    <li>It describes long-term susceptibility, not a forecast for the coming days. For current conditions follow IMD and CWC warnings.</li>
+    <li>Embankments and drainage works are not inputs, so protected areas can show a higher probability than their current risk.</li>
+    <li>It is a research prototype, not an official government product.</li>
+  </ul>
+<!-- flood-model:end -->
+
+  <h2>Alerts and advisories</h2>
+  <table>
+    <tr><th>Item</th><th>Source</th><th>Notes</th></tr>
+    <tr><td>Alert list and "Active SACHET alerts" layer</td><td><a href="https://sachet.ndma.gov.in/">NDMA SACHET</a> CAP feed</td><td>A snapshot saved when the data is refreshed (government feeds cannot be read directly by a web page). Each alert's CAP message is read for its event, severity, expiry and LGD district codes; codes are matched to districts through the Census 2011 table, and for districts created after 2011 the names in the alert's area description are used. Run <code>scripts/refresh_live.py</code> to update.</td></tr>
+    <tr><td>Live warning map</td><td>IMD district warnings (GeoServer WMS)</td><td>Loaded live from IMD when the layer is switched on.</td></tr>
+    <tr><td>5-day district warnings in the side panel</td><td>IMD district-wise warnings table (GeoServer WFS)</td><td>Each of our districts was linked once to IMD's warning districts by sampling points inside it. Run <code>scripts/imd_warnings.py</code> daily to refresh. Where one of our districts contains several IMD districts, the worst warning is shown.</td></tr>
+    <tr><td>State resources</td><td>State Disaster Management Authorities, IMD Meteorological Centres, state heat action plans</td><td>Official state links, each checked to load.</td></tr>
+    <tr><td>Advisory links</td><td>NDMA, IMD, NCDC pages</td><td>All links checked to work on 1 December 2026.</td></tr>
+  </table>
+
+  <h2>Download the data</h2>
+  <table>
+    <tr><th>File</th><th>What it contains</th></tr>
+    <tr><td><a href="data/downloads/districts_hazards.csv">districts_hazards.csv</a></td><td>One row per district: all six levels and their sources, flood / cyclone / earthquake / drought / heatwave probabilities, population 2025 and 2011. Opens in Excel.</td></tr>
+    <tr><td><a href="data/downloads/subdistricts_hazards.csv">subdistricts_hazards.csv</a></td><td>One row per Survey of India sub-district (6,668): seismic zone, CWC flood share, model and historical probabilities, population 2025.</td></tr>
+    <tr><td><a href="data/downloads/flood_probability_1km.tif">flood_probability_1km.tif</a></td><td>The AI flood probability map as a GeoTIFF (0.01°, values in percent, 255 = no data). Opens in QGIS or ArcGIS.</td></tr>
+    <tr><td><a href="data/downloads/districts.geojson">districts.geojson</a></td><td>Current district boundaries (Survey of India 2025, official India boundary) with levels, flood probability and population, for GIS.</td></tr>
+  </table>
+  <p class="sub">Please credit the original sources listed on this page (CWC, IMD, NRSC/ISRO, BIS, NDMA, Survey of India, Census of India, WorldPop, USGS, HydroSHEDS, DataMeet).</p>
+
+  <h2>Known limitations</h2>
+  <ul>
+    <li>The official drought list dates from the Irrigation Commission era (2009 manual); the heat list reflects heat stroke cases reported in 2025–26.</li>
+    <li>Sources use different years (2011 census, 1986–2022 floods, 2009 drought list, 2023 cyclone and landslide studies, 2025 boundaries).</li>
+    <li>Drought and heatwave indices measure vulnerability, not only hazard, so dense urban districts can rank high.</li>
+    <li>Yearly chances are historical frequencies (cyclone, earthquake, drought, heatwave) or a model estimate (flood), not forecasts; there is no landslide chance because no open landslide record was available.</li>
+    <li>Uploaded areas get their own seismic zones, flood chance and 2025 population (WorldPop 1 km cells inside the boundary); the other hazard levels take the worst level of any overlapping district.</li>
+    <li>At sub-district level only earthquake and flood are calculated for the sub-district itself; cyclone, drought, heatwave and landslide come from the district. Census 2011 population is shared by area; 2025 population is counted from the WorldPop cells inside the sub-district.</li>
+    <li>Official lists that predate a district split are carried to all districts carved from the listed one, which can slightly over-include new districts.</li>
+  </ul>
+</div>
+</body>
+</html>

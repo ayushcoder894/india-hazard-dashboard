@@ -1,0 +1,781 @@
+﻿district,state,overall,earthquake,flood,cyclone,drought,heatwave,landslide,seismic_zone,flood_affected_pct_cwc,cyclone_proneness_imd,drought_official_list,heat_vulnerable_list_2026,landslide_rank_nrsc,flood_probability_model_mean,flood_probability_model_share_above_50,cyclone_chance_per_year,severe_cyclone_chance_per_year,earthquake_m5_chance_per_year,largest_quake_within_100km,largest_quake_year,drought_monsoon_chance_per_year,severe_drought_chance_per_year,heatwave_chance_per_year,heatwave_days_per_year,social_vulnerability_index,social_vulnerability_class,population_2025,people_flood_probability_50plus_2025,population_2011,area_km2,uid
+Nicobars,Andaman and Nicobar,Medium,High,Low,Medium,Medium,Low,Not prone / not listed,4,,P3,no,no,,0.003,0.0,0.002,0.0,0.896,7.2,2004,,,0.0,0.0,0.355,Low,36798,0,32820,1780.0,d000
+North and Middle Andaman,Andaman and Nicobar,Medium,High,Low,Medium,Medium,,Not prone / not listed,4,4.74,P3,no,no,,0.007,0.0,0.038,0.008,0.679,8.0,2009,,,,,0.33,Very low,93048,0,103923,3448.0,d001
+South Andamans,Andaman and Nicobar,Medium,High,Low,Medium,Medium,Low,Not prone / not listed,4,1.47,P3,no,no,,0.004,0.0,0.035,0.019,0.574,8.0,2008,,,0.0,0.0,0.158,Very low,258128,0,232696,2535.0,d002
+Alluri Sitarama Raju,Andhra Pradesh,High,Low,Low,High,Medium,Severe,Not prone / not listed,2,2.85,P2,no,yes,,0.007,0.0,0.073,0.019,0.003,,,0.16,0.013,0.16,0.7,0.435,Low,822591,0,4717096,12666.0,d003
+Anakapalli,Andhra Pradesh,Severe,Low,Low,High,High,Severe,Not prone / not listed,2,2.85,P2,no,yes,,0.074,0.027,0.162,0.038,0.0,,,0.088,0.0,0.16,0.7,0.406,Low,1725384,31259,1514541,4026.0,d004
+Ananthapuramu,Andhra Pradesh,High,Low,Low,Not prone / not listed,Severe,High,Not prone / not listed,2,2.45,,yes,yes,,0.011,0.0,0.028,0.022,0.0,,,0.22,0.11,0.04,0.2,0.411,Low,2343200,0,2163403,10188.0,d005
+Annamayya,Andhra Pradesh,High,Medium,Low,Not prone / not listed,Severe,High,Not prone / not listed,3,,,yes,yes,,0.003,0.0,0.087,0.048,0.0,,,0.28,0.053,0.04,0.2,0.367,Low,1881860,0,2033848,8998.0,d006
+Bapatla,Andhra Pradesh,High,Medium,Medium,High,High,Medium,Not prone / not listed,3,8.14,P2,yes,no,,0.34,0.291,0.203,0.131,0.016,,,0.24,0.04,0.2,1.3,0.489,Medium,1844547,423370,1138951,3882.0,d007
+Chittoor,Andhra Pradesh,Severe,Medium,Low,High,Severe,High,Not prone / not listed,3,4.37,P2,yes,yes,,0.004,0.0,0.102,0.029,0.0,,,0.31,0.06,0.04,0.2,0.382,Low,2613564,0,1879833,6695.0,d008
+Dr. B.R. Ambedkar Konaseema,Andhra Pradesh,Severe,Medium,Medium,Severe,Medium,Severe,Not prone / not listed,3,9.42,P1,no,yes,,0.512,0.551,0.204,0.12,0.0,,,0.28,0.0,0.2,1.2,0.437,Low,1456783,752837,1123224,2395.0,d009
+East Godavari,Andhra Pradesh,Severe,Medium,Medium,Severe,Medium,Severe,Not prone / not listed,3,9.42,P1,no,yes,,0.265,0.247,0.142,0.067,0.0,,,0.2,0.0,0.36,1.8,0.426,Low,2095581,507915,1271547,2591.0,d010
+Eluru,Andhra Pradesh,High,Medium,Low,High,Medium,Severe,Not prone / not listed,3,3.03,P2,no,yes,,0.216,0.24,0.101,0.052,0.007,,,0.18,0.02,0.32,1.3,0.409,Low,2398289,828053,3115495,6520.0,d011
+Guntur,Andhra Pradesh,Severe,Medium,Medium,High,High,Severe,Not prone / not listed,3,7.94,P2,no,yes,,0.437,0.472,0.195,0.13,0.014,,,0.18,0.02,0.24,1.5,0.449,Low,2340234,580560,1033954,2421.0,d012
+Kakinada,Andhra Pradesh,Severe,Medium,Medium,Severe,Low,Severe,Not prone / not listed,3,9.42,P1,no,yes,,0.252,0.243,0.163,0.071,0.0,,,0.142,0.027,0.16,0.7,0.436,Low,2175313,613098,1459643,3064.0,d013
+Krishna,Andhra Pradesh,Severe,Medium,Medium,Severe,Medium,Severe,Not prone / not listed,3,12.42,P1,no,yes,,0.484,0.548,0.232,0.162,0.003,,,0.2,0.017,0.36,1.8,0.377,Low,2334488,1195492,1955573,3846.0,d014
+Kurnool,Andhra Pradesh,High,Low,Low,Not prone / not listed,High,High,Not prone / not listed,2,2.61,,yes,yes,,0.012,0.0,0.004,0.001,0.0,,,0.21,0.03,0.08,0.4,0.442,Low,1751940,0,1805455,7935.0,d015
+Markapuram,Andhra Pradesh,High,Medium,Medium,High,High,Medium,Not prone / not listed,3,8.14,P2,yes,no,,0.06,0.026,0.11,0.069,0.009,,,0.217,0.033,0.12,0.5,0.557,Medium,2289159,120519,2740361,14271.0,d016
+Nandyal,Andhra Pradesh,High,Low,Low,Not prone / not listed,High,High,Not prone / not listed,2,2.61,,yes,yes,,0.015,0.0,0.047,0.017,0.0,,,0.227,0.033,0.08,0.4,0.441,Low,1493764,19,2211106,9729.0,d017
+Ntr,Andhra Pradesh,Severe,Medium,Medium,Severe,Medium,Severe,Not prone / not listed,3,12.42,P1,no,yes,,0.141,0.059,0.13,0.06,0.003,,,0.18,0.0,0.24,1.5,0.379,Low,2037088,249312,1706888,3287.0,d018
+Palnadu,Andhra Pradesh,Severe,Medium,Medium,High,High,Severe,Not prone / not listed,3,7.94,P2,no,yes,,0.055,0.007,0.114,0.065,0.008,,,0.218,0.015,0.16,0.8,0.451,Medium,1962487,12897,3076219,7300.0,d019
+Parvathipuram Manyam,Andhra Pradesh,High,Low,Low,High,Low,Severe,Not prone / not listed,2,3.03,P2,no,yes,,0.032,0.001,0.101,0.025,0.0,,,0.08,0.0,0.12,0.6,0.604,High,617347,754,1471856,3623.0,d020
+Sri Potti Sriramulu Nellore,Andhra Pradesh,Severe,Medium,Low,Severe,Medium,Severe,Not prone / not listed,3,,P1,no,yes,,0.201,0.145,0.158,0.116,0.005,,,0.167,0.043,0.2,1.3,0.504,Medium,2796811,543986,2298122,10390.0,d021
+Sri Sathya Sai,Andhra Pradesh,High,Low,Low,Not prone / not listed,Severe,High,Not prone / not listed,2,2.45,,yes,yes,,0.004,0.0,0.029,0.022,0.0,,,0.26,0.075,0.04,0.2,0.41,Low,2001280,0,1901170,8947.0,d022
+Srikakulam,Andhra Pradesh,High,Low,Medium,High,Low,Severe,Not prone / not listed,2,5.29,P2,no,yes,,0.147,0.082,0.171,0.063,0.0,,,0.08,0.0,0.16,0.6,0.6,High,2066366,179215,1873645,4439.0,d023
+Tirupati,Andhra Pradesh,Severe,Medium,Low,High,High,Severe,Not prone / not listed,3,4.37,P2,yes,yes,,0.172,0.13,0.165,0.101,0.0,,,0.198,0.014,0.2,0.9,0.437,Low,2809645,381323,2153772,8491.0,d024
+Visakhapatnam,Andhra Pradesh,High,Low,Low,High,Medium,Severe,Not prone / not listed,2,2.85,P2,no,yes,,0.106,0.03,0.189,0.052,0.0,,,0.16,0.0,0.08,0.4,0.421,Low,2284465,67987,371617,996.0,d025
+Vizianagaram,Andhra Pradesh,High,Low,Low,High,Low,Severe,Not prone / not listed,2,3.03,P2,no,yes,,0.045,0.004,0.152,0.028,0.0,,,0.156,0.008,0.08,0.4,0.589,High,1778417,4227,1651859,3928.0,d026
+West Godavari,Andhra Pradesh,High,Medium,Low,High,Medium,Severe,Not prone / not listed,3,3.03,P2,no,yes,,0.665,0.856,0.207,0.129,0.0,,,0.2,0.03,0.36,1.8,0.414,Low,1920952,1520025,1130276,2240.0,d027
+Y.s.r.,Andhra Pradesh,High,Low,Low,Not prone / not listed,Severe,High,Not prone / not listed,2,,,yes,yes,,0.021,0.0,0.081,0.048,0.0,,,0.258,0.051,0.08,0.4,0.361,Low,2211841,0,1935581,10140.0,d028
+Anjaw,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.76,,no,no,125,0.0,0.0,0.0,0.0,0.115,8.6,1950,0.373,0.373,0.0,0.0,0.683,Very high,15276,0,19679,6019.0,d029
+Bichom,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Medium,Low,Medium,5,0.25,,no,no,87,0.0,0.0,0.0,0.0,0.32,6.6,2021,0.44,0.08,0.0,0.0,0.546,Medium,5932,0,28024,1872.0,d030
+Changlang,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,2.45,,no,no,91,0.024,0.022,0.0,0.0,0.239,8.6,2000,0.287,0.267,0.0,0.0,0.549,Medium,194226,35893,160497,5100.0,d031
+Dibang Valley,Arunachal Pradesh,High,Severe,Medium,Not prone / not listed,Low,Low,Medium,5,6.79,,no,no,135,0.0,0.0,0.0,0.0,0.244,8.6,2017,0.333,0.24,0.0,0.0,0.548,Medium,10198,0,28318,9586.0,d032
+East Kameng,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.69,,no,no,101,0.0,0.0,0.0,0.0,0.26,7.3,2021,0.26,0.0,0.0,0.0,0.663,Very high,31354,0,47044,3600.0,d033
+East Siang,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Medium,Low,Medium,5,0.62,,no,no,78,0.074,0.037,0.0,0.0,0.152,8.6,1950,0.24,0.0,0.0,0.0,0.459,Medium,153853,3819,43708,1676.0,d034
+Kamle,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,0.58,,no,no,,0.0,0.0,0.0,0.0,0.102,7.3,1964,0.04,0.0,0.0,0.0,0.46,Medium,21773,0,53350,1878.0,d035
+Keyi Panyor,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,1.48,,no,no,84,0.0,0.0,0.0,0.0,0.079,7.3,1947,0.04,0.0,0.0,0.0,0.421,Low,31454,0,43887,1210.0,d036
+Kra Daadi,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,1.02,,no,no,,0.0,0.0,0.0,0.0,0.103,7.3,1947,0.16,0.04,0.0,0.0,0.813,Very high,18567,0,33640,2350.0,d037
+Kurung Kumey,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.29,,no,no,113,0.0,0.0,0.0,0.0,0.139,7.3,1964,0.173,0.013,0.0,0.0,0.809,Very high,21514,0,64798,4514.0,d038
+Lepa Rada,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,1.63,,no,no,,0.0,0.0,0.0,0.0,0.116,6.6,1964,0.08,0.0,0.0,0.0,0.469,Medium,29884,0,10889,769.0,d039
+Lohit,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Medium,Low,High,5,3.92,,no,no,56,0.025,0.014,0.0,0.0,0.166,8.6,1950,0.32,0.2,0.0,0.0,0.567,High,72205,2212,102182,3066.0,d040
+Longding,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,0.88,,no,no,,0.001,0.0,0.0,0.0,0.158,7.0,1970,0.04,0.0,0.0,0.0,0.52,Medium,27474,0,53776,935.0,d041
+Lower Dibang Valley,Arunachal Pradesh,High,Severe,Medium,Not prone / not listed,Low,Low,Medium,5,5.22,,no,no,96,0.029,0.011,0.0,0.0,0.196,8.6,1950,0.28,0.112,0.0,0.0,0.525,Medium,87643,3435,33939,3500.0,d042
+Lower Siang,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,0.83,,no,no,,0.003,0.0,0.0,0.0,0.105,6.6,1964,0.08,0.0,0.0,0.0,0.47,Medium,32669,0,33233,1821.0,d043
+Lower Subansiri,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,1.48,,no,no,84,0.0,0.0,0.0,0.0,0.058,7.3,1964,0.08,0.0,0.0,0.0,0.427,Low,37979,0,9114,272.0,d044
+Namsai,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Medium,Low,Not prone / not listed,5,0.77,,no,no,,0.238,0.269,0.0,0.0,0.163,8.6,1950,0.213,0.053,0.0,0.0,0.555,Medium,160502,93666,55176,1339.0,d045
+Pakke Kessang,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,0.2,,no,no,,0.001,0.0,0.0,0.0,0.376,7.2,2021,0.16,0.0,0.0,0.0,0.667,Very high,18725,0,26091,1887.0,d046
+Papumpare,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,High,5,0.38,,no,no,73,0.004,0.0,0.0,0.0,0.196,7.3,1964,0.114,0.011,0.0,0.0,0.378,Low,304276,1873,152348,3263.0,d047
+Shi Yomi,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,2.35,,no,no,,0.0,0.0,0.0,0.0,0.158,7.3,1947,0.16,0.04,0.0,0.0,0.47,Medium,17003,0,37757,2764.0,d048
+Siang,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,4.71,,no,no,,0.0,0.0,0.0,0.0,0.175,7.3,1964,0.24,0.0,0.0,0.0,0.459,Medium,59164,0,66266,3441.0,d049
+Tawang,Arunachal Pradesh,Severe,Severe,Low,Not prone / not listed,High,Low,High,5,0.57,,no,no,74,0.0,0.0,0.0,0.0,0.297,6.6,1915,0.28,0.0,0.0,0.0,0.501,Medium,35580,0,50346,2460.0,d050
+Tirap,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.62,,no,no,115,0.004,0.0,0.0,0.0,0.164,7.0,1970,0.12,0.0,0.0,0.0,0.517,Medium,42040,0,59510,1034.0,d051
+Upper Siang,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.49,,no,no,104,0.0,0.0,0.0,0.0,0.255,7.3,2017,0.24,0.097,0.0,0.0,0.468,Medium,39014,0,36312,6577.0,d052
+Upper Subansiri,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.81,,no,no,120,0.0,0.0,0.0,0.0,0.105,7.3,1964,0.148,0.024,0.0,0.0,0.62,High,45645,0,77064,5946.0,d053
+West Kameng,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,High,Low,Medium,5,0.25,,no,no,87,0.0,0.0,0.0,0.0,0.408,6.6,2021,0.392,0.056,0.0,0.0,0.504,Medium,68829,0,62302,3859.0,d054
+West Siang,Arunachal Pradesh,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.33,,no,no,108,0.0,0.0,0.0,0.0,0.15,7.3,1964,0.155,0.015,0.0,0.0,0.47,Medium,66079,0,18910,1338.0,d055
+Bajali,Assam,Severe,Severe,Severe,Not prone / not listed,Low,Low,Not prone / not listed,5,73.08,,no,no,,0.796,1.0,0.0,0.0,0.197,6.4,1941,0.08,0.0,0.0,0.0,0.578,High,464599,464599,352426,507.0,d056
+Baksa,Assam,High,Severe,High,Not prone / not listed,Low,Low,Not prone / not listed,5,35.9,,no,no,,0.456,0.566,0.0,0.0,0.244,6.4,2009,0.12,0.0,0.0,0.0,0.72,Very high,774497,586251,664592,1567.0,d057
+Barpeta,Assam,Severe,Severe,Severe,Not prone / not listed,Low,Low,Not prone / not listed,5,73.08,,no,no,,0.627,0.724,0.0,0.0,0.183,7.0,2009,0.08,0.0,0.0,0.0,0.57,High,1267211,1159639,1281352,1774.0,d058
+Biswanath,Assam,High,Severe,High,Not prone / not listed,Low,Low,Not prone / not listed,5,40.32,,no,no,,0.577,0.675,0.0,0.0,0.296,7.2,1943,0.22,0.02,0.0,0.0,0.632,High,1021548,807242,817696,2220.0,d059
+Bongaigaon,Assam,Severe,Severe,Severe,Not prone / not listed,Low,Low,Medium,5,64.03,,no,no,95,0.36,0.315,0.0,0.0,0.131,7.0,1930,0.12,0.0,0.0,0.0,0.613,High,781413,290675,752266,1139.0,d060
+Cachar,Assam,Severe,Severe,High,Not prone / not listed,Medium,Low,Severe,5,24.68,,no,no,22,0.34,0.374,0.018,0.0,0.305,6.7,2016,0.0,0.0,0.0,0.0,0.52,Medium,1476527,1007002,1729585,3783.0,d061
+Charaideo,Assam,High,Severe,High,Not prone / not listed,Medium,Low,Not prone / not listed,5,20.8,,no,no,,0.676,0.858,0.0,0.0,0.061,6.5,1950,0.04,0.0,0.0,0.0,0.432,Low,591574,570657,441792,1014.0,d062
+Chirang,Assam,High,Severe,High,Not prone / not listed,Low,Low,Not prone / not listed,5,27.68,,no,no,,0.072,0.015,0.0,0.0,0.155,7.0,2009,0.133,0.0,0.0,0.0,0.771,Very high,686416,20317,551396,1909.0,d063
+Darang,Assam,Severe,Severe,Severe,Not prone / not listed,Low,Low,Not prone / not listed,5,83.68,,no,no,,0.702,0.842,0.0,0.0,0.345,6.4,1941,0.12,0.0,0.0,0.0,0.638,High,1183627,1137992,898801,1587.0,d064
+Dhemaji,Assam,High,Severe,High,Not prone / not listed,Low,Low,Not prone / not listed,5,30.36,,no,no,,0.65,0.799,0.0,0.0,0.084,7.2,1964,0.08,0.0,0.0,0.0,0.664,Very high,969972,796500,656977,2513.0,d065
+Dhubri,Assam,Severe,Severe,Severe,Not prone / not listed,Medium,Low,Medium,5,69.42,,no,no,127,0.372,0.35,0.0,0.0,0.103,7.0,1930,0.28,0.08,0.0,0.0,0.653,High,1147175,473565,1583202,1908.0,d066
+Dibrugarh,Assam,High,Severe,High,Not prone / not listed,Medium,Low,Not prone / not listed,5,20.72,,no,no,,0.648,0.84,0.0,0.0,0.059,6.2,1950,0.06,0.007,0.0,0.0,0.398,Low,1797467,1709390,1322060,3395.0,d067
+Dima Hasao,Assam,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,2.53,,no,no,83,0.013,0.002,0.0,0.0,0.198,6.7,2016,0.053,0.0,0.0,0.0,0.577,High,280889,2864,218777,4884.0,d068
+Goalpara,Assam,Severe,Severe,High,Not prone / not listed,Low,Low,High,5,44.38,,no,no,49,0.482,0.525,0.0,0.0,0.132,7.0,1930,0.12,0.0,0.0,0.0,0.653,High,1205493,750774,954343,1912.0,d069
+Golaghat,Assam,High,Severe,High,Not prone / not listed,Low,Low,Not prone / not listed,5,31.71,,no,no,,0.537,0.605,0.0,0.0,0.149,7.2,1943,0.04,0.0,0.0,0.0,0.497,Medium,1994873,1115706,1016568,3218.0,d070
+Hailakandi,Assam,Severe,Severe,High,Not prone / not listed,Low,Low,High,5,20.14,,no,no,47,0.311,0.343,0.071,0.001,0.299,6.7,2016,0.04,0.0,0.0,0.0,0.568,High,538335,349774,659478,1329.0,d071
+Hojai,Assam,High,Severe,High,Not prone / not listed,Low,Low,Not prone / not listed,5,36.97,,no,no,,0.467,0.559,0.0,0.0,0.238,6.0,1950,0.04,0.0,0.0,0.0,0.546,Medium,985271,729927,1021961,1461.0,d072
+Jorhat,Assam,High,Severe,High,Not prone / not listed,Low,Low,Not prone / not listed,5,34.84,,no,no,,0.625,0.782,0.0,0.0,0.088,7.2,1943,0.04,0.0,0.0,0.0,0.5,Medium,1208260,1111599,677941,1867.0,d073
+Kamrup Metro,Assam,High,Severe,High,Not prone / not listed,Low,Low,Not prone / not listed,5,31.13,,no,no,,0.261,0.276,0.0,0.0,0.306,6.0,1941,0.2,0.0,0.0,0.0,0.285,Very low,1526216,396226,957451,972.0,d074
+Kamrup Rural,Assam,Severe,Severe,High,Not prone / not listed,Low,Low,High,5,46.63,,no,no,40,0.516,0.62,0.0,0.0,0.237,7.0,1941,0.133,0.0,0.0,0.0,0.501,Medium,2108261,1803793,1791573,3128.0,d075
+Karbi Anglong,Assam,High,Severe,Medium,Not prone / not listed,Low,Low,High,5,6.17,,no,no,55,0.064,0.044,0.0,0.0,0.184,7.2,2021,0.076,0.004,0.0,0.0,0.662,Very high,1029678,161806,710751,7325.0,d076
+Kokrajhar,Assam,High,Severe,High,Not prone / not listed,Low,Low,Not prone / not listed,5,30.94,,no,no,,0.109,0.02,0.0,0.0,0.125,7.0,1930,0.126,0.0,0.0,0.0,0.734,Very high,1131354,30635,937786,3107.0,d077
+Lakhimpur,Assam,High,Severe,High,Not prone / not listed,Low,Low,Not prone / not listed,5,45.03,,no,no,,0.713,0.839,0.0,0.0,0.075,7.2,1964,0.08,0.033,0.0,0.0,0.637,High,1420544,1298829,1040392,2925.0,d078
+Majuli,Assam,Severe,Severe,Severe,Not prone / not listed,Low,Low,Not prone / not listed,5,67.78,,no,no,,0.62,0.697,0.0,0.0,0.096,7.2,1943,0.048,0.0,0.0,0.0,0.502,Medium,209126,200017,459136,1279.0,d079
+Marigaon,Assam,Severe,Severe,Severe,Not prone / not listed,Low,Low,Medium,5,65.88,,no,no,99,0.693,0.885,0.0,0.0,0.354,6.4,1941,0.24,0.0,0.0,0.0,0.641,High,947336,919116,927425,1513.0,d080
+Nagaon,Assam,Severe,Severe,Severe,Not prone / not listed,Low,Low,Medium,5,56.11,,no,no,117,0.724,0.85,0.0,0.0,0.334,7.2,2021,0.14,0.0,0.0,0.0,0.55,Medium,2057497,1925147,1780429,2571.0,d081
+Nalbari,Assam,Severe,Severe,Severe,Not prone / not listed,Low,Low,Not prone / not listed,5,73.83,,no,no,,0.744,0.908,0.0,0.0,0.238,6.4,1941,0.107,0.0,0.0,0.0,0.447,Low,886696,868132,779528,1052.0,d082
+Sibsagar,Assam,High,Severe,High,Not prone / not listed,Medium,Low,Not prone / not listed,5,45.75,,no,no,,0.775,0.931,0.0,0.0,0.047,7.2,1950,0.027,0.0,0.0,0.0,0.434,Low,1145518,1124774,709053,1628.0,d083
+Sonitpur,Assam,High,Severe,High,Not prone / not listed,Low,Low,Not prone / not listed,5,35.33,,no,no,,0.468,0.5,0.0,0.0,0.421,7.2,2021,0.177,0.029,0.0,0.0,0.635,High,1586248,1053154,1121122,3024.0,d084
+South Salmara,Assam,Severe,Severe,Severe,Not prone / not listed,Medium,Low,Not prone / not listed,5,52.42,,no,no,,0.321,0.144,0.0,0.0,0.073,7.0,1930,0.16,0.0,,,0.653,High,190102,30138,260585,319.0,d085
+Sribhumi,Assam,High,Severe,High,Not prone / not listed,Low,Low,Medium,5,28.53,,no,no,137,0.408,0.455,0.067,0.0,0.292,6.3,1944,0.027,0.013,0.0,0.0,0.553,Medium,980813,695612,1183090,1814.0,d086
+Tamulpur,Assam,High,Severe,High,Not prone / not listed,Low,Low,Not prone / not listed,5,35.9,,no,no,,0.454,0.509,0.0,0.0,0.336,6.4,1941,0.08,0.02,0.0,0.0,0.722,Very high,636617,366108,356236,876.0,d087
+Tinsukia,Assam,High,Severe,High,Not prone / not listed,Low,Low,Not prone / not listed,5,17.33,,no,no,,0.512,0.629,0.0,0.0,0.118,8.6,1950,0.137,0.0,0.0,0.0,0.417,Low,1547085,1088213,1332627,3837.0,d088
+Udalguri,Assam,High,Severe,High,Not prone / not listed,Low,Low,Not prone / not listed,5,40.31,,no,no,,0.289,0.304,0.0,0.0,0.408,6.4,1941,0.258,0.062,0.0,0.0,0.732,Very high,1246263,453039,833471,2013.0,d089
+West Karbi Anaglong,Assam,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,4.97,,no,no,,0.088,0.087,0.0,0.0,0.249,6.3,1950,0.187,0.0,0.0,0.0,0.664,Very high,347628,135374,290836,3072.0,d090
+Araria,Bihar,High,Severe,High,Not prone / not listed,Medium,Low,Not prone / not listed,5,22.11,,no,no,,0.645,0.835,0.006,0.006,0.072,8.0,1988,0.08,0.0,0.0,0.0,0.673,Very high,4103731,3198870,2799399,2799.0,d091
+Arwal,Bihar,High,Medium,High,Not prone / not listed,High,Medium,Not prone / not listed,3,16.38,,yes,no,,0.445,0.43,0.022,0.022,0.0,,,0.2,0.0,0.36,2.7,0.678,Very high,636985,220827,674284,638.0,d092
+Aurangabad,Bihar,Medium,Medium,Medium,Not prone / not listed,High,Medium,Not prone / not listed,3,12.39,,yes,no,,0.105,0.018,0.022,0.022,0.0,,,0.12,0.0,0.4,3.0,0.662,Very high,3406248,23507,2554375,3306.0,d093
+Banka,Bihar,High,High,High,Not prone / not listed,Medium,High,Not prone / not listed,4,28.39,,no,yes,,0.161,0.156,0.036,0.022,0.0,,,0.2,0.0,0.4,3.0,0.782,Very high,2452996,454130,1988447,3026.0,d094
+Begusarai,Bihar,High,High,High,Not prone / not listed,Low,Medium,Not prone / not listed,4,49.49,,no,no,,0.604,0.739,0.022,0.022,0.0,,,0.12,0.0,0.24,1.8,0.64,High,3710464,2845697,2947551,1923.0,d095
+Bhagalpur,Bihar,High,High,High,Not prone / not listed,Low,Low,Not prone / not listed,4,46.15,,no,no,,0.518,0.562,0.022,0.022,0.016,,,0.28,0.06,0.04,0.2,0.648,High,3487296,1967902,3037371,2557.0,d096
+Bhojpur,Bihar,High,High,High,Not prone / not listed,High,High,Not prone / not listed,4,23.26,,yes,yes,,0.504,0.513,0.022,0.022,0.0,,,0.16,0.0,0.36,2.7,0.582,High,2706896,1484556,2734937,2376.0,d097
+Buxar,Bihar,High,Medium,High,Not prone / not listed,High,Medium,Not prone / not listed,3,20.95,,yes,no,,0.496,0.477,0.022,0.022,0.0,,,0.16,0.0,0.36,2.7,0.606,High,1857803,885521,1699779,1701.0,d098
+Darbhanga,Bihar,Severe,Severe,Severe,Not prone / not listed,Low,Low,Not prone / not listed,5,59.01,,no,no,,0.839,1.0,0.022,0.022,0.014,6.9,1988,0.16,0.0,0.12,0.6,0.663,Very high,4793159,4793159,4248897,2512.0,d099
+Gaya,Bihar,High,Medium,High,Not prone / not listed,High,Medium,Not prone / not listed,3,24.41,,yes,no,,0.045,0.0,0.022,0.022,0.0,,,0.133,0.0,0.44,2.8,0.726,Very high,6407283,0,4375401,4972.0,d100
+Gopalganj,Bihar,High,High,High,Not prone / not listed,High,Medium,Not prone / not listed,4,42.46,,no,no,,0.662,0.881,0.022,0.022,0.0,,,0.2,0.0,0.48,3.0,0.579,High,3545133,2974081,2560560,2036.0,d101
+Jamui,Bihar,High,High,High,Not prone / not listed,High,Medium,Not prone / not listed,4,33.86,,yes,no,,0.06,0.034,0.023,0.022,0.0,,,0.16,0.0,0.4,3.0,0.791,Very high,2516213,84459,1808054,3103.0,d102
+Jehanabad,Bihar,High,High,High,Not prone / not listed,High,Medium,Not prone / not listed,4,33.91,,yes,no,,0.454,0.433,0.022,0.022,0.0,,,0.2,0.0,0.4,3.0,0.657,High,1352112,529641,1132397,938.0,d103
+Kaimur (Bhabua),Bihar,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,,,yes,no,,0.328,0.389,0.021,0.021,0.0,,,0.12,0.0,0.32,3.0,0.715,Very high,1986442,1370149,1635187,3339.0,d104
+Katihar,Bihar,High,High,High,Not prone / not listed,Low,Low,Not prone / not listed,4,30.93,,no,no,,0.653,0.79,0.017,0.017,0.036,,,0.2,0.0,0.04,0.2,0.695,Very high,4479835,3943215,3056052,3042.0,d105
+Khagaria,Bihar,Severe,High,Severe,Not prone / not listed,High,Medium,Not prone / not listed,4,67.74,,yes,no,,0.575,0.698,0.022,0.022,0.009,,,0.08,0.0,0.24,1.8,0.681,Very high,1488536,794745,1670846,1492.0,d106
+Kishanganj,Bihar,High,Severe,High,Not prone / not listed,Low,Low,Not prone / not listed,5,20.49,,no,no,,0.488,0.521,0.0,0.0,0.104,,,0.133,0.013,0.0,0.0,0.693,Very high,3046876,1629150,1684419,1945.0,d107
+Lakhisarai,Bihar,High,High,High,Not prone / not listed,High,Medium,Not prone / not listed,4,30.07,,yes,no,,0.533,0.671,0.022,0.022,0.0,,,0.08,0.04,0.24,1.8,0.675,Very high,1055992,805285,978268,1219.0,d108
+Madhepura,Bihar,High,Severe,High,Not prone / not listed,Low,Medium,Not prone / not listed,5,22.85,,no,no,,0.733,0.97,0.022,0.022,0.031,6.9,1988,0.28,0.0,0.24,1.8,0.717,Very high,2767593,2705697,1961322,1799.0,d109
+Madhubani,Bihar,High,Severe,High,Not prone / not listed,Low,Medium,Not prone / not listed,5,29.18,,no,no,,0.789,0.997,0.022,0.022,0.054,8.0,1988,0.2,0.011,0.12,0.6,0.638,High,5921636,5892447,4553472,3501.0,d110
+Munger,Bihar,High,High,High,Not prone / not listed,High,Medium,Not prone / not listed,4,31.66,,yes,no,,0.32,0.296,0.022,0.022,0.001,,,0.192,0.016,0.24,1.8,0.621,High,1578311,542758,1347540,1411.0,d111
+Muzaffarpur,Bihar,Severe,Severe,Severe,Not prone / not listed,Medium,Medium,Not prone / not listed,5,53.47,,no,no,,0.801,0.999,0.022,0.022,0.0,,,0.2,0.04,0.28,1.6,0.622,High,6867765,6863168,4801777,3185.0,d112
+Nalanda,Bihar,High,High,High,Not prone / not listed,Medium,Medium,Not prone / not listed,4,27.92,,no,no,,0.579,0.677,0.018,0.018,0.0,,,0.32,0.0,0.4,3.0,0.695,Very high,3115601,1723892,2898298,2354.0,d113
+Nawada,Bihar,Severe,High,High,Not prone / not listed,Severe,High,Not prone / not listed,4,15.23,,yes,no,,0.063,0.001,0.019,0.019,0.0,,,0.173,0.013,0.44,2.8,0.752,Very high,2619360,1487,2219840,2492.0,d114
+Pashchim Champaran,Bihar,High,High,High,Not prone / not listed,Medium,Medium,Not prone / not listed,4,26.52,,no,no,,0.465,0.571,0.022,0.022,0.083,7.8,2015,0.246,0.074,0.52,3.2,0.699,Very high,4674896,3089397,3921162,5230.0,d115
+Patna,Bihar,High,High,High,Not prone / not listed,Medium,High,Not prone / not listed,4,39.42,,no,no,,0.698,0.91,0.022,0.022,0.0,,,0.224,0.016,0.4,3.0,0.466,Medium,7691907,7124685,5767529,3188.0,d116
+Purba Champaran,Bihar,High,Severe,High,Not prone / not listed,Low,Medium,Not prone / not listed,5,33.76,,no,no,,0.766,0.988,0.022,0.022,0.011,6.1,2015,0.173,0.02,0.48,3.0,0.651,High,6003682,5912350,5080135,3972.0,d117
+Purnia,Bihar,High,High,High,Not prone / not listed,Medium,Medium,Not prone / not listed,4,28.88,,no,no,,0.754,0.977,0.015,0.015,0.039,6.9,1988,0.16,0.011,0.04,0.2,0.709,Very high,5056437,4911330,3239425,3216.0,d118
+Rohtas,Bihar,Medium,Medium,Medium,Not prone / not listed,High,Medium,Not prone / not listed,3,6.97,,yes,no,,0.203,0.053,0.022,0.022,0.0,,,0.204,0.013,0.4,3.0,0.562,High,3134831,115936,2957663,3878.0,d119
+Saharsa,Bihar,High,Severe,High,Not prone / not listed,Low,Medium,Not prone / not listed,5,47.99,,no,no,,0.674,0.868,0.022,0.022,0.017,6.9,1988,0.267,0.093,0.24,1.8,0.712,Very high,2544806,2400193,1879972,1668.0,d120
+Samastipur,Bihar,Severe,Severe,Severe,Not prone / not listed,Medium,High,Not prone / not listed,5,63.35,,no,no,,0.791,0.986,0.022,0.022,0.0,,,0.131,0.0,0.4,3.0,0.712,Very high,5302163,5275797,3941051,2674.0,d121
+Saran,Bihar,High,High,Severe,Not prone / not listed,Medium,Medium,Not prone / not listed,4,57.03,,no,no,,0.707,0.94,0.022,0.022,0.0,,,0.2,0.04,0.36,2.7,0.616,High,5334472,5060444,4011735,2679.0,d122
+Sheikhpura,Bihar,Severe,High,High,Not prone / not listed,High,Severe,Not prone / not listed,4,22.55,,yes,yes,,0.585,0.609,0.018,0.018,0.0,,,0.213,0.013,0.4,3.0,0.699,Very high,707589,349815,678500,692.0,d123
+Sheohar,Bihar,High,Severe,High,Not prone / not listed,Low,Medium,Not prone / not listed,5,28.4,,no,no,,0.789,1.0,0.022,0.022,0.0,,,0.28,0.04,0.28,1.6,0.62,High,615299,615299,876285,444.0,d124
+Sitamarhi,Bihar,High,Severe,High,Not prone / not listed,Low,Medium,Not prone / not listed,5,29.18,,no,no,,0.777,0.999,0.022,0.022,0.025,6.9,2015,0.244,0.093,0.28,1.6,0.666,Very high,3435378,3431791,3214923,2190.0,d125
+Siwan,Bihar,High,High,Severe,Not prone / not listed,Low,Medium,Not prone / not listed,4,51.0,,no,no,,0.587,0.724,0.022,0.022,0.0,,,0.227,0.013,0.48,3.0,0.546,Medium,4386743,2569023,3315473,2218.0,d126
+Supaul,Bihar,High,Severe,High,Not prone / not listed,Low,Medium,Not prone / not listed,5,30.12,,no,no,,0.787,0.996,0.021,0.021,0.079,8.0,1988,0.21,0.005,0.18,1.2,0.689,Very high,3618820,3602485,2260728,2422.0,d127
+Vaishali,Bihar,High,High,High,Not prone / not listed,Low,Medium,Not prone / not listed,4,32.26,,no,no,,0.747,0.972,0.02,0.02,0.0,,,0.236,0.072,0.34,2.3,0.656,High,4980173,4940198,3519874,2023.0,d128
+Chandigarh,Chandigarh,Medium,High,Low,Not prone / not listed,Low,Medium,Not prone / not listed,4,,,no,no,,0.002,0.0,0.0,0.0,0.016,,,0.2,0.08,0.48,3.0,0.11,Very low,1251123,0,999970,115.0,d129
+Balod,Chhattisgarh,Medium,Low,Low,Not prone / not listed,Low,High,Not prone / not listed,2,3.22,,no,yes,,0.007,0.0,0.019,0.0,0.0,,,0.12,0.0,0.32,2.2,0.47,Medium,928976,0,1306524,3369.0,d130
+Baloda Bazar,Chhattisgarh,Low,Low,Low,Not prone / not listed,Low,Low,Not prone / not listed,2,2.16,,no,no,,0.021,0.0,0.0,0.0,0.0,,,0.12,0.04,0.36,2.6,0.557,Medium,1095462,0,1294514,3965.0,d131
+Balrampur,Chhattisgarh,Low,Medium,Low,Not prone / not listed,Low,Low,Not prone / not listed,3,3.19,,no,no,,0.002,0.0,0.008,0.0,0.0,,,0.2,0.0,0.4,2.6,0.751,Very high,745223,0,949860,6294.0,d132
+Bastar,Chhattisgarh,Low,Low,Low,Not prone / not listed,Low,Low,Not prone / not listed,2,4.27,,no,no,,0.011,0.0,0.046,0.004,0.0,,,0.107,0.0,0.24,1.4,0.753,Very high,982861,0,724479,5400.0,d133
+Bemetara,Chhattisgarh,Medium,Low,Medium,Not prone / not listed,Low,High,Not prone / not listed,2,6.54,,no,yes,,0.04,0.0,0.0,0.0,0.0,,,0.0,0.0,0.28,2.1,0.472,Medium,803505,0,1108987,2865.0,d134
+Bijapur,Chhattisgarh,Medium,Medium,Low,Not prone / not listed,Medium,Low,Not prone / not listed,3,3.22,,no,no,,0.013,0.0,0.017,0.0,0.019,,,0.14,0.01,0.24,1.5,0.829,Very high,327358,0,256247,8370.0,d135
+Bilaspur,Chhattisgarh,Low,Low,Low,Not prone / not listed,Low,Low,Not prone / not listed,2,3.62,,no,no,,0.018,0.0,0.0,0.0,0.0,6.1,1927,0.08,0.0,0.28,1.9,0.651,High,2061298,0,1131765,3544.0,d136
+Dakshin Bastar Dantewara,Chhattisgarh,Low,Low,Low,Not prone / not listed,Low,Low,Not prone / not listed,2,1.73,,no,no,,0.008,0.0,0.043,0.0,0.002,,,0.06,0.0,0.24,1.0,0.749,Very high,421799,0,169293,2824.0,d137
+Dhamtari,Chhattisgarh,Low,Low,Low,Not prone / not listed,Low,Low,Not prone / not listed,2,3.18,,no,no,,0.007,0.0,0.002,0.0,0.0,,,0.16,0.0,0.32,2.2,0.562,High,894859,0,808871,4087.0,d138
+Durg,Chhattisgarh,Medium,Low,Medium,Not prone / not listed,Low,High,Not prone / not listed,2,8.98,,no,yes,,0.046,0.0,0.0,0.0,0.0,,,0.08,0.0,0.28,2.1,0.469,Medium,2131386,0,891635,2298.0,d139
+Gariyaband,Chhattisgarh,Medium,Low,Low,Not prone / not listed,Medium,High,Not prone / not listed,2,2.28,,no,yes,,0.005,0.0,0.0,0.0,0.0,,,0.13,0.01,0.2,1.7,0.558,Medium,648813,0,1577725,4844.0,d140
+Gaurela-Pendra-Marwahi,Chhattisgarh,Low,Medium,Low,Not prone / not listed,Low,Low,Not prone / not listed,3,3.62,,no,no,,0.001,0.0,0.0,0.0,0.0,6.1,1927,0.08,0.0,0.28,1.9,0.651,High,562720,0,635415,1994.0,d141
+Janjgir - Champa,Chhattisgarh,Low,Low,Low,Not prone / not listed,Low,Low,Not prone / not listed,2,3.14,,no,no,,0.023,0.0,0.0,0.0,0.0,,,0.067,0.013,0.36,2.6,0.629,High,1096179,0,928260,2226.0,d142
+Jashpur,Chhattisgarh,Medium,Low,Low,Not prone / not listed,Medium,High,Not prone / not listed,2,2.14,,no,yes,,0.001,0.0,0.03,0.0,0.0,,,0.08,0.0,0.32,3.0,0.74,Very high,983644,0,861418,5851.0,d143
+Kawardha (kabirdham),Chhattisgarh,Low,Low,Low,Not prone / not listed,Low,Low,Not prone / not listed,2,0.72,,no,no,,0.003,0.0,0.0,0.0,0.0,,,0.053,0.0,0.28,1.9,0.72,Very high,860646,0,818242,4195.0,d144
+Khairgarh-Chhuikhadan-Gandai,Chhattisgarh,Medium,Low,Low,Not prone / not listed,Low,High,Not prone / not listed,2,3.49,,no,yes,,0.004,0.0,0.0,0.0,0.0,,,0.07,0.0,0.28,1.9,0.552,Medium,413787,0,443168,2320.0,d145
+Kondagaon,Chhattisgarh,Low,Low,Low,Not prone / not listed,Medium,Low,Not prone / not listed,2,4.17,,no,no,,0.002,0.0,0.041,0.0,0.0,,,0.08,0.0,0.24,1.4,0.752,Very high,728201,0,692974,5077.0,d146
+Korba,Chhattisgarh,Low,Medium,Low,Not prone / not listed,Low,Low,Not prone / not listed,3,4.13,,no,no,,0.002,0.0,0.004,0.0,0.0,6.1,1927,0.06,0.0,0.28,1.9,0.639,High,1653179,0,1214760,6598.0,d147
+Korea,Chhattisgarh,Medium,Medium,Medium,Not prone / not listed,Low,Low,Not prone / not listed,3,5.25,,no,no,,0.001,0.0,0.0,0.0,0.0,6.1,1927,0.12,0.0,0.32,2.0,0.657,High,490519,0,246175,2473.0,d148
+Mahasamund,Chhattisgarh,Low,Low,Low,Not prone / not listed,Low,Low,Not prone / not listed,2,4.12,,no,no,,0.006,0.0,0.003,0.002,0.0,,,0.08,0.0,0.36,2.6,0.659,Very high,1258161,0,1044550,4752.0,d149
+Manendragarh-Chirmiri-Bharatpur,Chhattisgarh,Medium,Medium,Medium,Not prone / not listed,Low,Low,Not prone / not listed,3,5.25,,no,no,,0.002,0.0,0.0,0.0,0.008,6.1,1927,0.16,0.0,0.32,2.0,0.657,High,612605,0,411972,4129.0,d150
+Mohla-Manpur-Ambagarh Chowki,Chhattisgarh,Medium,Low,Low,Not prone / not listed,Low,High,Not prone / not listed,2,3.49,,no,yes,,0.003,0.0,0.022,0.0,0.0,,,0.12,0.0,0.4,3.6,0.548,Medium,380159,0,481569,2489.0,d151
+Mungeli,Chhattisgarh,Low,Low,Low,Not prone / not listed,Low,Low,Not prone / not listed,2,2.63,,no,no,,0.014,0.0,0.0,0.0,0.0,6.1,1927,0.09,0.0,0.28,1.9,0.649,High,789847,0,885423,2777.0,d152
+Narayanpur,Chhattisgarh,Low,Low,Low,Not prone / not listed,Medium,Low,Not prone / not listed,2,1.67,,no,no,,0.001,0.0,0.039,0.0,0.0,,,0.08,0.0,0.24,1.4,0.79,Very high,173961,0,169146,4776.0,d153
+Raigarh,Chhattisgarh,Medium,Medium,Low,Not prone / not listed,Low,High,Not prone / not listed,3,3.67,,no,yes,,0.014,0.006,0.022,0.002,0.0,,,0.08,0.0,0.32,3.0,0.649,High,1460617,6201,1172447,5550.0,d154
+Raipur,Chhattisgarh,High,Low,Low,Not prone / not listed,High,High,Not prone / not listed,2,3.43,,no,yes,,0.024,0.0,0.0,0.0,0.0,,,0.13,0.013,0.28,2.1,0.555,Medium,2795888,0,948943,2905.0,d155
+Rajnandgaon,Chhattisgarh,Medium,Low,Low,Not prone / not listed,Low,High,Not prone / not listed,2,3.49,,no,yes,,0.008,0.0,0.017,0.0,0.0,,,0.063,0.0,0.28,2.1,0.549,Medium,1184124,0,624017,3261.0,d156
+Sakti,Chhattisgarh,Low,Medium,Low,Not prone / not listed,Low,Low,Not prone / not listed,3,3.14,,no,no,,0.076,0.047,0.016,0.001,0.0,,,0.08,0.0,0.36,2.6,0.63,High,692695,21411,682671,1636.0,d157
+Sarangarh-Bilaigarh,Chhattisgarh,Medium,Low,Low,Not prone / not listed,Low,High,Not prone / not listed,2,3.67,,no,yes,,0.066,0.047,0.016,0.008,0.0,,,0.097,0.0,0.2,1.7,0.62,High,633327,27519,548666,2198.0,d158
+Sukma,Chhattisgarh,Low,Low,Low,Not prone / not listed,Medium,Low,Not prone / not listed,2,3.17,,no,no,,0.011,0.0,0.023,0.003,0.015,,,0.12,0.02,0.24,1.0,0.745,Very high,373220,0,336568,5479.0,d159
+Surajpur,Chhattisgarh,Low,Medium,Low,Not prone / not listed,Low,Low,Not prone / not listed,3,2.87,,no,no,,0.002,0.0,0.001,0.0,0.0,6.1,1927,0.164,0.013,0.32,2.0,0.748,Very high,1122555,0,813313,5430.0,d160
+Surguja,Chhattisgarh,Low,Medium,Low,Not prone / not listed,Low,Low,Not prone / not listed,3,2.7,,no,no,,0.001,0.0,0.02,0.0,0.0,,,0.095,0.0,0.28,1.9,0.748,Very high,961201,0,602217,4007.0,d161
+Uttar Bastar Kanker,Chhattisgarh,Medium,Low,Medium,Not prone / not listed,Medium,Medium,Not prone / not listed,2,5.17,,no,no,,0.003,0.0,0.023,0.0,0.0,,,0.104,0.0,0.4,3.6,0.647,High,1276591,0,761652,7191.0,d162
+Dadra and Nagar Haveli,Dadra and Nagar Haveli and Daman and Diu,Medium,Medium,Low,Medium,Low,Low,Not prone / not listed,3,0.21,P3,no,no,,0.007,0.0,0.0,0.0,0.0,,,0.24,0.0,0.0,0.0,0.393,Low,700333,0,345094,490.0,d163
+Daman,Dadra and Nagar Haveli and Daman and Diu,Medium,Medium,Medium,Medium,Low,Low,Not prone / not listed,3,14.99,P3,no,no,,0.029,0.0,0.0,0.0,0.0,,,0.2,0.0,0.0,0.0,0.073,Very low,417473,0,180310,71.0,d164
+Diu,Dadra and Nagar Haveli and Daman and Diu,Medium,Medium,Low,High,Low,Low,Not prone / not listed,3,0.0,P2,no,no,,0.005,0.0,0.085,0.064,0.047,,,0.32,0.12,0.12,0.3,0.211,Very low,115077,0,49694,39.0,d165
+Central Delhi,Delhi,High,High,High,Not prone / not listed,Medium,Medium,Not prone / not listed,4,46.15,,no,no,,0.18,0.0,0.0,0.0,0.016,6.7,1956,0.28,0.12,0.56,4.6,0.196,Very low,1751054,0,1413936,82.0,d166
+East Delhi,Delhi,Medium,High,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,4,,,no,no,,0.139,0.0,0.0,0.0,0.016,6.7,1956,0.2,0.08,0.56,4.6,0.07,Very low,891442,0,825421,32.0,d167
+Nazul Delhi,Delhi,Medium,High,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,4,,,no,no,,0.325,0.0,0.0,0.0,0.016,6.7,1956,0.28,0.12,0.56,4.6,0.092,Very low,205666,0,548178,25.0,d168
+New Delhi,Delhi,Medium,High,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,4,,,no,no,,0.025,0.0,0.0,0.0,0.016,6.7,1956,0.28,0.0,0.56,4.6,0.128,Very low,2631517,0,846949,157.0,d169
+North Delhi,Delhi,Medium,High,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,4,,,no,no,,0.103,0.0,0.0,0.0,0.016,6.7,1956,0.24,0.0,0.56,4.6,0.171,Very low,3062255,0,2379667,291.0,d170
+North East Delhi,Delhi,High,High,High,Not prone / not listed,Medium,Medium,Not prone / not listed,4,34.26,,no,no,,0.246,0.0,0.0,0.0,0.016,6.7,1956,0.28,0.12,0.56,4.6,0.087,Very low,852463,0,1166884,35.0,d171
+North West Delhi,Delhi,Medium,High,Low,Not prone / not listed,Low,Medium,Not prone / not listed,4,,,no,no,,0.112,0.0,0.0,0.0,0.016,6.7,1956,0.24,0.0,0.56,4.6,0.166,Very low,2451262,0,1286696,154.0,d172
+Shahdara,Delhi,Medium,High,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,4,,,no,no,,0.129,0.0,0.0,0.0,0.016,6.7,1956,0.28,0.12,0.56,4.6,0.077,Very low,1151938,0,1077230,34.0,d173
+South Delhi,Delhi,Medium,High,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,4,,,no,no,,0.005,0.0,0.0,0.0,0.016,6.7,1956,0.2,0.08,0.56,4.6,0.106,Very low,1792759,0,1614296,159.0,d174
+South East Delhi,Delhi,High,High,High,Not prone / not listed,Medium,Medium,Not prone / not listed,4,17.44,,no,no,,0.111,0.0,0.0,0.0,0.016,6.7,1956,0.2,0.08,0.56,4.6,0.106,Very low,2181815,0,1070508,101.0,d175
+South West Delhi,Delhi,Medium,High,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,4,,,no,no,,0.181,0.0,0.0,0.0,0.016,6.7,1956,0.28,0.0,0.6,4.7,0.111,Very low,2400360,0,1497365,283.0,d176
+West Delhi,Delhi,Medium,High,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,4,,,no,no,,0.202,0.0,0.0,0.0,0.016,6.7,1956,0.24,0.0,0.56,4.6,0.1,Very low,3073099,0,2480105,131.0,d177
+Kushavati,Goa,Medium,Medium,Medium,Medium,High,Low,Medium,3,5.55,P3,no,no,121,0.002,0.0,0.0,0.0,0.0,,,0.12,0.0,0.0,0.0,0.226,Very low,227371,0,510381,1558.0,d178
+North Goa,Goa,Medium,Medium,Medium,Medium,Medium,Low,Medium,3,7.64,P3,no,no,111,0.015,0.0,0.0,0.0,0.0,,,0.04,0.0,0.0,0.0,0.228,Very low,733969,0,675621,1443.0,d179
+South Goa,Goa,Medium,Medium,Medium,Medium,Medium,Low,Medium,3,5.55,P3,no,no,121,0.03,0.0,0.0,0.0,0.0,,,0.093,0.0,0.0,0.0,0.223,Very low,653262,0,263044,698.0,d180
+Ahmadabad,Gujarat,High,High,Low,Medium,Severe,Low,Not prone / not listed,4,3.98,P3,yes,no,,0.271,0.126,0.04,0.022,0.001,,,0.32,0.08,0.16,0.6,0.152,Very low,5491713,95523,6393286,7323.0,d181
+Amreli,Gujarat,High,Medium,Medium,Medium,Severe,Low,Not prone / not listed,3,5.23,P3,yes,no,,0.003,0.0,0.059,0.059,0.037,,,0.387,0.173,0.16,0.6,0.295,Very low,2287305,0,1423536,7374.0,d182
+Anand,Gujarat,High,Medium,Low,Medium,Severe,Low,Not prone / not listed,3,1.21,P3,yes,no,,0.166,0.034,0.042,0.022,0.009,,,0.28,0.12,0.16,0.6,0.339,Very low,2374939,11638,2066228,3174.0,d183
+Arvalli,Gujarat,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,1.31,,no,no,,0.009,0.0,0.029,0.006,0.0,,,0.2,0.04,0.08,0.6,0.444,Low,1272394,0,1038660,3165.0,d184
+Banas Kantha,Gujarat,High,High,Low,Not prone / not listed,High,Medium,Not prone / not listed,4,2.25,,yes,no,,0.01,0.0,0.024,0.009,0.017,,,0.39,0.16,0.24,1.2,0.51,Medium,4747555,0,3113353,10764.0,d185
+Bharuch,Gujarat,Medium,Medium,Medium,Medium,High,Low,Not prone / not listed,3,6.79,P3,yes,no,,0.228,0.125,0.024,0.022,0.016,,,0.24,0.08,0.12,0.4,0.388,Low,2044791,82289,1437098,4937.0,d186
+Bhavnagar,Gujarat,High,Medium,Low,Medium,Severe,Low,Not prone / not listed,3,4.87,P3,yes,no,,0.096,0.08,0.045,0.045,0.01,,,0.26,0.088,0.16,0.6,0.277,Very low,3034631,28724,2292767,6704.0,d187
+Botad,Gujarat,High,Medium,Low,Not prone / not listed,Severe,Medium,Not prone / not listed,3,2.35,,yes,no,,0.041,0.029,0.043,0.043,0.0,,,0.28,0.064,0.24,0.8,0.203,Very low,899453,1443,1326206,2499.0,d188
+Chhotaudepur,Gujarat,Medium,Medium,Low,Not prone / not listed,Medium,Low,Not prone / not listed,3,2.8,,no,no,,0.021,0.0,0.017,0.013,0.005,,,0.16,0.08,0.08,0.6,0.367,Low,1100587,0,1907852,3457.0,d189
+Dahod,Gujarat,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,,,yes,no,,0.003,0.0,0.022,0.002,0.0,,,0.28,0.08,0.08,0.5,0.699,Very high,1905085,0,2141487,3642.0,d190
+Dangs,Gujarat,Medium,Medium,Low,Not prone / not listed,Medium,Low,Not prone / not listed,3,,,no,no,,0.001,0.0,0.0,0.0,0.001,,,0.28,0.0,0.0,0.0,0.639,High,180739,0,232253,1766.0,d191
+Devbhumi Dwarka,Gujarat,High,High,Low,Not prone / not listed,High,Low,Not prone / not listed,4,,,yes,no,,0.015,0.0,0.033,0.033,0.002,6.0,1956,0.395,0.185,0.08,0.3,0.29,Very low,1645610,0,827842,4196.0,d192
+Gandhinagar,Gujarat,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,2.14,,yes,no,,0.033,0.0,0.043,0.019,0.0,,,0.24,0.08,0.12,0.6,0.249,Very low,2165700,0,1362526,2103.0,d193
+Gir Somnath,Gujarat,Medium,Medium,Medium,Not prone / not listed,Medium,Low,Not prone / not listed,3,8.44,,no,no,,0.003,0.0,0.078,0.064,0.045,,,0.34,0.14,0.12,0.3,0.3,Very low,1918687,0,795598,2644.0,d194
+Jamnagar,Gujarat,High,High,Low,Medium,High,Low,Not prone / not listed,4,3.2,P3,yes,no,,0.023,0.0,0.022,0.022,0.043,7.7,2001,0.36,0.143,0.08,0.3,0.289,Very low,2690265,0,1183885,5958.0,d195
+Junagadh,Gujarat,Medium,Medium,Low,High,Medium,Low,Not prone / not listed,3,1.02,P2,no,no,,0.005,0.0,0.068,0.061,0.036,,,0.309,0.127,0.1,0.3,0.3,Very low,2526801,0,2034456,6147.0,d196
+Kachchh,Gujarat,Severe,Severe,Low,High,Severe,Low,Not prone / not listed,5,,P2,yes,no,,0.007,0.0,0.051,0.038,0.127,7.7,2001,0.414,0.238,0.064,0.3,0.358,Low,4546783,0,2020336,40698.0,d197
+Kheda,Gujarat,High,Medium,Low,Low,Severe,Low,Not prone / not listed,3,4.34,P4,yes,no,,0.091,0.007,0.042,0.022,0.0,,,0.297,0.034,0.16,0.6,0.392,Low,2295226,3803,1990467,3442.0,d198
+Mahesana,Gujarat,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,,,yes,no,,0.019,0.0,0.023,0.001,0.002,,,0.232,0.064,0.12,0.6,0.301,Very low,2584497,0,2043757,4419.0,d199
+Mahisagar,Gujarat,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,3.28,,yes,no,,0.02,0.0,0.024,0.01,0.0,,,0.26,0.04,0.08,0.6,0.517,Medium,1001212,0,1202424,2512.0,d200
+Morbi,Gujarat,High,Severe,Low,Not prone / not listed,High,Low,Not prone / not listed,5,3.46,,yes,no,,0.05,0.0,0.029,0.021,0.139,7.7,2001,0.331,0.126,0.08,0.3,0.232,Very low,1960980,0,1443195,4998.0,d201
+Narmada,Gujarat,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,1.42,,yes,no,,0.03,0.0,0.01,0.01,0.016,,,0.28,0.02,0.08,0.2,0.592,High,524162,0,599877,2818.0,d202
+Navsari,Gujarat,Medium,Medium,Medium,Medium,Low,Low,Not prone / not listed,3,8.23,P3,no,no,,0.3,0.265,0.0,0.0,0.012,,,0.16,0.0,0.0,0.0,0.387,Low,1664229,494277,1323733,2205.0,d203
+Panch Mahals,Gujarat,High,Medium,Low,Not prone / not listed,Severe,Low,Not prone / not listed,3,4.13,,yes,no,,0.014,0.0,0.022,0.02,0.001,,,0.229,0.051,0.08,0.6,0.554,Medium,1557077,0,1487326,3284.0,d204
+Patan,Gujarat,High,High,Low,Not prone / not listed,High,Low,Not prone / not listed,4,4.97,,yes,no,,0.091,0.013,0.034,0.013,0.039,7.7,2001,0.347,0.124,0.16,0.6,0.426,Low,1571599,8834,1388623,5785.0,d205
+Porbandar,Gujarat,Medium,Medium,High,Medium,Medium,Low,Not prone / not listed,3,15.15,P3,no,no,,0.061,0.006,0.026,0.024,0.015,,,0.32,0.136,0.04,0.3,0.312,Very low,1192801,2623,590872,2314.0,d206
+Rajkot,Gujarat,High,High,Low,Medium,Severe,Low,Not prone / not listed,4,2.47,P3,yes,no,,0.007,0.0,0.032,0.032,0.021,7.7,2001,0.32,0.134,0.107,0.4,0.195,Very low,4548227,0,2616552,7763.0,d207
+Sabar Kantha,Gujarat,Medium,Medium,Low,Not prone / not listed,Medium,Low,Not prone / not listed,3,2.02,,no,no,,0.007,0.0,0.026,0.003,0.002,,,0.271,0.058,0.08,0.6,0.446,Low,1827959,0,1385964,4240.0,d208
+Surat,Gujarat,Medium,Medium,Medium,Medium,High,Low,Not prone / not listed,3,9.7,P3,no,no,,0.354,0.268,0.009,0.009,0.016,,,0.249,0.0,0.12,0.4,0.172,Very low,4221885,1077463,5977189,4334.0,d209
+Surendranagar,Gujarat,High,High,Medium,Low,Severe,Low,Not prone / not listed,4,5.61,P4,yes,no,,0.098,0.043,0.03,0.016,0.006,,,0.321,0.117,0.173,0.7,0.404,Low,2162442,25866,1550912,9002.0,d210
+Tapi,Gujarat,Medium,Medium,Medium,Not prone / not listed,Medium,Low,Not prone / not listed,3,5.79,,no,no,,0.079,0.001,0.0,0.0,0.015,,,0.22,0.0,0.08,0.2,0.57,High,977195,10,831923,3140.0,d211
+Vadodara,Gujarat,Medium,Medium,Medium,Medium,Medium,Low,Not prone / not listed,3,5.39,P3,no,no,,0.124,0.01,0.022,0.022,0.013,,,0.283,0.064,0.12,0.5,0.365,Low,3358774,6814,2256629,4093.0,d212
+Valsad,Gujarat,Medium,Medium,Medium,Medium,Low,Low,Not prone / not listed,3,8.35,P3,no,no,,0.029,0.005,0.0,0.0,0.0,,,0.192,0.0,0.0,0.0,0.408,Low,2270870,8656,1683917,2950.0,d213
+Ambala,Haryana,Medium,High,Medium,Not prone / not listed,Medium,Medium,Not prone / not listed,4,9.19,,no,no,,0.02,0.0,0.0,0.0,0.002,,,0.28,0.08,0.48,3.0,0.275,Very low,1342951,0,1126364,1514.0,d214
+Bhiwani,Haryana,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,,,yes,no,,0.018,0.0,0.0,0.0,0.014,6.9,1905,0.44,0.12,0.72,4.9,0.384,Low,1583078,0,1170205,3299.0,d215
+Charki Dadri,Haryana,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,,,yes,no,,0.021,0.0,0.0,0.0,0.016,6.9,1905,0.28,0.08,0.6,4.7,0.385,Low,707731,0,489598,1376.0,d216
+Faridabad,Haryana,High,High,Medium,Not prone / not listed,High,Medium,Not prone / not listed,4,14.96,,yes,no,,0.078,0.0,0.0,0.0,0.016,6.7,1956,0.12,0.08,0.56,4.6,0.145,Very low,2042658,0,1656617,742.0,d217
+Fatehabad,Haryana,Medium,Medium,Medium,Not prone / not listed,Medium,Medium,Not prone / not listed,3,5.84,,no,no,,0.047,0.0,0.0,0.0,0.0,6.9,1905,0.48,0.24,0.56,4.0,0.426,Low,1391971,0,992035,2528.0,d218
+Gurugram,Haryana,High,High,Low,Not prone / not listed,Severe,Medium,Not prone / not listed,4,3.83,,yes,no,,0.035,0.0,0.0,0.0,0.016,6.7,1956,0.2,0.08,0.6,4.7,0.206,Very low,2946375,0,1591684,1259.0,d219
+Hisar,Haryana,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,,,no,no,,0.039,0.0,0.0,0.0,0.009,6.9,1905,0.347,0.16,0.56,4.0,0.359,Low,2491816,0,1692501,4075.0,d220
+Jhajjar,Haryana,High,High,Medium,Not prone / not listed,High,High,Not prone / not listed,4,5.61,,yes,yes,,0.047,0.0,0.0,0.0,0.016,6.7,1956,0.28,0.0,0.6,4.7,0.317,Very low,1325138,0,955342,1903.0,d221
+Jind,Haryana,Medium,Medium,Low,Not prone / not listed,Low,Medium,Not prone / not listed,3,,,no,no,,0.062,0.0,0.0,0.0,0.012,,,0.34,0.04,0.48,3.4,0.379,Low,1436667,0,1343586,2713.0,d222
+Kaithal,Haryana,Medium,Medium,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,3,12.87,,no,no,,0.136,0.026,0.0,0.0,0.004,,,0.28,0.12,0.48,3.4,0.386,Low,1319285,22133,1092618,2316.0,d223
+Karnal,Haryana,Medium,Medium,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,3,5.47,,no,no,,0.122,0.002,0.0,0.0,0.009,,,0.22,0.12,0.48,3.4,0.329,Very low,1642973,1375,1415846,2473.0,d224
+Kurukshetra,Haryana,Medium,High,Low,Not prone / not listed,Low,Medium,Not prone / not listed,4,2.96,,no,no,,0.081,0.013,0.0,0.0,0.0,,,0.28,0.12,0.48,3.0,0.326,Very low,1196750,9570,1021997,1682.0,d225
+Mahendragarh,Haryana,High,Medium,Low,Not prone / not listed,Severe,High,Not prone / not listed,3,0.01,,yes,yes,,0.002,0.0,0.0,0.0,0.013,6.9,1905,0.4,0.12,0.6,4.7,0.348,Low,1243184,0,918827,1934.0,d226
+Nuh,Haryana,High,High,Low,Not prone / not listed,High,Medium,Not prone / not listed,4,,,yes,no,,0.017,0.0,0.0,0.0,0.011,6.7,1956,0.2,0.08,0.64,5.0,0.583,High,825905,0,1117920,1503.0,d227
+Palwal,Haryana,High,High,Medium,Not prone / not listed,High,Medium,Not prone / not listed,4,5.96,,yes,no,,0.077,0.019,0.0,0.0,0.007,6.7,1956,0.24,0.08,0.56,4.6,0.397,Low,955669,4982,1218084,1365.0,d228
+Panchkula,Haryana,Medium,High,Low,Not prone / not listed,Low,Medium,Not prone / not listed,4,4.74,,no,no,,0.001,0.0,0.0,0.0,0.027,,,0.2,0.08,0.48,3.0,0.24,Very low,760943,0,597393,881.0,d229
+Panipat,Haryana,Medium,Medium,Medium,Not prone / not listed,High,Medium,Not prone / not listed,3,12.5,,yes,no,,0.088,0.0,0.0,0.0,0.016,,,0.24,0.0,0.48,3.4,0.261,Very low,1292747,0,1243055,1302.0,d230
+Rewari,Haryana,High,High,Low,Not prone / not listed,High,Medium,Not prone / not listed,4,1.85,,yes,no,,0.007,0.0,0.0,0.0,0.016,6.7,1956,0.32,0.147,0.6,4.7,0.297,Very low,1272161,0,905020,1509.0,d231
+Rohtak,Haryana,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,,,yes,no,,0.046,0.0,0.0,0.0,0.016,,,0.293,0.08,0.6,4.7,0.287,Very low,1222293,0,1026021,1669.0,d232
+Sirsa,Haryana,Medium,Low,Medium,Not prone / not listed,Medium,High,Not prone / not listed,2,8.6,,no,yes,,0.008,0.0,0.0,0.0,0.0,6.9,1905,0.2,0.08,0.64,4.8,0.388,Low,2023511,0,1304078,4272.0,d233
+Sonipat,Haryana,High,High,Medium,Not prone / not listed,High,Medium,Not prone / not listed,4,5.22,,yes,no,,0.07,0.0,0.0,0.0,0.016,6.7,1956,0.24,0.069,0.48,3.4,0.324,Very low,1635346,0,1453270,2156.0,d234
+Yamunanagar,Haryana,Medium,High,Medium,Not prone / not listed,Medium,Low,Not prone / not listed,4,9.42,,no,no,,0.027,0.0,0.0,0.0,0.006,,,0.16,0.02,0.12,0.6,0.354,Low,1169690,0,1199965,1721.0,d235
+Bilaspur,Himachal Pradesh,High,Severe,Medium,Not prone / not listed,Low,Low,High,5,5.41,,no,no,30,0.002,0.0,0.0,0.0,0.037,6.6,1906,0.04,0.0,0.2,1.0,0.327,Very low,526690,0,382523,1166.0,d236
+Chamba,Himachal Pradesh,High,Severe,Low,Not prone / not listed,Medium,Low,High,5,2.21,,no,no,32,0.0,0.0,0.0,0.0,0.373,7.9,1945,0.32,0.12,0.0,0.0,0.436,Low,367356,0,554983,6514.0,d237
+Hamirpur,Himachal Pradesh,Severe,Severe,Low,Not prone / not listed,Low,Low,Severe,5,3.76,,no,no,25,0.001,0.0,0.0,0.0,0.074,7.9,1906,0.08,0.0,0.2,1.0,0.272,Very low,540423,0,450502,1116.0,d238
+Kangra,Himachal Pradesh,High,Severe,Low,Not prone / not listed,Medium,Low,High,5,4.19,,no,no,62,0.003,0.0,0.0,0.0,0.165,7.9,1906,0.22,0.12,0.0,0.0,0.314,Very low,1918436,0,1523876,5741.0,d239
+Kinnaur,Himachal Pradesh,High,High,Medium,Not prone / not listed,Medium,Low,High,4,7.44,,no,no,46,0.0,0.0,0.0,0.0,0.25,6.8,1991,,,0.0,0.0,0.412,Low,78222,0,86203,6503.0,d240
+Kullu,Himachal Pradesh,High,Severe,Low,Not prone / not listed,Medium,Low,High,5,1.18,,no,no,57,0.0,0.0,0.0,0.0,0.125,7.9,1975,0.24,0.0,0.0,0.0,0.36,Low,445931,0,440805,5487.0,d241
+Lahul & Spiti,Himachal Pradesh,Medium,High,Low,Not prone / not listed,Medium,Low,Medium,4,2.35,,no,no,126,0.0,0.0,0.0,0.0,0.247,7.9,1975,0.32,0.12,0.0,0.0,0.439,Low,26278,0,39246,13957.0,d242
+Mandi,Himachal Pradesh,Severe,Severe,Low,Not prone / not listed,Medium,Low,Severe,5,1.67,,no,no,16,0.0,0.0,0.0,0.0,0.072,7.9,1906,0.18,0.01,0.0,0.0,0.333,Very low,1070124,0,999006,3950.0,d243
+Shimla,Himachal Pradesh,High,Severe,Low,Not prone / not listed,Medium,Low,High,5,1.57,,no,no,61,0.0,0.0,0.0,0.0,0.131,6.8,1991,0.216,0.04,0.0,0.0,0.341,Very low,690669,0,812636,5125.0,d244
+Sirmaur,Himachal Pradesh,Medium,High,Low,Not prone / not listed,Medium,Low,Medium,4,4.4,,no,no,88,0.001,0.0,0.0,0.0,0.072,,,0.133,0.013,0.12,0.6,0.397,Low,496678,0,542938,2827.0,d245
+Solan,Himachal Pradesh,High,Severe,Low,Not prone / not listed,Medium,Low,High,5,2.0,,no,no,37,0.001,0.0,0.0,0.0,0.036,6.6,1906,0.16,0.01,0.2,1.0,0.339,Very low,775088,0,573450,1936.0,d246
+Una,Himachal Pradesh,High,Severe,Medium,Not prone / not listed,Low,Low,High,5,5.52,,no,no,70,0.003,0.0,0.0,0.0,0.069,6.6,1906,0.04,0.0,0.2,1.0,0.315,Very low,855942,0,523681,1543.0,d247
+Anantnag,Jammu and Kashmir,High,Severe,Low,Not prone / not listed,Low,Low,High,5,1.48,,no,no,52,0.001,0.0,0.0,0.0,0.218,,,0.04,0.0,0.0,0.0,0.504,Medium,885892,0,980505,2782.0,d248
+Badgam,Jammu and Kashmir,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,1.71,,no,no,119,0.002,0.0,0.0,0.0,0.159,,,0.16,0.0,0.0,0.0,0.451,Medium,913112,0,726612,1245.0,d249
+Bandipura,Jammu and Kashmir,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,,,no,no,,0.003,0.0,0.0,0.0,0.201,7.6,2005,,,0.0,0.0,0.522,Medium,325011,0,549353,3985.0,d250
+Baramula,Jammu and Kashmir,Severe,Severe,Medium,Not prone / not listed,Medium,High,High,5,5.85,,no,yes,58,0.004,0.0,0.0,0.0,0.303,7.6,2005,0.12,0.0,0.0,0.0,0.455,Medium,1022263,0,664697,2062.0,d251
+Doda,Jammu and Kashmir,High,High,Low,Not prone / not listed,High,Low,Medium,4,2.89,,yes,no,79,0.0,0.0,0.0,0.0,0.397,7.9,1945,0.16,0.0,0.0,0.0,0.517,Medium,282268,0,413978,2380.0,d252
+Ganderbal,Jammu and Kashmir,High,Severe,Low,Not prone / not listed,Medium,Low,Not prone / not listed,5,0.59,,no,no,,0.001,0.0,0.0,0.0,0.091,,,0.04,0.0,0.0,0.0,0.267,Very low,404662,0,1069533,1612.0,d253
+Jammu,Jammu and Kashmir,High,High,Medium,Not prone / not listed,Low,Low,Severe,4,8.04,,no,no,14,0.011,0.0,0.0,0.0,0.112,,,0.08,0.04,0.0,0.0,0.362,Low,2492707,0,1462314,2410.0,d254
+Kathua,Jammu and Kashmir,High,High,Low,Not prone / not listed,Low,Low,High,4,3.34,,no,no,42,0.001,0.0,0.0,0.0,0.354,7.9,1945,0.2,0.04,0.08,0.3,0.514,Medium,1003768,0,659799,2502.0,d255
+Kishtwar,Jammu and Kashmir,High,Severe,Low,Not prone / not listed,High,Low,Not prone / not listed,5,1.36,,yes,no,,0.0,0.0,0.0,0.0,0.348,7.9,1945,0.173,0.013,0.0,0.0,0.58,High,177117,0,381652,8176.0,d256
+Kulgam,Jammu and Kashmir,Medium,High,Low,Not prone / not listed,Low,Low,Not prone / not listed,4,1.6,,no,no,,0.0,0.0,0.0,0.0,0.217,,,0.12,0.0,0.0,0.0,0.529,Medium,357413,0,309115,957.0,d257
+Kupwara,Jammu and Kashmir,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.82,,no,no,132,0.0,0.0,0.0,0.0,0.504,7.6,2005,0.13,0.01,0.0,0.0,0.607,High,644311,0,896417,2745.0,d258
+Mirpur,Jammu and Kashmir,Medium,High,Low,Not prone / not listed,Low,Low,Not prone / not listed,4,3.28,,no,no,,0.003,0.0,0.0,0.0,0.167,,,0.167,0.007,0.0,0.0,0.663,Very high,2140,0,22099,3623.0,d259
+Muzaffarabad,Jammu and Kashmir,Medium,High,Low,Not prone / not listed,Low,Low,Not prone / not listed,4,0.97,,no,no,,0.0,0.0,0.0,0.0,0.659,7.6,2005,0.093,0.0,0.0,0.0,0.667,Very high,1740,0,1367,4765.0,d260
+Pulwama,Jammu and Kashmir,High,Severe,Medium,Not prone / not listed,Low,Low,High,5,7.59,,no,no,27,0.002,0.0,0.0,0.0,0.144,,,0.04,0.0,0.0,0.0,0.434,Low,612672,0,746572,897.0,d261
+Punch,Jammu and Kashmir,High,High,Low,Not prone / not listed,Low,Low,Severe,4,0.63,,no,no,6,0.0,0.0,0.0,0.0,0.354,7.6,2005,0.097,0.0,0.0,0.0,0.646,High,525905,0,503291,4247.0,d262
+Rajauri,Jammu and Kashmir,High,High,Medium,Not prone / not listed,Low,Low,Severe,4,7.83,,no,no,4,0.0,0.0,0.0,0.0,0.142,,,0.19,0.0,0.0,0.0,0.64,High,913999,0,671221,2638.0,d263
+Ramban,Jammu and Kashmir,High,High,Medium,Not prone / not listed,High,Low,Not prone / not listed,4,5.59,,yes,no,,0.0,0.0,0.0,0.0,0.327,,,0.12,0.0,0.0,0.0,0.591,High,299882,0,319734,1318.0,d264
+Riasi,Jammu and Kashmir,High,High,Low,Not prone / not listed,High,Low,Not prone / not listed,4,3.49,,yes,no,,0.0,0.0,0.0,0.0,0.209,,,0.264,0.112,0.0,0.0,0.634,High,419841,0,286455,1933.0,d265
+Samba,Jammu and Kashmir,High,High,Low,Not prone / not listed,Low,High,Not prone / not listed,4,3.83,,no,yes,,0.002,0.0,0.0,0.0,0.186,6.4,1945,0.133,0.027,0.08,0.3,0.407,Low,576444,0,343089,928.0,d266
+Shupiyan,Jammu and Kashmir,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,,,no,no,,0.0,0.0,0.0,0.0,0.17,,,0.16,0.0,0.0,0.0,0.49,Medium,293386,0,339763,761.0,d267
+Srinagar,Jammu and Kashmir,High,Severe,High,Not prone / not listed,Medium,Low,Medium,5,25.1,,no,no,98,0.017,0.0,0.0,0.0,0.131,,,0.13,0.0,0.0,0.0,0.224,Very low,1093762,0,281074,286.0,d268
+Udhampur,Jammu and Kashmir,Severe,High,Low,Not prone / not listed,High,Low,Severe,4,0.33,,yes,no,17,0.0,0.0,0.0,0.0,0.345,6.4,1945,0.128,0.004,0.0,0.0,0.576,High,869246,0,535843,2284.0,d269
+Bokaro,Jharkhand,Medium,Medium,Medium,Not prone / not listed,Medium,High,Not prone / not listed,3,6.96,,no,yes,,0.005,0.0,0.039,0.039,0.0,,,0.08,0.0,0.44,2.9,0.537,Medium,2714081,0,2105947,2880.0,d270
+Chatra,Jharkhand,Medium,Medium,Low,Not prone / not listed,Low,Medium,Not prone / not listed,3,4.43,,no,no,,0.001,0.0,0.022,0.022,0.0,,,0.12,0.0,0.4,3.0,0.819,Very high,1312986,0,1084051,3796.0,d271
+Deoghar,Jharkhand,Medium,Medium,Medium,Not prone / not listed,Medium,Medium,Not prone / not listed,3,10.35,,no,no,,0.002,0.0,0.043,0.04,0.0,,,0.24,0.0,0.4,3.0,0.723,Very high,1979524,0,1512082,2485.0,d272
+Dhanbad,Jharkhand,Medium,Medium,Medium,Not prone / not listed,Medium,Medium,Not prone / not listed,3,6.53,,no,no,,0.013,0.0,0.03,0.03,0.0,,,0.06,0.0,0.36,2.2,0.451,Medium,3456771,0,2561644,2038.0,d273
+Dumka,Jharkhand,Medium,Medium,Medium,Not prone / not listed,Medium,Low,Not prone / not listed,3,6.08,,no,no,,0.013,0.0,0.06,0.043,0.0,,,0.24,0.04,0.24,1.4,0.873,Very high,1562900,0,1330435,3760.0,d274
+East Singhbhum,Jharkhand,Medium,Low,Low,Not prone / not listed,Medium,High,Not prone / not listed,2,,,no,yes,,0.047,0.021,0.097,0.066,0.0,,,0.12,0.0,0.28,1.4,0.491,Medium,2746282,44408,2279729,3556.0,d275
+Garhwa,Jharkhand,High,Medium,Low,Not prone / not listed,High,High,Not prone / not listed,3,3.43,,yes,yes,,0.014,0.001,0.002,0.002,0.0,,,0.2,0.01,0.32,3.0,0.854,Very high,1630688,218,1323251,4102.0,d276
+Giridih,Jharkhand,Medium,Medium,Medium,Not prone / not listed,Medium,Medium,Not prone / not listed,3,12.89,,no,no,,0.002,0.0,0.022,0.022,0.0,,,0.217,0.011,0.4,3.0,0.683,Very high,2890603,0,2449786,4968.0,d277
+Godda,Jharkhand,High,High,Medium,Not prone / not listed,Medium,High,Not prone / not listed,4,7.46,,no,yes,,0.128,0.099,0.049,0.023,0.005,,,0.213,0.027,0.24,1.4,0.872,Very high,1177456,149698,1344133,2284.0,d278
+Gumla,Jharkhand,Low,Low,Low,Not prone / not listed,Low,Medium,Not prone / not listed,2,2.17,,no,no,,0.001,0.0,0.041,0.009,0.0,,,0.053,0.0,0.48,3.6,0.784,Very high,1232961,0,1026231,5360.0,d279
+Hazaribagh,Jharkhand,High,Medium,Medium,Not prone / not listed,Medium,Severe,Not prone / not listed,3,6.21,,no,yes,,0.001,0.0,0.022,0.022,0.0,,,0.176,0.0,0.44,2.8,0.592,High,2569723,0,1918546,4337.0,d280
+Jamtara,Jharkhand,Medium,Medium,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,3,6.87,,no,no,,0.008,0.0,0.047,0.042,0.0,,,0.208,0.0,0.4,3.0,0.778,Very high,868311,0,838169,1808.0,d281
+Khunti,Jharkhand,Medium,Low,Low,Not prone / not listed,Medium,High,Not prone / not listed,2,3.35,,no,yes,,0.001,0.0,0.047,0.022,0.0,,,0.28,0.04,0.4,2.7,0.769,Very high,602587,0,561680,2635.0,d282
+Koderma,Jharkhand,Medium,Medium,Medium,Not prone / not listed,Medium,Medium,Not prone / not listed,3,7.71,,no,no,,0.002,0.0,0.02,0.02,0.0,,,0.166,0.023,0.44,2.8,0.608,High,990252,0,484406,1641.0,d283
+Latehar,Jharkhand,High,Medium,Low,Not prone / not listed,High,High,Not prone / not listed,3,2.92,,yes,yes,,0.001,0.0,0.016,0.015,0.0,,,0.08,0.0,0.48,3.6,0.821,Very high,1059901,0,731649,4243.0,d284
+Lohardaga,Jharkhand,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,1.89,,no,no,,0.001,0.0,0.031,0.022,0.0,,,0.087,0.0,0.48,3.6,0.768,Very high,627549,0,461626,1500.0,d285
+Pakur,Jharkhand,Medium,Medium,Medium,Not prone / not listed,Medium,Low,Not prone / not listed,3,5.64,,no,no,,0.098,0.064,0.064,0.025,0.0,,,0.32,0.12,0.24,1.4,0.863,Very high,739791,115518,897133,1801.0,d286
+Palamu,Jharkhand,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,3.62,,yes,no,,0.01,0.0,0.02,0.02,0.0,,,0.189,0.013,0.4,3.0,0.821,Very high,2193506,0,1933941,4420.0,d287
+Ramgarh,Jharkhand,Medium,Medium,Medium,Not prone / not listed,Medium,Medium,Not prone / not listed,3,6.45,,no,no,,0.001,0.0,0.023,0.023,0.0,,,0.17,0.0,0.44,2.9,0.534,Medium,1444445,0,967071,1394.0,d288
+Ranchi,Jharkhand,Medium,Medium,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,3,3.54,,no,no,,0.001,0.0,0.034,0.022,0.0,,,0.156,0.008,0.48,3.6,0.568,High,4328970,0,2872773,4992.0,d289
+Sahibganj,Jharkhand,Medium,High,Medium,Not prone / not listed,Medium,Low,Not prone / not listed,4,11.53,,no,no,,0.285,0.287,0.049,0.022,0.013,,,0.253,0.067,0.04,0.2,0.858,Very high,1143723,524297,1170617,2191.0,d290
+Saraikela-Kharsawan,Jharkhand,Medium,Low,Medium,Not prone / not listed,Medium,High,Not prone / not listed,2,8.8,,no,yes,,0.006,0.0,0.078,0.037,0.0,,,0.133,0.027,0.4,2.7,0.679,Very high,1538588,0,1074847,2659.0,d291
+Simdega,Jharkhand,Medium,Low,Low,Not prone / not listed,Medium,High,Not prone / not listed,2,3.07,,no,yes,,0.002,0.0,0.042,0.005,0.0,,,0.09,0.0,0.36,2.9,0.805,Very high,815819,0,599360,3778.0,d292
+West Singhbhum,Jharkhand,Low,Low,Low,Not prone / not listed,Low,Medium,Not prone / not listed,2,,,no,no,,0.003,0.0,0.076,0.041,0.0,,,0.144,0.02,0.4,2.7,0.814,Very high,1964777,0,1505617,7224.0,d293
+Bagalkot,Karnataka,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,3.54,,yes,no,,0.075,0.044,0.0,0.0,0.0,,,0.28,0.08,0.0,0.0,0.533,Medium,2147358,86437,1886912,6563.0,d294
+Ballari,Karnataka,High,Low,Medium,Not prone / not listed,Severe,Low,Not prone / not listed,2,6.72,,yes,no,,0.026,0.003,0.0,0.0,0.0,,,0.213,0.047,0.08,0.3,0.495,Medium,1132594,1545,1231049,4246.0,d295
+Belagavi,Karnataka,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,2.84,,yes,no,,0.048,0.03,0.0,0.0,0.0,,,0.264,0.06,0.0,0.0,0.467,Medium,5273561,178739,4782482,13405.0,d296
+Bengaluru (Rural),Karnataka,High,Low,Low,Not prone / not listed,Severe,Low,Not prone / not listed,2,1.08,,yes,no,,0.005,0.0,0.011,0.011,0.0,,,0.16,0.08,0.0,0.0,0.269,Very low,1743236,0,1040151,2298.0,d297
+Bengaluru (Urban),Karnataka,Medium,Low,Low,Not prone / not listed,High,Low,Not prone / not listed,2,,,yes,no,,0.007,0.0,0.0,0.0,0.0,,,0.28,0.04,0.0,0.0,0.077,Very low,8666702,0,9515980,2194.0,d298
+Bidar,Karnataka,Medium,Medium,Low,Not prone / not listed,Medium,Low,Not prone / not listed,3,1.27,,no,no,,0.008,0.0,0.0,0.0,0.038,6.2,1993,0.24,0.0,0.04,0.3,0.57,High,1276122,0,1702980,5444.0,d299
+Chamarajanagara,Karnataka,High,Low,Low,Not prone / not listed,Severe,Low,Not prone / not listed,2,0.81,,yes,no,,0.011,0.0,0.013,0.0,0.0,,,0.24,0.08,0.0,0.0,0.629,High,1097347,0,1026504,5641.0,d300
+Chikkaballapura,Karnataka,High,Low,Low,Not prone / not listed,Severe,Low,Not prone / not listed,2,0.04,,yes,no,,0.003,0.0,0.018,0.018,0.0,,,0.263,0.074,0.0,0.0,0.496,Medium,1558120,0,1264335,4244.0,d301
+Chikkamagaluru,Karnataka,Medium,Low,Low,Not prone / not listed,High,Low,Medium,2,2.13,,yes,no,92,0.004,0.0,0.022,0.022,0.0,,,0.28,0.04,0.0,0.0,0.407,Low,1700641,0,1144694,7214.0,d302
+Chitradurga,Karnataka,High,Low,Medium,Not prone / not listed,Severe,Low,Not prone / not listed,2,6.51,,yes,no,,0.016,0.0,0.021,0.021,0.0,,,0.297,0.137,0.0,0.0,0.493,Medium,1894898,0,1660148,8437.0,d303
+Dakshina Kannada,Karnataka,Medium,Medium,Low,Medium,Low,Low,High,3,4.25,P3,no,no,54,0.003,0.0,0.022,0.022,0.0,,,0.28,0.04,0.0,0.0,0.237,Very low,4191804,0,2160178,4847.0,d304
+Davanagere,Karnataka,High,Low,Low,Not prone / not listed,Severe,Low,Not prone / not listed,2,3.36,,yes,no,,0.029,0.013,0.022,0.022,0.0,,,0.253,0.04,0.0,0.0,0.407,Low,1443314,37298,1465020,4483.0,d305
+Dharwad,Karnataka,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,2.46,,yes,no,,0.008,0.0,0.0,0.0,0.0,,,0.253,0.12,0.0,0.0,0.278,Very low,1493303,0,1836655,4258.0,d306
+Gadag,Karnataka,High,Low,Low,Not prone / not listed,Severe,Low,Not prone / not listed,2,3.76,,yes,no,,0.029,0.013,0.0,0.0,0.0,,,0.267,0.08,0.0,0.0,0.519,Medium,981208,19543,1072611,4658.0,d307
+Hassan,Karnataka,High,Low,Low,Not prone / not listed,High,Low,High,2,1.04,,yes,no,53,0.011,0.0,0.021,0.021,0.0,,,0.255,0.06,0.0,0.0,0.386,Low,2796436,0,1777980,6821.0,d308
+Haveri,Karnataka,High,Low,Low,Not prone / not listed,Severe,Low,Medium,2,3.12,,yes,no,124,0.052,0.031,0.001,0.001,0.0,,,0.392,0.152,0.0,0.0,0.423,Low,1525345,50717,1598953,4821.0,d309
+Kalaburagi,Karnataka,High,Medium,Low,Not prone / not listed,Severe,Low,Not prone / not listed,3,2.55,,yes,no,,0.022,0.003,0.0,0.0,0.026,6.2,1993,0.194,0.011,0.12,0.5,0.52,Medium,2242006,9968,2566090,10955.0,d310
+Kodagu,Karnataka,High,Medium,Low,Not prone / not listed,Medium,Low,Severe,3,1.95,,no,no,12,0.006,0.0,0.008,0.008,0.0,,,0.24,0.107,0.0,0.0,0.369,Low,1000040,0,568578,4101.0,d311
+Kolara,Karnataka,High,Low,Low,Not prone / not listed,Severe,Low,Not prone / not listed,2,1.41,,yes,no,,0.013,0.0,0.011,0.0,0.0,,,0.25,0.03,0.04,0.2,0.441,Low,1858838,0,1531916,3980.0,d312
+Koppal,Karnataka,Medium,Low,Low,Not prone / not listed,High,Low,Not prone / not listed,2,2.94,,yes,no,,0.011,0.002,0.0,0.0,0.0,,,0.251,0.114,0.08,0.3,0.558,Medium,1406155,760,1392897,5579.0,d313
+Mandya,Karnataka,High,Low,Low,Not prone / not listed,Severe,Low,Not prone / not listed,2,1.77,,yes,no,,0.027,0.0,0.002,0.002,0.0,,,0.46,0.28,0.0,0.0,0.376,Low,2286678,0,1807173,4955.0,d314
+Mysuru,Karnataka,Medium,Low,Low,Not prone / not listed,High,Low,Not prone / not listed,2,1.85,,yes,no,,0.043,0.004,0.0,0.0,0.0,,,0.26,0.043,0.0,0.0,0.365,Low,3268975,7587,2989371,6310.0,d315
+Raichur,Karnataka,Medium,Low,Low,Not prone / not listed,High,Low,Not prone / not listed,2,3.15,,yes,no,,0.013,0.0,0.0,0.0,0.0,,,0.247,0.05,0.12,0.4,0.64,High,1926098,0,1926535,8439.0,d316
+Ramanagara,Karnataka,Medium,Low,Low,Not prone / not listed,High,Low,Not prone / not listed,2,1.08,,yes,no,,0.009,0.0,0.001,0.0,0.0,,,0.35,0.07,0.0,0.0,0.405,Low,1701351,0,1112073,3520.0,d317
+Shivamogga,Karnataka,Medium,Medium,Low,Not prone / not listed,Medium,Low,Medium,3,3.31,,no,no,103,0.008,0.0,0.017,0.017,0.0,,,0.274,0.054,0.0,0.0,0.405,Low,2455129,660,1763470,8479.0,d318
+Tumakuru,Karnataka,High,Low,Low,Not prone / not listed,Severe,Low,Not prone / not listed,2,1.66,,yes,no,,0.01,0.0,0.02,0.02,0.0,,,0.27,0.08,0.01,0.1,0.456,Medium,3913308,0,2673469,10600.0,d319
+Udupi,Karnataka,Medium,Medium,Medium,Medium,Medium,Low,Medium,3,5.95,P3,no,no,77,0.002,0.0,0.022,0.022,0.0,,,0.14,0.017,0.0,0.0,0.294,Very low,2964858,0,1070943,3579.0,d320
+Uttara Kannada,Karnataka,Medium,Medium,Low,Medium,Medium,Low,Medium,3,2.7,P3,no,no,116,0.003,0.0,0.0,0.0,0.0,,,0.194,0.016,0.0,0.0,0.413,Low,1715141,0,1446871,10299.0,d321
+Vijayanagara,Karnataka,High,Low,Medium,Not prone / not listed,Severe,Low,Not prone / not listed,2,6.72,,yes,no,,0.025,0.009,0.004,0.004,0.0,,,0.251,0.078,0.02,0.1,0.468,Medium,1252707,11669,1692812,5648.0,d322
+Vijayapura,Karnataka,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,3.23,,yes,no,,0.024,0.01,0.0,0.0,0.0,6.2,1993,0.27,0.053,0.0,0.0,0.57,High,2828602,18979,2176818,10492.0,d323
+Yadgir,Karnataka,High,Low,Low,Not prone / not listed,Severe,Low,Not prone / not listed,2,2.69,,yes,no,,0.025,0.0,0.0,0.0,0.007,,,0.243,0.034,0.12,0.4,0.7,Very high,1020984,0,1172585,5275.0,d324
+Alappuzha,Kerala,Medium,Medium,Medium,Medium,Low,Low,Medium,3,12.85,P3,no,no,138,0.26,0.138,0.001,0.0,0.0,,,0.1,0.0,0.0,0.0,0.267,Very low,2734509,255125,2091218,1420.0,d325
+Ernakulam,Kerala,High,Medium,Medium,Low,High,Low,Severe,3,11.35,P4,no,no,15,0.101,0.03,0.0,0.0,0.0,,,0.08,0.0,0.0,0.0,0.221,Very low,5107200,402028,3414803,3060.0,d326
+Idukki,Kerala,High,Medium,Low,Low,Medium,Low,Severe,3,2.13,P4,no,no,18,0.002,0.0,0.019,0.0,0.0,,,0.16,0.04,0.0,0.0,0.388,Low,964599,0,986173,4357.0,d327
+Kannur,Kerala,Medium,Medium,Medium,Medium,Medium,Low,High,3,6.43,P3,no,no,26,0.011,0.0,0.0,0.0,0.0,,,0.16,0.01,0.0,0.0,0.27,Very low,2612172,0,2512640,2967.0,d328
+Kasaragod,Kerala,Medium,Medium,Medium,Low,Low,Low,High,3,7.16,P4,no,no,44,0.004,0.0,0.018,0.018,0.0,,,0.064,0.0,0.0,0.0,0.311,Very low,1860399,0,1302390,1993.0,d329
+Kollam,Kerala,High,Medium,Medium,Medium,High,Low,High,3,5.44,P3,no,no,48,0.051,0.012,0.034,0.008,0.0,,,0.16,0.0,0.0,0.0,0.291,Very low,2891011,34108,2623737,2484.0,d330
+Kottayam,Kerala,High,Medium,Medium,Low,Medium,Low,Severe,3,5.11,P4,no,no,24,0.076,0.024,0.009,0.0,0.0,,,0.19,0.04,0.0,0.0,0.229,Very low,2360363,86808,1969030,2206.0,d331
+Kozhikode,Kerala,High,Medium,Medium,Medium,High,Low,Severe,3,9.18,P3,no,no,10,0.039,0.003,0.0,0.0,0.0,,,0.12,0.02,0.0,0.0,0.251,Very low,1935655,15179,3078326,2348.0,d332
+Malappuram,Kerala,High,Medium,Medium,Medium,Medium,Low,Severe,3,7.92,P3,no,no,7,0.081,0.044,0.0,0.0,0.0,,,0.14,0.01,0.0,0.0,0.255,Very low,3230347,210843,4088463,3555.0,d333
+Palakkad,Kerala,High,Medium,Medium,Low,Medium,Low,Severe,3,5.32,P4,no,no,5,0.032,0.001,0.0,0.0,0.0,,,0.2,0.04,0.0,0.0,0.318,Very low,3065097,5550,2820699,4483.0,d334
+Pathanamthitta,Kerala,Medium,Medium,Medium,Low,Low,Low,High,3,5.6,P4,no,no,33,0.046,0.028,0.028,0.003,0.0,,,0.155,0.025,0.0,0.0,0.28,Very low,1610539,155928,1218145,2651.0,d335
+Thiruvananthapuram,Kerala,High,Medium,Low,Medium,High,Low,High,3,4.42,P3,no,no,28,0.041,0.002,0.057,0.022,0.0,,,0.13,0.04,0.0,0.0,0.298,Very low,3567760,5658,3290526,2193.0,d336
+Thrissur,Kerala,High,Medium,Medium,Medium,High,Low,Severe,3,5.98,P3,no,no,3,0.094,0.009,0.0,0.0,0.0,,,0.142,0.018,0.0,0.0,0.238,Very low,4328693,52571,3107142,3031.0,d337
+Wayanad,Kerala,High,Medium,Low,Low,Medium,Low,Severe,3,3.82,P4,no,no,13,0.023,0.0,0.0,0.0,0.0,,,0.296,0.12,0.0,0.0,0.443,Low,797528,0,821977,2131.0,d338
+Kargil,Ladakh,Medium,High,Low,Not prone / not listed,Low,Low,Medium,4,2.66,,no,no,123,0.0,0.0,0.0,0.0,0.132,7.9,1905,,,0.0,0.0,0.583,High,121776,0,172862,14206.0,d339
+Leh,Ladakh,Medium,High,Low,Not prone / not listed,Low,Low,Medium,4,1.51,,no,no,136,0.0,0.0,0.01,0.01,0.213,7.9,2005,0.2,0.01,0.0,0.0,0.516,Medium,279265,0,165719,154130.0,d340
+Lakshadweep,Lakshadweep,Medium,,Low,High,Medium,Low,Not prone / not listed,,,P2,no,no,,0.0,0.0,0.042,0.023,0.0,,,,,0.0,0.0,0.392,Low,48450,0,2707,30.0,d341
+Agar Malwa,Madhya Pradesh,Medium,Low,Low,Not prone / not listed,High,Medium,Not prone / not listed,2,1.57,,yes,no,,0.006,0.0,0.0,0.0,0.0,,,0.2,0.08,0.36,2.3,0.615,High,631059,0,657076,2733.0,d342
+Alirajpur,Madhya Pradesh,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,0.72,,yes,no,,0.002,0.0,0.007,0.0,0.0,,,0.208,0.056,0.08,0.5,0.743,Very high,1158361,0,734216,3336.0,d343
+Anuppur,Madhya Pradesh,Medium,Medium,Medium,Not prone / not listed,High,Medium,Not prone / not listed,3,8.47,,yes,no,,0.001,0.0,0.0,0.0,0.009,6.1,1927,0.11,0.0,0.28,1.8,0.713,Very high,1252961,0,748775,3790.0,d344
+Ashoknagar,Madhya Pradesh,Medium,Low,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,2,1.7,,no,no,,0.011,0.0,0.0,0.0,0.0,,,0.16,0.0,0.6,4.8,0.658,High,963938,0,849112,4746.0,d345
+Balaghat,Madhya Pradesh,Low,Low,Low,Not prone / not listed,Low,Medium,Not prone / not listed,2,1.22,,no,no,,0.024,0.0,0.011,0.0,0.0,,,0.16,0.02,0.28,1.9,0.7,Very high,2317583,116,1702151,9245.0,d346
+Barwani,Madhya Pradesh,Medium,Medium,Low,Not prone / not listed,Medium,Low,Not prone / not listed,3,1.99,,no,no,,0.003,0.0,0.0,0.0,0.0,6.1,1938,0.16,0.04,0.0,0.2,0.767,Very high,1653950,0,1388148,5444.0,d347
+Betul,Madhya Pradesh,High,Medium,Low,Not prone / not listed,Severe,Medium,Not prone / not listed,3,0.6,,yes,no,,0.002,0.0,0.006,0.0,0.0,,,0.17,0.03,0.16,1.0,0.7,Very high,2068762,0,1576808,10059.0,d348
+Bhind,Madhya Pradesh,High,Low,High,Not prone / not listed,High,High,Not prone / not listed,2,26.78,,no,no,,0.096,0.001,0.0,0.0,0.0,,,0.4,0.04,0.76,7.9,0.543,Medium,1348347,1911,1707105,4466.0,d349
+Bhopal,Madhya Pradesh,Medium,Low,Low,Not prone / not listed,Medium,High,Not prone / not listed,2,0.1,,no,yes,,0.004,0.0,0.0,0.0,0.0,,,0.2,0.0,0.28,1.9,0.271,Very low,3012685,0,2329499,2766.0,d350
+Burhanpur,Madhya Pradesh,High,Medium,Low,Not prone / not listed,Severe,Medium,Not prone / not listed,3,0.28,,yes,no,,0.003,0.0,0.0,0.0,0.0,6.1,1938,0.2,0.0,0.16,0.9,0.676,Very high,652375,0,766527,3231.0,d351
+Chhatarpur,Madhya Pradesh,High,Low,Low,Not prone / not listed,Low,Severe,Not prone / not listed,2,2.63,,no,yes,,0.016,0.0,0.0,0.0,0.0,,,0.2,0.0,0.64,5.7,0.671,Very high,1958657,0,1774148,8702.0,d352
+Chhindwara,Madhya Pradesh,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,1.17,,no,no,,0.001,0.0,0.022,0.0,0.0,,,0.187,0.007,0.24,1.4,0.682,Very high,2252316,0,1742521,9833.0,d353
+Damoh,Madhya Pradesh,Medium,Medium,Medium,Not prone / not listed,Medium,Medium,Not prone / not listed,3,7.85,,no,no,,0.048,0.0,0.0,0.0,0.007,,,0.24,0.008,0.28,1.9,0.733,Very high,1320717,0,1261212,7315.0,d354
+Datia,Madhya Pradesh,High,Low,High,Not prone / not listed,High,High,Not prone / not listed,2,15.87,,yes,no,,0.025,0.0,0.0,0.0,0.0,,,0.28,0.12,0.8,7.6,0.515,Medium,818904,0,1117883,3011.0,d355
+Dewas,Madhya Pradesh,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,0.42,,yes,no,,0.005,0.0,0.0,0.0,0.0,,,0.24,0.04,0.16,1.0,0.573,High,2170333,0,1581152,7006.0,d356
+Dhar,Madhya Pradesh,High,Medium,Low,Not prone / not listed,Severe,High,Not prone / not listed,3,1.76,,yes,yes,,0.004,0.0,0.0,0.0,0.0,6.1,1938,0.229,0.011,0.12,0.7,0.675,Very high,3128256,0,2191891,8154.0,d357
+Dindori,Madhya Pradesh,Medium,Medium,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,3,7.2,,no,no,,0.001,0.0,0.0,0.0,0.01,6.1,1927,0.091,0.0,0.24,1.7,0.818,Very high,747104,0,714130,5749.0,d358
+Guna,Madhya Pradesh,Medium,Low,Low,Not prone / not listed,Medium,High,Not prone / not listed,2,1.52,,no,no,,0.004,0.0,0.0,0.0,0.0,,,0.19,0.01,0.6,4.8,0.641,High,1400253,0,1258537,6381.0,d359
+Gwalior,Madhya Pradesh,High,Low,Low,Not prone / not listed,Medium,Severe,Not prone / not listed,2,3.18,,no,yes,,0.007,0.0,0.0,0.0,0.0,,,0.18,0.0,0.76,7.9,0.298,Very low,2262710,0,1774441,4563.0,d360
+Harda,Madhya Pradesh,Medium,Medium,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,3,1.06,,no,no,,0.017,0.0,0.0,0.0,0.0,,,0.2,0.0,0.28,1.2,0.606,High,659595,0,573743,3336.0,d361
+Indore,Madhya Pradesh,Medium,Medium,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,3,0.69,,no,no,,0.002,0.0,0.0,0.0,0.0,6.1,1938,0.187,0.0,0.12,0.7,0.225,Very low,4177970,0,3244021,3904.0,d362
+Jabalpur,Madhya Pradesh,Medium,Medium,Medium,Not prone / not listed,High,Medium,Not prone / not listed,3,5.37,,no,no,,0.118,0.025,0.0,0.0,0.016,,,0.28,0.013,0.28,1.9,0.398,Low,2816759,26530,2439746,5094.0,d363
+Jhabua,Madhya Pradesh,High,Low,Low,Not prone / not listed,High,High,Not prone / not listed,2,1.05,,yes,yes,,0.002,0.0,0.005,0.0,0.0,,,0.2,0.02,0.08,0.5,0.767,Very high,1658958,0,1029852,3446.0,d364
+Katni,Madhya Pradesh,Medium,Medium,Low,Not prone / not listed,Medium,High,Not prone / not listed,3,4.68,,no,yes,,0.021,0.0,0.0,0.0,0.02,,,0.24,0.02,0.32,2.0,0.675,Very high,1488044,0,1300102,5071.0,d365
+Khandwa,Madhya Pradesh,High,Medium,Low,Not prone / not listed,Severe,Medium,Not prone / not listed,3,1.67,,yes,no,,0.005,0.0,0.0,0.0,0.0,6.1,1938,0.19,0.017,0.16,0.9,0.739,Very high,1530739,0,1318229,7470.0,d366
+Khargone,Madhya Pradesh,High,Medium,Low,Not prone / not listed,Severe,Medium,Not prone / not listed,3,0.73,,yes,no,,0.005,0.0,0.0,0.0,0.0,6.1,1938,0.183,0.011,0.16,0.7,0.712,Very high,2238056,0,1875083,8012.0,d367
+Maihar,Madhya Pradesh,Medium,Low,Low,Not prone / not listed,Low,High,Not prone / not listed,2,1.36,,no,no,,0.021,0.0,0.0,0.0,0.016,,,0.16,0.0,0.52,4.2,0.586,High,906429,0,663115,2241.0,d368
+Mandla,Madhya Pradesh,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,4.7,,no,no,,0.013,0.0,0.0,0.0,0.012,,,0.155,0.016,0.28,1.9,0.809,Very high,1312255,0,1054138,7510.0,d369
+Mandsaur,Madhya Pradesh,Low,Low,Low,Not prone / not listed,Low,Medium,Not prone / not listed,2,4.79,,no,no,,0.009,0.0,0.0,0.0,0.0,,,0.28,0.04,0.36,2.0,0.536,Medium,1750811,0,1317078,5555.0,d370
+Mauganj,Madhya Pradesh,Medium,Low,Low,Not prone / not listed,Medium,High,Not prone / not listed,2,1.05,,no,no,,0.012,0.0,0.0,0.0,0.0,,,0.12,0.0,0.52,4.2,0.626,High,704684,0,707786,1889.0,d371
+Morena,Madhya Pradesh,High,Low,High,Not prone / not listed,Medium,High,Not prone / not listed,2,15.56,,no,no,,0.037,0.008,0.0,0.0,0.0,,,0.232,0.016,0.88,7.6,0.566,High,1645028,4896,1963753,4987.0,d372
+Narmadapuram,Madhya Pradesh,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,1.47,,no,no,,0.061,0.008,0.005,0.0,0.0,,,0.236,0.004,0.28,1.2,0.566,High,1475580,7417,1240307,6704.0,d373
+Narsimhapur,Madhya Pradesh,Medium,Medium,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,3,2.96,,no,no,,0.093,0.01,0.008,0.0,0.008,,,0.16,0.017,0.24,1.6,0.611,High,1404559,14487,1089446,5124.0,d374
+Neemuch,Madhya Pradesh,Low,Low,Low,Not prone / not listed,Low,Medium,Not prone / not listed,2,,,no,no,,0.004,0.0,0.0,0.0,0.0,,,0.272,0.0,0.36,2.0,0.533,Medium,1128653,0,857417,4285.0,d375
+Niwari,Madhya Pradesh,Medium,Low,Low,Not prone / not listed,Medium,High,Not prone / not listed,2,1.36,,no,no,,0.011,0.0,0.0,0.0,0.0,,,0.24,0.12,0.8,7.6,0.709,Very high,533738,0,378721,1318.0,d376
+Pandhurna,Madhya Pradesh,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,1.17,,no,no,,0.002,0.0,0.022,0.0,0.0,,,0.2,0.0,0.24,1.2,0.679,Very high,414292,0,352526,1985.0,d377
+Panna,Madhya Pradesh,Medium,Low,Medium,Not prone / not listed,Low,High,Not prone / not listed,2,7.77,,no,no,,0.031,0.0,0.0,0.0,0.002,,,0.226,0.009,0.64,5.0,0.775,Very high,1131606,0,1025297,7084.0,d378
+Raisen,Madhya Pradesh,Medium,Medium,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,3,2.3,,no,no,,0.045,0.006,0.0,0.0,0.0,,,0.14,0.0,0.36,2.2,0.613,High,1484420,9331,1354990,8479.0,d379
+Rajgarh,Madhya Pradesh,Low,Low,Low,Not prone / not listed,Low,Medium,Not prone / not listed,2,2.61,,no,no,,0.006,0.0,0.0,0.0,0.0,,,0.27,0.04,0.36,2.3,0.716,Very high,1664625,0,1556404,6165.0,d380
+Ratlam,Madhya Pradesh,Medium,Low,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,2,0.86,,no,no,,0.003,0.0,0.0,0.0,0.0,,,0.26,0.04,0.16,0.8,0.625,High,2026550,0,1463102,4852.0,d381
+Rewa,Madhya Pradesh,Medium,Low,Low,Not prone / not listed,Low,High,Not prone / not listed,2,1.05,,no,no,,0.057,0.004,0.0,0.0,0.005,,,0.22,0.0,0.52,4.2,0.625,High,2558759,5914,1661425,4432.0,d382
+Sagar,Madhya Pradesh,Medium,Low,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,2,2.1,,no,no,,0.016,0.0,0.0,0.0,0.001,,,0.208,0.015,0.28,1.9,0.617,High,2217758,0,2373889,10243.0,d383
+Satna,Madhya Pradesh,Medium,Low,Low,Not prone / not listed,Low,High,Not prone / not listed,2,1.36,,no,no,,0.013,0.0,0.0,0.0,0.005,,,0.213,0.017,0.64,5.0,0.585,High,2088791,0,1561341,5284.0,d384
+Sehore,Madhya Pradesh,Medium,Medium,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,3,0.97,,no,no,,0.024,0.001,0.0,0.0,0.0,,,0.205,0.014,0.227,1.2,0.605,High,1971541,1127,1315762,6548.0,d385
+Seoni,Madhya Pradesh,Medium,Medium,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,3,1.46,,no,no,,0.008,0.0,0.015,0.0,0.009,,,0.13,0.021,0.24,1.7,0.728,Very high,2061723,0,1382166,8752.0,d386
+Shahdol,Madhya Pradesh,Medium,Medium,Medium,Not prone / not listed,High,Medium,Not prone / not listed,3,6.52,,yes,no,,0.01,0.0,0.0,0.0,0.016,6.1,1927,0.144,0.0,0.28,1.8,0.777,Very high,1943077,0,1062200,5668.0,d387
+Shajapur,Madhya Pradesh,High,Low,Low,Not prone / not listed,Severe,Medium,Not prone / not listed,2,0.91,,yes,no,,0.008,0.0,0.0,0.0,0.0,,,0.273,0.007,0.36,2.3,0.616,High,1173237,0,831724,3462.0,d388
+Sheopur,Madhya Pradesh,Medium,Low,Medium,Not prone / not listed,Low,High,Not prone / not listed,2,6.03,,no,no,,0.012,0.0,0.0,0.0,0.0,,,0.14,0.06,0.56,4.4,0.741,Very high,662743,0,716844,6611.0,d389
+Shivpuri,Madhya Pradesh,Medium,Low,Low,Not prone / not listed,Medium,High,Not prone / not listed,2,1.38,,no,no,,0.004,0.0,0.0,0.0,0.0,,,0.2,0.007,0.76,7.5,0.722,Very high,1804138,0,1640958,9947.0,d390
+Sidhi,Madhya Pradesh,High,Medium,Medium,Not prone / not listed,Severe,High,Not prone / not listed,3,7.49,,yes,no,,0.017,0.0,0.0,0.0,0.013,6.1,1927,0.152,0.008,0.52,4.2,0.764,Very high,2142408,0,1124920,4766.0,d391
+Singrauli,Madhya Pradesh,Medium,Medium,Medium,Not prone / not listed,High,Medium,Not prone / not listed,3,5.5,,yes,no,,0.008,0.0,0.0,0.0,0.004,6.1,1927,0.142,0.0,0.36,2.4,0.795,Very high,2833963,0,1176121,5760.0,d392
+Tikamgarh,Madhya Pradesh,Medium,Low,Low,Not prone / not listed,Medium,High,Not prone / not listed,2,1.74,,no,no,,0.009,0.0,0.0,0.0,0.0,,,0.2,0.0,0.64,5.7,0.714,Very high,1136702,0,1063892,3725.0,d393
+Ujjain,Madhya Pradesh,High,Low,Low,Not prone / not listed,Severe,Medium,Not prone / not listed,2,1.59,,yes,no,,0.003,0.0,0.0,0.0,0.0,,,0.273,0.019,0.24,1.5,0.448,Low,2772984,0,1989899,6101.0,d394
+Umaria,Madhya Pradesh,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,4.02,,yes,no,,0.007,0.0,0.0,0.0,0.021,6.1,1927,0.12,0.0,0.3,1.9,0.809,Very high,881898,0,643674,4566.0,d395
+Vidisha,Madhya Pradesh,Medium,Low,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,2,2.4,,no,no,,0.064,0.014,0.0,0.0,0.0,,,0.16,0.002,0.32,2.0,0.584,High,1606186,12736,1473926,7314.0,d396
+Ahilyanagar,Maharashtra,Medium,Medium,Low,Not prone / not listed,High,Low,Medium,3,2.36,,yes,no,131,0.015,0.002,0.014,0.001,0.0,,,0.32,0.06,0.0,0.0,0.501,Medium,10524483,16452,4579706,17095.0,d397
+Akola,Maharashtra,Medium,Medium,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,3,0.92,,no,no,,0.009,0.0,0.0,0.0,0.0,,,0.18,0.0,0.2,1.5,0.513,Medium,1635860,0,1814624,5438.0,d398
+Amravati,Maharashtra,Medium,Medium,Low,Not prone / not listed,Low,High,Not prone / not listed,3,0.92,,no,yes,,0.003,0.0,0.001,0.0,0.0,6.1,1938,0.156,0.022,0.16,1.0,0.505,Medium,2875767,0,2887161,12200.0,d399
+Beed,Maharashtra,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,,,yes,no,,0.014,0.002,0.0,0.0,0.008,6.2,1993,0.24,0.04,0.04,0.3,0.517,Medium,3558714,6171,2483803,10603.0,d400
+Bhandara,Maharashtra,Medium,Low,Medium,Not prone / not listed,Medium,Medium,Not prone / not listed,2,5.92,,no,no,,0.065,0.0,0.022,0.0,0.0,,,0.08,0.0,0.24,1.6,0.535,Medium,1596862,57,1272425,4141.0,d401
+Buldhana,Maharashtra,Medium,Low,Low,Not prone / not listed,Medium,High,Not prone / not listed,2,0.61,,no,yes,,0.004,0.0,0.0,0.0,0.0,6.1,1938,0.1,0.004,0.16,0.9,0.579,High,2667755,0,2585725,9742.0,d402
+Chandrapur,Maharashtra,Medium,Medium,Medium,Not prone / not listed,Medium,Medium,Not prone / not listed,3,6.55,,no,no,,0.065,0.015,0.011,0.0,0.0,,,0.12,0.0,0.4,2.6,0.605,High,2695083,24420,2221008,11364.0,d403
+Chhatrapati Sambhaji Nagar,Maharashtra,High,Low,Low,Not prone / not listed,Severe,High,Not prone / not listed,2,0.77,,yes,yes,,0.012,0.001,0.001,0.0,0.0,,,0.224,0.024,0.04,0.3,0.43,Low,4990050,4155,3698615,10158.0,d404
+Dharashiv,Maharashtra,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,1.04,,yes,no,,0.003,0.0,0.0,0.0,0.027,6.2,1993,0.256,0.024,0.04,0.3,0.528,Medium,2346256,0,1667785,7580.0,d405
+Dhule,Maharashtra,Medium,Medium,Low,Not prone / not listed,Medium,Low,Not prone / not listed,3,1.67,,no,no,,0.01,0.0,0.0,0.0,0.0,6.1,1938,0.208,0.008,0.0,0.2,0.558,Medium,2555292,0,2053036,7189.0,d406
+Gadchiroli,Maharashtra,Medium,Medium,Medium,Not prone / not listed,Medium,High,Not prone / not listed,3,14.99,,no,yes,,0.028,0.012,0.018,0.0,0.003,,,0.136,0.006,0.16,1.4,0.737,Very high,1366899,38190,1091969,14506.0,d407
+Gondia,Maharashtra,Medium,Low,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,2,3.77,,no,no,,0.023,0.0,0.022,0.0,0.0,,,0.108,0.01,0.34,2.8,0.544,Medium,1737285,0,1251664,5179.0,d408
+Hingoli,Maharashtra,High,Low,Low,Not prone / not listed,Severe,Low,Not prone / not listed,2,1.84,,yes,no,,0.006,0.0,0.0,0.0,0.0,,,0.16,0.0,0.24,1.7,0.562,High,1058519,0,1192585,4711.0,d409
+Jalgaon,Maharashtra,Medium,Medium,Low,Not prone / not listed,Medium,Low,Not prone / not listed,3,1.71,,no,no,,0.011,0.0,0.0,0.0,0.0,6.1,1938,0.198,0.002,0.16,0.8,0.508,Medium,3867774,0,4233632,11790.0,d410
+Jalna,Maharashtra,Medium,Low,Low,Not prone / not listed,High,Low,Not prone / not listed,2,1.84,,yes,no,,0.013,0.003,0.0,0.0,0.0,,,0.181,0.015,0.02,0.2,0.522,Medium,2443551,6601,1933112,7648.0,d411
+Kolhapur,Maharashtra,Medium,Medium,Low,Not prone / not listed,Low,Low,Medium,3,3.81,,no,no,133,0.059,0.017,0.0,0.0,0.075,6.5,1967,0.24,0.076,0.0,0.0,0.23,Very low,3816963,61152,3864332,7683.0,d412
+Latur,Maharashtra,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,1.18,,yes,no,,0.006,0.0,0.0,0.0,0.032,6.2,1993,0.194,0.009,0.04,0.3,0.469,Medium,2631265,0,2556193,7209.0,d413
+Mumbai,Maharashtra,Medium,Medium,High,Not prone / not listed,Medium,Low,Medium,3,23.89,,no,no,140,0.002,0.0,0.043,0.022,0.0,,,0.16,0.0,0.0,0.0,0.153,Very low,790841,0,1314141,64.0,d414
+Mumbai Suburban,Maharashtra,Medium,Medium,High,Medium,Medium,Low,Medium,3,15.58,P3,no,no,139,0.005,0.0,0.043,0.022,0.0,,,0.16,0.0,0.0,0.0,0.132,Very low,3154293,0,8845944,432.0,d415
+Nagpur,Maharashtra,Medium,Low,Medium,Not prone / not listed,Medium,Medium,Not prone / not listed,2,5.96,,no,no,,0.017,0.0,0.022,0.0,0.0,,,0.116,0.004,0.24,1.6,0.318,Very low,5804444,0,4629402,9897.0,d416
+Nanded,Maharashtra,Medium,Low,Low,Not prone / not listed,High,Low,Not prone / not listed,2,1.76,,yes,no,,0.024,0.0,0.0,0.0,0.001,6.2,1993,0.171,0.023,0.24,1.7,0.58,High,2575365,0,3332770,10532.0,d417
+Nandurbar,Maharashtra,Medium,Medium,Low,Not prone / not listed,Medium,High,Not prone / not listed,3,1.04,,no,yes,,0.011,0.0,0.0,0.0,0.003,6.1,1938,0.215,0.044,0.053,0.3,0.731,Very high,1756983,0,1662008,5959.0,d418
+Nashik,Maharashtra,High,Medium,Low,Not prone / not listed,High,High,Medium,3,2.48,,yes,yes,128,0.003,0.0,0.009,0.0,0.0,,,0.249,0.033,0.0,0.0,0.506,Medium,11350996,0,6101275,15533.0,d419
+Palghar,Maharashtra,Medium,Medium,Medium,Not prone / not listed,High,Low,Not prone / not listed,3,7.84,,no,no,,0.003,0.0,0.024,0.001,0.0,,,0.216,0.004,0.0,0.0,0.249,Very low,3331601,0,6024361,5254.0,d420
+Parbhani,Maharashtra,Medium,Low,Low,Not prone / not listed,High,Low,Not prone / not listed,2,1.22,,yes,no,,0.043,0.0,0.0,0.0,0.003,6.2,1993,0.2,0.042,0.04,0.3,0.506,Medium,1704216,0,1817134,6308.0,d421
+Pune,Maharashtra,High,Medium,Low,Not prone / not listed,Severe,Low,Medium,3,2.8,,yes,no,107,0.021,0.012,0.025,0.016,0.006,6.5,1967,0.496,0.237,0.0,0.0,0.241,Very low,15034297,121954,9416247,15652.0,d422
+Raigad,Maharashtra,High,High,Medium,Medium,Medium,High,Medium,4,9.78,P3,no,yes,109,0.002,0.0,0.042,0.022,0.013,6.5,1967,0.212,0.056,0.0,0.0,0.337,Very low,3411365,0,2573840,6983.0,d423
+Ratnagiri,Maharashtra,Medium,High,Low,Medium,Low,Low,Medium,4,3.36,P3,no,no,129,0.001,0.0,0.022,0.013,0.163,6.5,1967,0.133,0.047,0.0,0.0,0.374,Low,2315179,0,1611417,8293.0,d424
+Sangli,Maharashtra,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,1.4,,yes,no,,0.029,0.004,0.0,0.0,0.078,6.5,1967,0.218,0.089,0.0,0.0,0.368,Low,4599843,18022,2833206,8606.0,d425
+Satara,Maharashtra,High,High,Low,Not prone / not listed,High,Low,Medium,4,1.91,,yes,no,134,0.017,0.003,0.004,0.004,0.143,6.5,1967,0.336,0.116,0.0,0.0,0.347,Low,4886618,22084,2999517,10477.0,d426
+Sindhudurg,Maharashtra,Medium,Medium,Medium,Medium,Low,Low,Medium,3,5.1,P3,no,no,114,0.003,0.0,0.005,0.005,0.037,6.5,1967,0.188,0.071,0.0,0.0,0.403,Low,1410156,0,856953,5107.0,d427
+Solapur,Maharashtra,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,2.9,,yes,no,,0.026,0.001,0.0,0.0,0.013,6.5,1993,0.258,0.065,0.047,0.2,0.48,Medium,7681599,5713,4306400,14857.0,d428
+Thane,Maharashtra,Medium,Medium,Medium,Medium,High,Low,Medium,3,8.06,P3,no,no,80,0.006,0.0,0.043,0.02,0.0,,,0.194,0.011,0.0,0.0,0.243,Very low,5063371,0,5159854,4274.0,d429
+Wardha,Maharashtra,High,Low,Low,Not prone / not listed,High,High,Not prone / not listed,2,2.39,,no,yes,,0.015,0.0,0.004,0.0,0.0,,,0.113,0.01,0.24,1.2,0.499,Medium,1543943,0,1305468,6308.0,d430
+Washim,Maharashtra,Low,Low,Low,Not prone / not listed,Medium,Low,Not prone / not listed,2,0.92,,no,no,,0.001,0.0,0.0,0.0,0.0,,,0.167,0.007,0.1,0.6,0.614,High,1025867,0,1187759,5138.0,d431
+Yavatmal,Maharashtra,High,Low,Low,Not prone / not listed,High,Severe,Not prone / not listed,2,2.75,,no,yes,,0.019,0.001,0.0,0.0,0.0,,,0.168,0.033,0.387,2.9,0.651,High,2485773,1666,2790543,13587.0,d432
+Bishnupur,Manipur,High,Severe,High,Not prone / not listed,Low,Low,Medium,5,49.01,,no,no,143,0.402,0.389,0.0,0.0,0.544,6.7,2016,0.2,0.0,0.0,0.0,0.38,Low,363463,142567,226508,471.0,d433
+Chandel,Manipur,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.88,,no,no,122,0.007,0.002,0.0,0.0,0.642,6.7,2016,0.16,0.16,0.0,0.0,0.561,High,71912,1695,133607,2096.0,d434
+Churachandpur,Manipur,High,Severe,Low,Not prone / not listed,Low,Low,High,5,0.22,,no,no,63,0.004,0.0,0.009,0.0,0.461,6.7,2016,0.24,0.0,0.0,0.0,0.459,Medium,210760,0,151180,2420.0,d435
+Imphal East,Manipur,High,Severe,Medium,Not prone / not listed,Low,Low,Medium,5,5.15,,no,no,142,0.576,0.545,0.0,0.0,0.575,6.7,2016,0.12,0.0,0.0,0.0,0.297,Very low,620055,511010,219036,457.0,d436
+Imphal West,Manipur,Severe,Severe,High,Not prone / not listed,Medium,Low,Severe,5,30.16,,no,no,11,0.633,0.711,0.0,0.0,0.539,6.7,2016,0.16,0.0,0.0,0.0,0.285,Very low,740611,634620,214897,440.0,d437
+Jiribam,Manipur,High,Severe,Medium,Not prone / not listed,Low,Low,Not prone / not listed,5,8.87,,no,no,,0.342,0.299,0.016,0.0,0.348,6.7,2016,0.0,0.0,0.0,0.0,0.266,Very low,54189,42030,243881,154.0,d438
+Kakching,Manipur,High,Severe,High,Not prone / not listed,Low,Low,Not prone / not listed,5,31.66,,no,no,,0.601,0.696,0.0,0.0,0.595,6.7,2016,0.24,0.02,0.0,0.0,0.452,Medium,171716,127478,142949,265.0,d439
+Kamjang,Manipur,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,0.27,,no,no,,0.001,0.0,0.0,0.0,0.667,7.3,2016,0.12,0.12,0.0,0.0,0.571,High,33675,0,111310,2494.0,d440
+Kangpokpi,Manipur,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,1.45,,no,no,,0.029,0.01,0.0,0.0,0.494,6.7,2016,0.12,0.0,0.0,0.0,0.528,Medium,202061,8176,227137,1435.0,d441
+Noney,Manipur,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,,,no,no,,0.001,0.0,0.002,0.0,0.402,6.7,2016,0.2,0.0,0.0,0.0,0.606,High,38703,0,58519,1264.0,d442
+Pherzawl,Manipur,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,1.68,,no,no,,0.008,0.0,0.033,0.0,0.399,6.7,2016,0.088,0.0,0.0,0.0,0.379,Low,20345,241,369557,2299.0,d443
+Senapati,Manipur,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,1.13,,no,no,97,0.001,0.0,0.0,0.0,0.322,7.3,2016,0.12,0.0,0.0,0.0,0.559,Medium,117671,0,252226,1841.0,d444
+Tamenglong,Manipur,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,1.9,,no,no,100,0.002,0.0,0.001,0.0,0.3,6.7,2016,0.13,0.0,0.0,0.0,0.6,High,108134,0,145037,3143.0,d445
+Tengnoupal,Manipur,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,,,no,no,,0.009,0.002,0.0,0.0,0.67,7.3,2016,0.16,0.12,0.0,0.0,0.56,High,48082,1279,78360,1174.0,d446
+Thoubal,Manipur,High,Severe,High,Not prone / not listed,Low,Low,Medium,5,30.46,,no,no,141,0.748,0.892,0.0,0.0,0.611,6.7,2016,0.16,0.06,0.0,0.0,0.449,Low,433446,402884,196735,339.0,d447
+Ukhrul,Manipur,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,1.23,,no,no,112,0.002,0.0,0.0,0.0,0.54,7.3,2016,0.16,0.04,0.0,0.0,0.572,High,124171,0,86986,2050.0,d448
+East Garo Hills,Meghalaya,High,Severe,Low,Not prone / not listed,Low,Low,High,5,1.3,,no,no,64,0.002,0.0,0.0,0.0,0.144,7.1,1930,0.32,0.24,0.0,0.0,0.633,High,222349,0,175489,1576.0,d449
+East Jaintia Hills,Meghalaya,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,1.96,,no,no,,0.003,0.0,0.0,0.0,0.263,6.7,2016,0.11,0.0,0.0,0.0,0.729,Very high,226170,0,208510,2014.0,d450
+East Khasi Hills,Meghalaya,High,Severe,Low,Not prone / not listed,Low,Low,High,5,1.99,,no,no,34,0.002,0.0,0.0,0.0,0.236,7.1,1997,0.28,0.2,0.0,0.0,0.492,Medium,829444,0,813382,2812.0,d451
+Eastern West Khasi Hills,Meghalaya,High,Severe,Low,Not prone / not listed,Low,Low,High,5,1.44,,no,no,66,0.001,0.0,0.0,0.0,0.22,6.9,1997,0.2,0.12,0.0,0.0,0.744,Very high,112414,0,84939,1149.0,d452
+North Garo Hills,Meghalaya,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,1.6,,no,no,,0.018,0.002,0.0,0.0,0.159,7.0,1930,0.187,0.013,0.0,0.0,0.635,High,208344,1209,141862,1256.0,d453
+Ri-Bhoi,Meghalaya,High,Severe,Low,Not prone / not listed,Low,Low,High,5,1.48,,no,no,67,0.003,0.0,0.0,0.0,0.249,6.0,1997,0.193,0.067,0.0,0.0,0.606,High,347524,0,275476,2372.0,d454
+South Garo Hills,Meghalaya,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,2.57,,no,no,90,0.006,0.0,0.0,0.0,0.096,7.1,1930,0.4,0.24,0.0,0.0,0.663,Very high,182507,0,135941,1836.0,d455
+South West Garo Hills,Meghalaya,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,4.9,,no,no,,0.022,0.0,0.014,0.0,0.051,7.0,1930,0.24,0.08,,,0.694,Very high,169990,0,163624,838.0,d456
+South West Khasi Hills,Meghalaya,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,2.2,,no,no,,0.004,0.0,0.0,0.0,0.185,7.1,1923,0.24,0.24,0.0,0.0,0.727,Very high,120451,0,103035,1332.0,d457
+West Garo Hills,Meghalaya,High,Severe,Medium,Not prone / not listed,Low,Low,High,5,5.11,,no,no,31,0.062,0.043,0.003,0.0,0.081,7.1,1930,0.256,0.06,0.0,0.0,0.69,Very high,526411,102012,497653,2659.0,d458
+West Jaintia Hills,Meghalaya,High,Severe,Low,Not prone / not listed,Low,Low,High,5,1.65,,no,no,69,0.005,0.001,0.0,0.0,0.249,6.3,1950,0.142,0.013,0.0,0.0,0.72,Very high,328814,23,191368,1805.0,d459
+West Khasi Hills,Meghalaya,High,Severe,Low,Not prone / not listed,Low,Low,High,5,1.44,,no,no,66,0.002,0.0,0.0,0.0,0.182,7.1,1930,0.268,0.168,0.0,0.0,0.742,Very high,233062,0,208822,2776.0,d460
+Aizawl,Mizoram,High,Severe,Low,Not prone / not listed,Low,Low,High,5,1.02,,no,no,38,0.002,0.0,0.101,0.017,0.323,6.7,2021,0.08,0.0,0.0,0.0,0.239,Very low,341970,0,230827,2205.0,d461
+Champhai,Mizoram,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,1.09,,no,no,118,0.0,0.0,0.033,0.016,0.38,7.0,2021,0.16,0.0,0.0,0.0,0.312,Very low,80806,0,65394,1735.0,d462
+Hnahthial,Mizoram,High,Severe,Low,Not prone / not listed,Low,,Not prone / not listed,5,,,no,no,,0.0,0.0,0.049,0.026,0.292,7.0,2021,0.32,0.32,,,0.376,Low,27659,0,30315,851.0,d463
+Khawzawl,Mizoram,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,,,no,no,,0.0,0.0,0.057,0.022,0.341,7.0,2021,0.16,0.0,0.0,0.0,0.302,Very low,38261,0,42097,1017.0,d464
+Kolasib,Mizoram,High,Severe,Low,Not prone / not listed,Low,Low,High,5,1.62,,no,no,60,0.008,0.0,0.105,0.011,0.325,6.7,2016,0.093,0.013,0.0,0.0,0.328,Very low,155149,0,107666,1491.0,d465
+Lawngtlai,Mizoram,High,Severe,Low,Not prone / not listed,Low,Low,High,5,1.95,,no,no,45,0.007,0.0,0.083,0.051,0.197,7.0,1955,0.16,0.08,0.0,0.0,0.644,High,148582,0,127971,2426.0,d466
+Lunglei,Mizoram,High,Severe,Low,Not prone / not listed,Low,Low,High,5,1.58,,no,no,39,0.006,0.0,0.108,0.05,0.194,6.2,2021,0.232,0.128,0.0,0.0,0.377,Low,150552,738,131063,3685.0,d467
+Mamit,Mizoram,High,Severe,Low,Not prone / not listed,Low,Low,High,5,0.93,,no,no,71,0.003,0.0,0.116,0.043,0.233,6.3,1984,0.14,0.005,0.0,0.0,0.508,Medium,132075,0,92849,3048.0,d468
+Saiha,Mizoram,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,1.36,,no,no,102,0.001,0.0,0.041,0.018,0.202,7.0,1955,0.44,0.44,0.0,0.0,0.451,Medium,61710,0,44331,1530.0,d469
+Saitual,Mizoram,High,Severe,Low,Not prone / not listed,Low,Low,High,5,1.02,,no,no,38,0.0,0.0,0.079,0.013,0.368,6.7,2021,0.12,0.0,0.0,0.0,0.244,Very low,55647,0,138022,1642.0,d470
+Serchhip,Mizoram,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.8,,no,no,82,0.0,0.0,0.091,0.032,0.266,7.0,2021,0.183,0.051,0.0,0.0,0.334,Very low,82009,0,93675,1448.0,d471
+Chumoukedima,Nagaland,High,Severe,Medium,Not prone / not listed,Low,Low,Not prone / not listed,5,6.61,,no,no,,0.011,0.0,0.0,0.0,0.167,7.2,1987,0.16,0.0,0.0,0.0,0.354,Low,477564,0,301464,675.0,d472
+Dimapur,Nagaland,High,Severe,Medium,Not prone / not listed,Low,Low,Not prone / not listed,5,6.61,,no,no,,0.175,0.017,0.0,0.0,0.159,7.2,1943,0.12,0.0,0.0,0.0,0.359,Low,418961,1050,29810,67.0,d473
+Kiphire,Nagaland,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,0.65,,no,no,,0.001,0.0,0.0,0.0,0.301,7.3,1988,0.08,0.0,0.0,0.0,0.499,Medium,53528,0,67007,1029.0,d474
+Kohima,Nagaland,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.06,,no,no,106,0.0,0.0,0.0,0.0,0.203,7.2,2016,0.12,0.0,0.0,0.0,0.35,Low,255036,0,184471,1000.0,d475
+Longleng,Nagaland,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,1.27,,no,no,,0.001,0.0,0.0,0.0,0.066,7.2,1970,0.0,0.0,0.0,0.0,0.58,High,47878,0,52129,576.0,d476
+Mokokchung,Nagaland,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,1.44,,no,no,105,0.002,0.0,0.0,0.0,0.057,7.2,1943,0.02,0.0,0.0,0.0,0.352,Low,206968,0,200170,1632.0,d477
+Mon,Nagaland,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.78,,no,no,93,0.016,0.004,0.0,0.0,0.094,7.2,1970,0.02,0.0,0.0,0.0,0.624,High,205271,3061,280314,2174.0,d478
+Niuland,Nagaland,High,Severe,Medium,Not prone / not listed,Low,Low,Not prone / not listed,5,6.61,,no,no,,0.002,0.0,0.0,0.0,0.141,7.2,1943,0.12,0.0,0.0,0.0,0.376,Low,6148,0,30079,103.0,d479
+Noklak,Nagaland,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.21,,no,no,94,0.001,0.0,0.0,0.0,0.25,7.3,1988,0.08,0.0,0.0,0.0,0.565,High,25650,0,73283,924.0,d480
+Peren,Nagaland,High,Severe,Low,Not prone / not listed,Low,Low,Not prone / not listed,5,,,no,no,,0.002,0.0,0.0,0.0,0.18,6.7,2016,0.133,0.009,0.0,0.0,0.457,Medium,135639,0,118611,1786.0,d481
+Phek,Nagaland,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.81,,no,no,89,0.001,0.0,0.0,0.0,0.325,7.3,2016,0.133,0.0,0.0,0.0,0.392,Low,128519,0,152423,1910.0,d482
+Shamator,Nagaland,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.21,,no,no,94,0.0,0.0,0.0,0.0,0.247,7.3,1988,0.08,0.0,0.0,0.0,0.549,Medium,17606,0,36611,467.0,d483
+Tseminyu,Nagaland,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.06,,no,no,106,0.0,0.0,0.0,0.0,0.152,7.2,1943,0.08,0.0,0.0,0.0,0.357,Low,24688,0,50303,290.0,d484
+Tuensang,Nagaland,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.21,,no,no,94,0.0,0.0,0.0,0.0,0.115,7.2,1970,0.04,0.0,0.0,0.0,0.56,Medium,66119,0,64364,803.0,d485
+Wokha,Nagaland,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,1.67,,no,no,145,0.003,0.0,0.0,0.0,0.109,7.2,1943,0.053,0.0,0.0,0.0,0.468,Medium,118753,0,168786,1590.0,d486
+Zunheboto,Nagaland,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,0.35,,no,no,144,0.0,0.0,0.0,0.0,0.19,7.3,1988,0.111,0.0,0.0,0.0,0.393,Low,105233,0,178361,1550.0,d487
+Anugul,Odisha,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,4.29,,no,no,,0.019,0.0,0.059,0.026,0.0,,,0.12,0.0,0.28,1.6,0.727,Very high,2354832,0,1273428,6373.0,d488
+Balangir,Odisha,Severe,Low,Low,Not prone / not listed,Severe,Severe,Not prone / not listed,2,4.36,,yes,yes,,0.022,0.0,0.023,0.013,0.0,,,0.16,0.0,0.2,1.2,0.804,Very high,1958027,0,1642706,6549.0,d489
+Balasore,Odisha,Severe,Medium,Low,Severe,Low,Severe,Not prone / not listed,3,,P1,no,yes,,0.428,0.446,0.185,0.166,0.0,,,0.08,0.0,0.28,1.3,0.616,High,2315219,886739,2213926,3723.0,d490
+Bargarh,Odisha,High,Medium,Low,Not prone / not listed,Medium,Severe,Not prone / not listed,3,3.58,,no,yes,,0.017,0.004,0.016,0.016,0.0,,,0.133,0.004,0.2,1.7,0.729,Very high,1620742,2449,1489053,5837.0,d491
+Bhadrak,Odisha,High,Low,Medium,Severe,High,Medium,Not prone / not listed,2,12.35,P1,no,no,,0.543,0.665,0.212,0.178,0.0,,,0.093,0.0,0.08,0.5,0.571,High,1308779,805829,1507609,2506.0,d492
+Boudh,Odisha,High,Low,Low,Not prone / not listed,Low,Severe,Not prone / not listed,2,3.55,,no,yes,,0.046,0.0,0.054,0.024,0.0,,,0.04,0.0,0.2,1.2,0.794,Very high,546868,21,439495,3102.0,d493
+Cuttack,Odisha,Medium,Medium,High,Medium,Medium,Medium,Not prone / not listed,3,27.51,P3,no,no,,0.426,0.484,0.102,0.073,0.0,,,0.12,0.0,0.12,0.5,0.566,High,2573258,1876787,2554476,3855.0,d494
+Deogarh,Odisha,Low,Low,Low,Not prone / not listed,Low,Medium,Not prone / not listed,2,,,no,no,,0.028,0.002,0.044,0.027,0.0,,,0.24,0.0,0.28,1.6,0.836,Very high,557209,48,337790,2956.0,d495
+Dhenkanal,Odisha,Medium,Medium,Medium,Low,Medium,Medium,Not prone / not listed,3,6.28,P4,no,no,,0.114,0.064,0.098,0.07,0.0,,,0.093,0.0,0.12,0.5,0.752,Very high,1344316,114321,1189535,4459.0,d496
+Gajapati,Odisha,Medium,Low,Low,Medium,Low,Medium,Not prone / not listed,2,0.37,P3,no,no,,0.007,0.0,0.146,0.072,0.0,,,0.08,0.0,0.16,0.7,0.856,Very high,480451,57,619914,4135.0,d497
+Ganjam,Odisha,Medium,Low,Low,High,Low,Medium,Not prone / not listed,2,2.76,P2,no,no,,0.079,0.025,0.142,0.087,0.0,,,0.076,0.004,0.16,0.6,0.671,Very high,2999272,85807,3474853,8393.0,d498
+Jagatsinghpur,Odisha,High,Medium,High,Severe,Medium,Medium,Not prone / not listed,3,44.55,P1,no,no,,0.7,0.881,0.221,0.132,0.0,,,0.16,0.0,0.08,0.5,0.517,Medium,1092019,784814,1125478,1734.0,d499
+Jajapur,Odisha,Medium,Medium,High,Medium,Low,Medium,Not prone / not listed,3,17.55,P3,no,no,,0.506,0.631,0.165,0.132,0.0,,,0.16,0.04,0.08,0.5,0.701,Very high,1704438,1172452,1819193,2898.0,d500
+Jharsuguda,Odisha,Medium,Medium,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,3,7.97,,no,no,,0.082,0.055,0.024,0.022,0.0,,,0.16,0.08,0.28,1.6,0.628,High,1192633,28546,581416,2146.0,d501
+Kalahandi,Odisha,Medium,Low,Low,Not prone / not listed,High,Medium,Not prone / not listed,2,3.09,,yes,no,,0.009,0.0,0.026,0.021,0.0,,,0.2,0.034,0.12,0.6,0.871,Very high,1755940,433,1576590,7898.0,d502
+Kandhamal,Odisha,Medium,Low,Low,Not prone / not listed,High,Medium,Not prone / not listed,2,1.02,,yes,no,,0.001,0.0,0.065,0.042,0.0,,,0.08,0.0,0.24,0.9,0.895,Very high,742515,0,739386,8020.0,d503
+Kendrapara,Odisha,Severe,Medium,High,Severe,High,Medium,Not prone / not listed,3,33.27,P1,yes,no,,0.523,0.607,0.26,0.181,0.0,,,0.098,0.0,0.08,0.5,0.563,High,1171443,641748,1447281,2533.0,d504
+Keonjhar (kendujhar),Odisha,Medium,Low,Low,Medium,High,Medium,Not prone / not listed,2,2.98,P3,no,no,,0.044,0.044,0.113,0.076,0.0,,,0.1,0.003,0.32,1.4,0.827,Very high,2542167,135531,1805923,8302.0,d505
+Khordha,Odisha,High,Medium,High,High,Low,Medium,Not prone / not listed,3,26.56,P2,no,no,,0.375,0.365,0.11,0.066,0.0,,,0.147,0.013,0.12,0.5,0.459,Medium,3206762,1144266,2310758,2880.0,d506
+Koraput,Odisha,Low,Low,Low,Not prone / not listed,Low,Medium,Not prone / not listed,2,3.47,,no,no,,0.016,0.0,0.101,0.023,0.0,,,0.14,0.004,0.12,0.6,0.846,Very high,1239606,0,1330361,8384.0,d507
+Malkangiri,Odisha,Low,Low,Low,Not prone / not listed,Low,Medium,Not prone / not listed,2,3.37,,no,no,,0.013,0.0,0.059,0.019,0.003,,,0.142,0.009,0.173,0.8,0.86,Very high,848272,0,611019,5788.0,d508
+Mayurbhanj,Odisha,High,Low,Low,Medium,High,Severe,Not prone / not listed,2,2.8,P3,no,yes,,0.088,0.051,0.15,0.113,0.0,,,0.087,0.007,0.28,1.3,0.877,Very high,2882950,237522,2520230,10410.0,d509
+Nabarangapur,Odisha,Low,Low,Low,Not prone / not listed,Low,Medium,Not prone / not listed,2,2.27,,no,no,,0.009,0.0,0.044,0.0,0.0,,,0.135,0.034,0.28,1.8,0.854,Very high,1245832,0,1244601,5455.0,d510
+Nayagarh,Odisha,Medium,Low,Low,Medium,Low,Medium,Not prone / not listed,2,4.99,P3,no,no,,0.05,0.015,0.098,0.049,0.0,,,0.053,0.0,0.12,0.5,0.66,Very high,849029,27597,971866,3897.0,d511
+Nuaparha,Odisha,Medium,Low,Low,Not prone / not listed,High,Medium,Not prone / not listed,2,,,yes,no,,0.002,0.0,0.001,0.0,0.0,,,0.098,0.025,0.28,2.1,0.818,Very high,864448,0,610793,3846.0,d512
+Puri,Odisha,High,Medium,Severe,High,Medium,Medium,Not prone / not listed,3,50.75,P2,no,no,,0.669,0.789,0.166,0.088,0.0,,,0.2,0.015,0.093,0.5,0.565,High,1761771,1274021,1663030,3472.0,d513
+Rayagarha,Odisha,Low,Low,Low,Not prone / not listed,Low,Medium,Not prone / not listed,2,1.48,,no,no,,0.007,0.0,0.069,0.027,0.0,,,0.16,0.008,0.13,0.7,0.859,Very high,907919,0,970390,7340.0,d514
+Sambalpur,Odisha,High,Medium,Low,Not prone / not listed,Medium,Severe,Not prone / not listed,3,3.28,,no,yes,,0.014,0.0,0.029,0.021,0.0,,,0.131,0.018,0.28,1.6,0.688,Very high,1982053,0,1024714,6576.0,d515
+Subarnapur,Odisha,Medium,Low,Medium,Not prone / not listed,High,Medium,Not prone / not listed,2,6.25,,yes,no,,0.084,0.001,0.037,0.023,0.0,,,0.172,0.006,0.22,1.0,0.763,Very high,663544,25,609782,2362.0,d516
+Sundargarh,Odisha,High,Low,Low,Not prone / not listed,Medium,Severe,Not prone / not listed,2,4.4,,no,yes,,0.007,0.0,0.036,0.014,0.0,,,0.089,0.004,0.313,2.2,0.678,Very high,3662116,0,2091781,9724.0,d517
+Karaikal,Puducherry,High,Low,High,High,Low,Low,Not prone / not listed,2,24.56,P2,no,no,,0.667,0.915,0.163,0.105,0.0,,,0.24,0.16,0.0,0.0,0.189,Very low,354985,325395,198210,159.0,d518
+Puducherry,Puducherry,Medium,Medium,Medium,Medium,Low,Low,Not prone / not listed,3,9.49,P3,no,no,,0.483,0.579,0.128,0.078,0.001,,,0.1,0.0,0.1,0.6,0.141,Very low,1197691,735192,961193,337.0,d519
+Amritsar,Punjab,High,High,Low,Not prone / not listed,Medium,High,Not prone / not listed,4,3.65,,no,no,,0.105,0.007,0.0,0.0,0.0,6.6,1906,0.21,0.0,0.64,3.6,0.298,Very low,2188348,3336,2472385,2678.0,d520
+Barnala,Punjab,Medium,Medium,Low,Not prone / not listed,Low,High,Not prone / not listed,3,0.46,,no,no,,0.05,0.0,0.0,0.0,0.0,,,0.2,0.08,0.56,4.2,0.345,Low,777578,0,571412,1424.0,d521
+Bathinda,Punjab,Medium,Medium,Low,Not prone / not listed,Low,High,Not prone / not listed,3,1.15,,no,no,,0.044,0.0,0.0,0.0,0.0,,,0.22,0.08,0.56,4.2,0.359,Low,1962174,0,1389488,3378.0,d522
+Faridkot,Punjab,Medium,Medium,Low,Not prone / not listed,Low,High,Not prone / not listed,3,3.51,,no,no,,0.051,0.0,0.0,0.0,0.0,,,0.24,0.16,0.6,4.6,0.379,Low,733727,0,620980,1461.0,d523
+Fatehgarh Sahib,Punjab,High,High,Low,Not prone / not listed,Medium,High,Not prone / not listed,4,,,no,no,,0.013,0.0,0.0,0.0,0.012,,,0.24,0.04,0.48,3.0,0.282,Very low,805227,0,622227,1151.0,d524
+Fazilka,Punjab,Medium,Medium,Low,Not prone / not listed,Medium,High,Not prone / not listed,3,2.95,,no,no,,0.009,0.0,0.0,0.0,0.01,,,0.44,0.24,0.6,4.6,0.434,Low,1334734,0,1111012,2876.0,d525
+Firozpur,Punjab,Medium,Medium,Low,Not prone / not listed,Medium,High,Not prone / not listed,3,3.91,,no,no,,0.113,0.013,0.0,0.0,0.004,,,0.347,0.16,0.6,4.6,0.43,Low,1012107,11740,928857,2371.0,d526
+Gurdaspur,Punjab,Medium,High,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,4,1.97,,no,no,,0.045,0.0,0.0,0.0,0.012,6.6,1914,0.28,0.02,0.0,0.0,0.324,Very low,1596092,0,1649816,2604.0,d527
+Hoshiarpur,Punjab,High,High,Low,Not prone / not listed,Low,High,Not prone / not listed,4,2.27,,no,no,,0.022,0.0,0.0,0.0,0.049,6.6,1906,0.18,0.1,0.56,3.2,0.363,Low,1763955,0,1597245,3382.0,d528
+Jalandhar,Punjab,High,High,Low,Not prone / not listed,Low,High,Not prone / not listed,4,4.16,,no,no,,0.138,0.035,0.0,0.0,0.003,6.6,1906,0.2,0.04,0.56,3.2,0.285,Very low,2479954,30616,2190744,2639.0,d529
+Kapurthala,Punjab,High,High,Medium,Not prone / not listed,Low,High,Not prone / not listed,4,8.95,,no,no,,0.186,0.024,0.0,0.0,0.002,6.6,1906,0.28,0.053,0.56,3.2,0.307,Very low,984316,18378,810081,1632.0,d530
+Ludhiana,Punjab,High,High,Low,Not prone / not listed,Medium,High,Not prone / not listed,4,2.3,,no,no,,0.08,0.012,0.0,0.0,0.003,6.6,1906,0.28,0.04,0.56,4.2,0.244,Very low,3917354,11969,3515394,3690.0,d531
+Maler Kotla,Punjab,Medium,Medium,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,3,2.39,,no,no,,0.067,0.0,0.0,0.0,0.0,,,0.28,0.06,0.56,4.2,0.325,Very low,447149,0,317876,682.0,d532
+Mansa,Punjab,Medium,Medium,Low,Not prone / not listed,Medium,High,Not prone / not listed,3,3.17,,no,no,,0.037,0.0,0.0,0.0,0.0,6.9,1905,0.352,0.184,0.56,4.0,0.421,Low,973156,0,757108,2171.0,d533
+Moga,Punjab,Medium,Medium,Medium,Not prone / not listed,Low,High,Not prone / not listed,3,5.47,,no,no,,0.067,0.007,0.0,0.0,0.0,,,0.253,0.129,0.56,4.2,0.386,Low,1199814,4984,957356,2251.0,d534
+Pathankot,Punjab,Medium,High,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,4,5.72,,no,no,,0.011,0.0,0.0,0.0,0.237,7.9,1906,0.285,0.115,0.08,0.3,0.326,Very low,692090,0,594158,950.0,d535
+Patiala,Punjab,Medium,High,Low,Not prone / not listed,Low,Medium,Not prone / not listed,4,2.65,,no,no,,0.062,0.002,0.0,0.0,0.001,,,0.246,0.114,0.48,3.0,0.276,Very low,2195765,1593,1890817,3316.0,d536
+Rupnagar,Punjab,High,Severe,Medium,Not prone / not listed,Medium,Medium,Not prone / not listed,5,5.27,,no,no,,0.032,0.0,0.0,0.0,0.021,6.6,1906,0.18,0.02,0.2,1.0,0.317,Very low,898958,0,693533,1375.0,d537
+Sangrur,Punjab,Medium,Medium,Low,Not prone / not listed,Low,Medium,Not prone / not listed,3,2.39,,no,no,,0.059,0.0,0.0,0.0,0.0,,,0.309,0.105,0.52,3.8,0.329,Very low,1470252,0,1346515,2926.0,d538
+Sas Nagar (sahibzada Ajit Singh Nagar),Punjab,Medium,High,Low,Not prone / not listed,Low,Medium,Not prone / not listed,4,1.89,,no,no,,0.007,0.0,0.0,0.0,0.015,,,0.217,0.063,0.48,3.0,0.219,Very low,1540001,0,993683,1093.0,d539
+Shahid Bhagat Singh Nagar,Punjab,Medium,High,Low,Not prone / not listed,Low,Medium,Not prone / not listed,4,4.09,,no,no,,0.06,0.003,0.0,0.0,0.013,6.6,1906,0.2,0.034,0.34,2.0,0.376,Low,725689,326,597192,1264.0,d540
+Sri Muktsar Sahib,Punjab,Medium,Medium,Low,Not prone / not listed,Low,High,Not prone / not listed,3,2.75,,no,no,,0.028,0.0,0.0,0.0,0.0,,,0.265,0.13,0.6,4.6,0.432,Low,1254223,0,917325,2641.0,d541
+Tarn Taran,Punjab,High,Medium,Low,Not prone / not listed,Low,Severe,Not prone / not listed,3,4.49,,no,yes,,0.094,0.002,0.0,0.0,0.0,6.6,1906,0.328,0.124,0.6,3.4,0.379,Low,1297989,653,1125822,2415.0,d542
+Ajmer,Rajasthan,High,Low,Low,Not prone / not listed,High,High,Not prone / not listed,2,2.95,,yes,no,,0.003,0.0,0.0,0.0,0.0,,,0.16,0.12,0.56,4.2,0.408,Low,2305599,0,2094452,6915.0,d543
+Alwar,Rajasthan,High,High,Medium,Not prone / not listed,Low,High,Not prone / not listed,4,5.71,,no,no,,0.003,0.0,0.0,0.0,0.0,6.7,1956,0.28,0.08,0.68,4.2,0.473,Medium,1947012,0,2121216,4765.0,d544
+Balotra,Rajasthan,High,Medium,Low,Not prone / not listed,High,High,Not prone / not listed,3,3.05,,yes,no,,0.099,0.023,0.02,0.0,0.006,,,0.272,0.096,0.36,1.9,0.651,High,1451884,19452,874365,9526.0,d545
+Banswara,Rajasthan,Medium,Low,Low,Not prone / not listed,High,Medium,Not prone / not listed,2,1.86,,yes,no,,0.005,0.0,0.013,0.0,0.0,,,0.246,0.046,0.16,0.8,0.823,Very high,1902680,0,1790470,4494.0,d546
+Baran,Rajasthan,Medium,Low,Medium,Not prone / not listed,Medium,High,Not prone / not listed,2,5.12,,no,no,,0.018,0.0,0.0,0.0,0.0,,,0.231,0.04,0.68,6.1,0.581,High,1194666,0,1286324,7008.0,d547
+Barmer,Rajasthan,High,High,Low,Not prone / not listed,High,Medium,Not prone / not listed,4,3.05,,yes,no,,0.07,0.001,0.012,0.0,0.011,,,0.378,0.168,0.16,0.7,0.652,High,2103552,525,1727770,18865.0,d548
+Beawar,Rajasthan,High,Low,Medium,Not prone / not listed,High,Severe,Not prone / not listed,2,7.67,,yes,yes,,0.001,0.0,0.0,0.0,0.0,,,0.14,0.1,0.56,4.2,0.505,Medium,1664478,0,979882,4463.0,d549
+Bharatpur,Rajasthan,Medium,Medium,Low,Not prone / not listed,Medium,High,Not prone / not listed,3,2.48,,no,no,,0.053,0.0,0.0,0.0,0.0,,,0.2,0.04,0.64,5.0,0.566,High,1121719,0,1466233,2905.0,d550
+Bhilwara,Rajasthan,High,Low,Low,Not prone / not listed,Medium,Severe,Not prone / not listed,2,4.47,,no,yes,,0.004,0.0,0.0,0.0,0.0,,,0.2,0.065,0.36,2.0,0.526,Medium,2498143,0,2349520,10196.0,d551
+Bikaner,Rajasthan,High,Medium,Low,Not prone / not listed,High,High,Not prone / not listed,3,,,no,no,,0.001,0.0,0.0,0.0,0.001,,,0.28,0.098,0.76,6.8,0.467,Medium,3837479,0,2377773,30331.0,d552
+Bundi,Rajasthan,Medium,Low,Medium,Not prone / not listed,Low,High,Not prone / not listed,2,5.79,,no,no,,0.016,0.0,0.0,0.0,0.0,,,0.2,0.072,0.52,3.4,0.557,Medium,1351086,0,1185153,5780.0,d553
+Chittaurgarh,Rajasthan,Medium,Low,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,2,3.13,,no,no,,0.003,0.0,0.0,0.0,0.0,,,0.231,0.037,0.24,1.3,0.505,Medium,1802833,0,1590361,7837.0,d554
+Churu,Rajasthan,High,Low,Low,Not prone / not listed,Severe,High,Not prone / not listed,2,,,yes,no,,0.002,0.0,0.0,0.0,0.0,6.9,1905,0.262,0.12,0.8,5.9,0.425,Low,2595094,0,2034472,13848.0,d555
+Dausa,Rajasthan,Medium,Medium,Low,Not prone / not listed,Low,High,Not prone / not listed,3,,,no,no,,0.002,0.0,0.0,0.0,0.0,,,0.253,0.053,0.72,6.2,0.583,High,1772687,0,1612778,3426.0,d556
+Deeg,Rajasthan,High,High,Low,Not prone / not listed,Medium,High,Not prone / not listed,4,2.48,,no,no,,0.053,0.0,0.0,0.0,0.0,6.7,1956,0.28,0.027,0.64,5.0,0.568,High,709777,0,1096158,2165.0,d557
+Dhaulpur,Rajasthan,High,Low,Medium,Not prone / not listed,High,Severe,Not prone / not listed,2,6.03,,no,yes,,0.04,0.008,0.0,0.0,0.0,,,0.2,0.0,0.88,7.6,0.619,High,758118,2264,1218036,3035.0,d558
+Didwana-Kuchaman,Rajasthan,High,Low,Medium,Not prone / not listed,High,Severe,Not prone / not listed,2,5.41,,yes,yes,,0.001,0.0,0.0,0.0,0.0,,,0.269,0.097,0.72,5.4,0.558,Medium,2335733,0,1276101,6792.0,d559
+Dungarpur,Rajasthan,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,2.23,,yes,no,,0.007,0.0,0.018,0.0,0.0,,,0.245,0.03,0.08,0.6,0.777,Very high,1710743,0,1389440,3791.0,d560
+Ganganagar,Rajasthan,Medium,Medium,Medium,Not prone / not listed,Medium,High,Not prone / not listed,3,8.73,,no,no,,0.009,0.0,0.0,0.0,0.0,,,0.344,0.174,0.72,5.5,0.445,Low,3070279,0,2000205,10914.0,d561
+Hanumangarh,Rajasthan,Medium,Low,Medium,Not prone / not listed,Medium,High,Not prone / not listed,2,5.69,,no,no,,0.005,0.0,0.0,0.0,0.0,6.9,1905,0.335,0.156,0.627,4.4,0.422,Low,2302702,0,1739462,9713.0,d562
+Jaipur,Rajasthan,Medium,Low,Low,Not prone / not listed,Medium,High,Not prone / not listed,2,4.68,,no,no,,0.002,0.0,0.0,0.0,0.0,,,0.267,0.083,0.56,3.6,0.308,Very low,7995374,0,5773369,9862.0,d563
+Jaisalmer,Rajasthan,High,Medium,Low,Not prone / not listed,High,High,Not prone / not listed,3,,,yes,no,,0.011,0.0,0.0,0.0,0.032,,,0.337,0.183,0.464,2.9,0.616,High,939227,0,662546,37164.0,d564
+Jalor,Rajasthan,High,Medium,Medium,Not prone / not listed,Severe,Medium,Not prone / not listed,3,9.76,,yes,no,,0.017,0.0,0.025,0.001,0.014,,,0.404,0.196,0.3,1.4,0.677,Very high,2332226,0,1812445,10644.0,d565
+Jhalawar,Rajasthan,Medium,Low,Medium,Not prone / not listed,Medium,Medium,Not prone / not listed,2,5.7,,no,no,,0.013,0.0,0.0,0.0,0.0,,,0.268,0.02,0.2,1.2,0.619,High,1291953,0,1451024,6347.0,d566
+Jhunjhunun,Rajasthan,High,Low,Low,Not prone / not listed,Severe,High,Not prone / not listed,2,,,yes,no,,0.001,0.0,0.0,0.0,0.002,6.9,1905,0.27,0.07,0.72,4.9,0.358,Low,3287390,0,2131173,5922.0,d567
+Jodhpur,Rajasthan,Severe,Low,Low,Not prone / not listed,Severe,Severe,Not prone / not listed,2,4.28,,yes,yes,,0.006,0.0,0.002,0.0,0.005,,,0.258,0.113,0.4,1.8,0.482,Medium,4585010,0,2134343,13240.0,d568
+Karauli,Rajasthan,Medium,Low,Low,Not prone / not listed,Medium,High,Not prone / not listed,2,0.82,,no,no,,0.007,0.0,0.0,0.0,0.0,,,0.24,0.053,0.88,7.6,0.674,Very high,1131924,0,1485557,5011.0,d569
+Khairthal-Tijara,Rajasthan,High,High,Medium,Not prone / not listed,Low,High,Not prone / not listed,4,5.71,,no,no,,0.002,0.0,0.0,0.0,0.008,6.7,1956,0.233,0.04,0.68,4.2,0.474,Medium,1148832,0,893774,2012.0,d570
+Kota,Rajasthan,Medium,Low,Medium,Not prone / not listed,Low,High,Not prone / not listed,2,6.42,,no,no,,0.035,0.0,0.0,0.0,0.0,,,0.233,0.048,0.44,2.3,0.324,Very low,2043357,0,1774557,5081.0,d571
+Kotputli-Behror,Rajasthan,Medium,Medium,Medium,Not prone / not listed,Low,High,Not prone / not listed,3,5.71,,no,no,,0.001,0.0,0.0,0.0,0.003,,,0.256,0.088,0.6,4.7,0.382,Low,1763694,0,1474808,2903.0,d572
+Nagaur,Rajasthan,High,Low,Medium,Not prone / not listed,High,Severe,Not prone / not listed,2,5.41,,yes,yes,,0.001,0.0,0.0,0.0,0.0,,,0.209,0.083,0.56,4.2,0.558,Medium,2657060,0,2051247,11006.0,d573
+Pali,Rajasthan,High,Low,Medium,Not prone / not listed,High,Severe,Not prone / not listed,2,7.67,,yes,yes,,0.006,0.0,0.008,0.0,0.003,,,0.268,0.113,0.28,1.6,0.604,High,2049977,0,1636140,9905.0,d574
+Phalodi,Rajasthan,Severe,Medium,Low,Not prone / not listed,Severe,Severe,Not prone / not listed,3,4.28,,yes,yes,,0.001,0.0,0.0,0.0,0.022,,,0.305,0.158,0.576,3.9,0.484,Medium,1172935,0,1528083,10649.0,d575
+Pratapgarh,Rajasthan,Low,Low,Low,Not prone / not listed,Low,Medium,Not prone / not listed,2,2.36,,no,no,,0.002,0.0,0.0,0.0,0.0,,,0.29,0.053,0.24,1.3,0.718,Very high,922459,0,913693,4435.0,d576
+Rajsamand,Rajasthan,Medium,Low,Low,Not prone / not listed,High,Medium,Not prone / not listed,2,1.79,,yes,no,,0.001,0.0,0.0,0.0,0.0,,,0.249,0.058,0.36,2.0,0.584,High,1529994,0,1081083,4486.0,d577
+Salumbar,Rajasthan,Severe,Low,Low,Not prone / not listed,Severe,Severe,Not prone / not listed,2,0.66,,yes,yes,,0.002,0.0,0.0,0.0,0.0,,,0.253,0.053,0.16,0.8,0.67,Very high,683164,0,687160,2670.0,d578
+Sawai Madhopur,Rajasthan,Medium,Low,Medium,Not prone / not listed,Medium,High,Not prone / not listed,2,7.85,,no,no,,0.012,0.0,0.0,0.0,0.0,,,0.22,0.067,0.72,6.2,0.608,High,1304015,0,1334294,5024.0,d579
+Sikar,Rajasthan,High,Low,Low,Not prone / not listed,High,High,Not prone / not listed,2,4.03,,no,no,,0.001,0.0,0.0,0.0,0.0,6.9,1905,0.263,0.082,0.72,4.9,0.342,Very low,4178243,0,2693624,7725.0,d580
+Sirohi,Rajasthan,High,Medium,Low,Not prone / not listed,Low,Severe,Not prone / not listed,3,2.27,,no,yes,,0.002,0.0,0.019,0.0,0.016,,,0.35,0.14,0.3,1.5,0.691,Very high,1278261,0,1032951,5138.0,d581
+Tonk,Rajasthan,High,Low,Medium,Not prone / not listed,Medium,Severe,Not prone / not listed,2,6.35,,no,yes,,0.012,0.0,0.0,0.0,0.0,,,0.248,0.082,0.59,4.4,0.554,Medium,1557976,0,1429778,7202.0,d582
+Udaipur,Rajasthan,Severe,Medium,Low,Not prone / not listed,Severe,Severe,Not prone / not listed,3,0.66,,yes,yes,,0.001,0.0,0.001,0.0,0.004,,,0.24,0.061,0.2,1.1,0.664,Very high,2859019,0,2326176,9035.0,d583
+Gangtok,Sikkim,High,High,Low,Not prone / not listed,Low,Low,Severe,4,,,no,no,9,0.0,0.0,0.0,0.0,0.313,6.9,2011,0.0,0.0,0.0,0.0,0.292,Very low,149156,0,143655,529.0,d584
+Gyalshing,Sikkim,High,High,Low,Not prone / not listed,Low,Low,Severe,4,,,no,no,20,0.0,0.0,0.0,0.0,0.352,6.9,2011,,,0.0,0.0,0.411,Low,62839,0,87753,765.0,d585
+Mangan,Sikkim,High,High,Low,Not prone / not listed,Low,Low,High,4,,,no,no,51,0.0,0.0,0.0,0.0,0.302,6.9,2011,,,0.0,0.0,0.442,Low,45490,0,46301,4105.0,d586
+Namchi,Sikkim,High,High,Low,Not prone / not listed,Low,Low,Severe,4,,,no,no,8,0.0,0.0,0.0,0.0,0.332,6.9,2011,0.12,0.0,0.0,0.0,0.328,Very low,231865,0,156763,904.0,d587
+Pakyong,Sikkim,High,High,Low,Not prone / not listed,Low,Low,Severe,4,,,no,no,9,0.0,0.0,0.0,0.0,0.306,6.9,2011,0.0,0.0,0.0,0.0,0.302,Very low,151857,0,137938,453.0,d588
+Soreng,Sikkim,High,High,Low,Not prone / not listed,Low,Low,Severe,4,,,no,no,20,0.0,0.0,0.0,0.0,0.339,6.9,2011,0.08,0.0,0.0,0.0,0.426,Low,73423,0,42266,344.0,d589
+Ariyalur,Tamil Nadu,Medium,Low,Medium,Low,High,Low,Not prone / not listed,2,10.03,P4,yes,no,,0.199,0.115,0.147,0.103,0.0,,,0.2,0.12,0.0,0.0,0.469,Medium,924330,99979,749910,1935.0,d590
+Chengalpattu,Tamil Nadu,Medium,Medium,Medium,Medium,Low,Low,Not prone / not listed,3,6.18,P3,no,no,,0.235,0.089,0.193,0.104,0.015,,,0.28,0.0,0.04,0.1,0.193,Very low,2800016,162470,2290874,2659.0,d591
+Chennai,Tamil Nadu,High,Medium,High,High,Low,Low,Not prone / not listed,3,17.28,P2,no,no,,0.468,0.461,0.238,0.123,0.0,,,,,0.04,0.4,0.055,Very low,3666013,1833208,4824016,429.0,d592
+Coimbatore,Tamil Nadu,High,Medium,Low,Not prone / not listed,High,Low,High,3,1.52,,yes,no,36,0.005,0.0,0.011,0.0,0.0,,,0.24,0.14,0.0,0.0,0.135,Very low,5302420,0,3482892,4720.0,d593
+Cuddalore,Tamil Nadu,Medium,Low,Medium,High,Low,Low,Not prone / not listed,2,10.46,P2,no,no,,0.3,0.249,0.169,0.105,0.01,,,0.16,0.16,0.0,0.0,0.34,Very low,2437896,770375,2610211,3702.0,d594
+Dharmapuri,Tamil Nadu,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,1.17,,yes,no,,0.005,0.0,0.071,0.025,0.0,,,0.12,0.0,0.0,0.1,0.456,Medium,1911058,0,1503840,4496.0,d595
+Dindigul,Tamil Nadu,High,Medium,Low,Not prone / not listed,High,Low,High,3,1.12,,yes,no,41,0.004,0.0,0.04,0.012,0.0,,,0.3,0.14,0.0,0.0,0.36,Low,2587939,0,2157970,6051.0,d596
+Erode,Tamil Nadu,Medium,Low,Low,Not prone / not listed,High,Low,Not prone / not listed,2,1.19,,yes,no,,0.007,0.0,0.038,0.001,0.0,,,0.211,0.086,0.0,0.0,0.293,Very low,3870186,0,2246570,5761.0,d597
+Kallakurichi,Tamil Nadu,Medium,Medium,Medium,Low,Low,Low,Not prone / not listed,3,6.51,P4,no,no,,0.05,0.009,0.147,0.095,0.001,,,0.24,0.12,0.0,0.0,0.432,Low,1216011,10743,1585606,3295.0,d598
+Kancheepuram,Tamil Nadu,Medium,Medium,Low,High,Low,Low,Not prone / not listed,3,4.57,P2,no,no,,0.253,0.049,0.175,0.087,0.006,,,0.16,0.0,0.0,0.0,0.194,Very low,1522786,83301,1469951,1706.0,d599
+Kanniyakumari,Tamil Nadu,High,Medium,Low,Medium,High,Low,High,3,2.63,P3,yes,no,43,0.026,0.0,0.064,0.043,0.0,,,0.14,0.08,0.0,0.0,0.166,Very low,1570171,0,1856537,1679.0,d600
+Karur,Tamil Nadu,High,Low,Low,Not prone / not listed,Severe,Low,Not prone / not listed,2,2.83,,yes,no,,0.029,0.0,0.066,0.043,0.0,,,0.28,0.04,0.0,0.0,0.299,Very low,1714187,0,1072793,2903.0,d601
+Krishnagiri,Tamil Nadu,High,Medium,Low,Not prone / not listed,Severe,Low,Not prone / not listed,3,1.18,,yes,no,,0.005,0.0,0.018,0.006,0.0,,,0.212,0.074,0.0,0.0,0.321,Very low,2420321,0,1897863,5128.0,d602
+Madurai,Tamil Nadu,Medium,Low,Low,Not prone / not listed,High,Low,Not prone / not listed,2,2.55,,yes,no,,0.076,0.002,0.036,0.01,0.0,,,0.3,0.1,0.0,0.0,0.176,Very low,2405906,1819,3025214,3707.0,d603
+Mayiladuthurai,Tamil Nadu,High,Low,High,High,Medium,Low,Not prone / not listed,2,28.55,P2,no,no,,0.612,0.777,0.182,0.117,0.007,,,0.2,0.16,0.0,0.0,0.375,Low,772075,618561,761885,1177.0,d604
+Nagapattinam,Tamil Nadu,High,Low,High,High,Medium,Low,Not prone / not listed,2,28.55,P2,no,no,,0.454,0.461,0.142,0.083,0.0,,,0.24,0.12,0.0,0.0,0.377,Low,903332,458612,878485,1389.0,d605
+Namakkal,Tamil Nadu,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,1.99,,yes,no,,0.016,0.0,0.077,0.046,0.0,,,0.22,0.08,0.0,0.0,0.333,Very low,2876205,0,1738912,3417.0,d606
+Perambalur,Tamil Nadu,Medium,Low,Medium,Not prone / not listed,High,Low,Not prone / not listed,2,8.52,,yes,no,,0.026,0.0,0.134,0.095,0.0,,,0.22,0.15,0.0,0.0,0.415,Low,633812,0,573572,1756.0,d607
+Pudukkottai,Tamil Nadu,High,Low,Medium,High,High,Low,Not prone / not listed,2,6.14,P2,yes,no,,0.107,0.004,0.065,0.055,0.0,,,0.2,0.12,0.0,0.0,0.397,Low,2308522,10671,1632184,4663.0,d608
+Ramanathapuram,Tamil Nadu,High,Low,Medium,High,Severe,Low,Not prone / not listed,2,7.93,P2,yes,no,,0.229,0.014,0.042,0.021,0.0,,,0.28,0.07,0.0,0.0,0.348,Low,1350387,13567,1411343,4109.0,d609
+Ranipet,Tamil Nadu,Low,Medium,Low,Low,Low,Low,Not prone / not listed,3,,P4,no,no,,0.074,0.001,0.135,0.085,0.0,,,0.24,0.12,0.0,0.0,0.279,Very low,1153095,104,1204801,1850.0,d610
+Salem,Tamil Nadu,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,0.98,,yes,no,,0.006,0.0,0.083,0.047,0.0,,,0.227,0.077,0.0,0.0,0.34,Very low,4335472,0,3468778,5239.0,d611
+Sivaganga,Tamil Nadu,Medium,Low,Low,Low,High,Low,Not prone / not listed,2,4.98,P4,yes,no,,0.146,0.001,0.036,0.025,0.0,,,0.24,0.097,0.0,0.0,0.335,Very low,1547677,459,1344845,4232.0,d612
+Tenkasi,Tamil Nadu,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,1.38,,yes,no,,0.039,0.0,0.043,0.039,0.0,,,0.36,0.08,0.0,0.0,0.246,Very low,1345962,0,1280980,2823.0,d613
+Thanjavur,Tamil Nadu,Medium,Low,High,Medium,Low,Low,Not prone / not listed,2,17.23,P3,no,no,,0.416,0.399,0.113,0.085,0.0,,,0.26,0.13,0.0,0.0,0.297,Very low,2462185,927619,2394447,3411.0,d614
+The Nilgiris,Tamil Nadu,Medium,Medium,Low,Not prone / not listed,Medium,Low,Medium,3,1.01,,no,no,85,0.001,0.0,0.004,0.0,0.0,,,0.28,0.143,0.0,0.0,0.336,Very low,576438,0,740217,2549.0,d615
+Theni,Tamil Nadu,High,Medium,Low,Not prone / not listed,High,Low,High,3,1.55,,yes,no,59,0.002,0.0,0.038,0.0,0.0,,,0.333,0.147,0.0,0.0,0.335,Very low,893948,0,1247972,2867.0,d616
+Thiruvarur,Tamil Nadu,High,Low,High,High,Medium,Low,Not prone / not listed,2,33.65,P2,no,no,,0.651,0.804,0.132,0.092,0.0,,,0.213,0.111,0.0,0.0,0.383,Low,1257506,1060005,1251105,2275.0,d617
+Thoothukudi,Tamil Nadu,High,Low,Low,High,High,Low,Not prone / not listed,2,,P2,yes,no,,0.115,0.028,0.043,0.043,0.0,,,0.333,0.133,0.0,0.0,0.262,Very low,1951022,75262,1797431,4740.0,d618
+Tiruchirappalli,Tamil Nadu,Medium,Low,Medium,Not prone / not listed,High,Low,Not prone / not listed,2,6.8,,yes,no,,0.065,0.012,0.095,0.079,0.0,,,0.268,0.096,0.0,0.0,0.233,Very low,2689881,24548,2703109,4494.0,d619
+Tirunelveli,Tamil Nadu,High,Medium,Low,High,High,Low,High,3,2.16,P2,yes,no,72,0.027,0.0,0.05,0.043,0.0,,,0.295,0.138,0.0,0.0,0.243,Very low,1887923,0,1766193,3868.0,d620
+Tirupathur,Tamil Nadu,Medium,Medium,Low,Not prone / not listed,Medium,Low,Not prone / not listed,3,0.86,,no,no,,0.002,0.0,0.08,0.016,0.0,,,0.22,0.06,0.0,0.1,0.281,Very low,1166753,0,1269704,1967.0,d621
+Tiruppur,Tamil Nadu,High,Medium,Low,Not prone / not listed,High,High,Not prone / not listed,3,1.12,,yes,yes,,0.004,0.0,0.046,0.001,0.0,,,0.307,0.165,0.0,0.0,0.196,Very low,4884468,0,2476511,5197.0,d622
+Tiruvallur,Tamil Nadu,Medium,Medium,Medium,Medium,Low,High,Not prone / not listed,3,10.04,P3,no,yes,,0.297,0.213,0.198,0.095,0.0,,,0.213,0.084,0.04,0.4,0.202,Very low,2826711,719100,3589106,3237.0,d623
+Tiruvannamalai,Tamil Nadu,Low,Medium,Low,Low,Low,Low,Not prone / not listed,3,2.71,P4,no,no,,0.044,0.001,0.137,0.064,0.002,,,0.222,0.093,0.0,0.0,0.407,Low,2409671,854,2477601,6190.0,d624
+Vellore,Tamil Nadu,Medium,Medium,Low,Not prone / not listed,Medium,Low,Not prone / not listed,3,1.12,,no,no,,0.007,0.0,0.099,0.04,0.0,,,0.204,0.084,0.027,0.2,0.283,Very low,1342562,0,1452180,2257.0,d625
+Viluppuram,Tamil Nadu,Medium,Medium,Medium,Medium,Low,Low,Not prone / not listed,3,7.92,P3,no,no,,0.178,0.074,0.192,0.095,0.012,,,0.24,0.12,0.013,0.1,0.423,Low,2111622,144651,1922459,3899.0,d626
+Virudhunagar,Tamil Nadu,High,Low,Low,Not prone / not listed,Severe,Low,Not prone / not listed,2,3.41,,yes,no,,0.05,0.0,0.035,0.019,0.0,,,0.293,0.115,0.0,0.0,0.309,Very low,2125541,0,1879469,4239.0,d627
+Adilabad,Telangana,Medium,Medium,Low,Not prone / not listed,Medium,High,Not prone / not listed,3,1.52,,no,no,,0.016,0.002,0.0,0.0,0.0,,,0.16,0.03,0.4,2.9,0.595,High,632033,2110,695927,4013.0,d628
+Bhadradri Kothagudem,Telangana,Medium,Medium,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,3,2.66,,no,no,,0.022,0.001,0.011,0.0,0.024,,,0.173,0.058,0.32,1.3,0.533,Medium,1397762,660,1263520,7203.0,d629
+Hanumakonda,Telangana,High,Medium,Low,Not prone / not listed,Medium,Severe,Not prone / not listed,3,,,no,yes,,0.004,0.0,0.0,0.0,0.009,,,0.28,0.04,0.2,1.3,0.487,Medium,1251932,0,473457,1651.0,d630
+Hyderabad,Telangana,High,Low,Low,Not prone / not listed,High,High,Not prone / not listed,2,1.94,,yes,yes,,0.007,0.0,0.0,0.0,0.0,,,0.24,0.0,0.08,0.4,0.039,Very low,2661179,0,3390841,191.0,d631
+Jagtial,Telangana,Medium,Low,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,2,4.12,,no,no,,0.009,0.0,0.0,0.0,0.0,,,0.24,0.08,0.08,0.5,0.432,Low,1396221,0,910276,2886.0,d632
+Jangaon,Telangana,Medium,Low,Low,Not prone / not listed,High,Medium,Not prone / not listed,2,1.24,,yes,no,,0.004,0.0,0.0,0.0,0.0,,,0.28,0.04,0.2,1.3,0.51,Medium,672923,0,581757,2121.0,d633
+Jayashankar Bhupalpalli,Telangana,Medium,Medium,Low,Not prone / not listed,Low,Medium,Not prone / not listed,3,,,no,no,,0.016,0.0,0.0,0.0,0.016,,,0.24,0.08,0.2,1.3,0.468,Medium,479297,0,878891,2939.0,d634
+Jogulamba Gadwal,Telangana,High,Low,Low,Not prone / not listed,Severe,Low,Not prone / not listed,2,3.08,,yes,no,,0.055,0.006,0.0,0.0,0.0,,,0.224,0.016,0.08,0.4,0.516,Medium,558670,1545,567219,2572.0,d635
+Kamareddy,Telangana,Low,Low,Low,Not prone / not listed,Low,Medium,Not prone / not listed,2,1.52,,no,no,,0.015,0.0,0.0,0.0,0.0,,,0.2,0.04,0.08,0.5,0.392,Low,925983,0,1207314,3746.0,d636
+Karimnagar,Telangana,High,Low,Low,Not prone / not listed,Medium,Severe,Not prone / not listed,2,1.45,,no,yes,,0.002,0.0,0.0,0.0,0.004,,,0.24,0.04,0.2,1.3,0.43,Low,1564430,0,673140,2121.0,d637
+Khammam,Telangana,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,1.77,,no,no,,0.043,0.002,0.056,0.009,0.013,,,0.193,0.047,0.28,1.6,0.528,Medium,1690540,1662,777292,4331.0,d638
+Kumuram Bheem,Telangana,High,Medium,Low,Not prone / not listed,Medium,Severe,Not prone / not listed,3,,,no,yes,,0.009,0.0,0.0,0.0,0.0,,,0.173,0.027,0.4,4.1,0.595,High,664641,0,764143,4468.0,d639
+Mahabubabad,Telangana,Medium,Medium,Low,Not prone / not listed,Low,Medium,Not prone / not listed,3,1.37,,no,no,,0.009,0.0,0.002,0.0,0.021,,,0.187,0.08,0.28,1.6,0.515,Medium,854515,0,944149,3613.0,d640
+Mahbubnagar,Telangana,High,Low,Low,Not prone / not listed,Severe,Medium,Not prone / not listed,2,1.46,,yes,no,,0.003,0.0,0.0,0.0,0.012,,,0.16,0.04,0.08,0.4,0.434,Low,1022264,0,695460,2663.0,d641
+Mancherial,Telangana,Medium,Medium,Medium,Not prone / not listed,Medium,High,Not prone / not listed,3,7.13,,no,no,,0.019,0.0,0.0,0.0,0.007,,,0.191,0.027,0.4,4.1,0.584,High,1090225,0,683342,3907.0,d642
+Medak,Telangana,Medium,Low,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,2,1.54,,no,no,,0.006,0.0,0.0,0.0,0.004,,,0.24,0.0,0.08,0.4,0.396,Low,853982,0,857009,2756.0,d643
+Medchal-Malkajgiri,Telangana,Medium,Low,Low,Not prone / not listed,High,Medium,Not prone / not listed,2,1.04,,yes,no,,0.002,0.0,0.0,0.0,0.0,,,0.24,0.0,0.08,0.4,0.122,Very low,4001129,0,936161,1076.0,d644
+Mulugu,Telangana,Medium,Medium,Low,Not prone / not listed,Low,High,Not prone / not listed,3,4.19,,no,yes,,0.035,0.004,0.0,0.0,0.03,,,0.188,0.037,0.24,1.5,0.52,Medium,338276,2086,1029386,4222.0,d645
+Nagarkurnool,Telangana,Medium,Low,Low,Not prone / not listed,High,Medium,Not prone / not listed,2,1.08,,yes,no,,0.006,0.0,0.003,0.0,0.0,,,0.217,0.04,0.08,0.4,0.515,Medium,896151,0,1401881,6358.0,d646
+Nalgonda,Telangana,High,Low,Low,Not prone / not listed,High,High,Not prone / not listed,2,2.06,,yes,yes,,0.011,0.0,0.018,0.003,0.0,,,0.209,0.044,0.16,0.8,0.478,Medium,2192085,84,1791790,7204.0,d647
+Narayanpet,Telangana,High,Low,Low,Not prone / not listed,Severe,Medium,Not prone / not listed,2,2.15,,yes,no,,0.009,0.0,0.0,0.0,0.012,,,0.232,0.056,0.08,0.4,0.517,Medium,526052,0,521754,2365.0,d648
+Nirmal,Telangana,Medium,Low,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,2,3.63,,no,no,,0.025,0.0,0.0,0.0,0.0,,,0.182,0.013,0.24,1.7,0.593,High,745789,0,639370,3715.0,d649
+Nizamabad,Telangana,High,Low,Low,Not prone / not listed,Medium,Severe,Not prone / not listed,2,3.1,,no,yes,,0.027,0.0,0.0,0.0,0.0,,,0.209,0.018,0.4,2.9,0.393,Low,1615676,0,1332550,4151.0,d650
+Peddapalli,Telangana,Medium,Medium,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,3,3.58,,no,no,,0.012,0.0,0.0,0.0,0.009,,,0.246,0.046,0.2,1.3,0.431,Low,1189616,0,690879,2177.0,d651
+Rajanna Sircilla,Telangana,Medium,Low,Low,Not prone / not listed,Medium,Medium,Not prone / not listed,2,1.84,,no,no,,0.002,0.0,0.0,0.0,0.0,,,0.248,0.008,0.08,0.5,0.43,Low,708586,0,597375,1881.0,d652
+Ranga Reddy,Telangana,High,Low,Low,Not prone / not listed,Severe,High,Not prone / not listed,2,1.29,,yes,yes,,0.003,0.0,0.0,0.0,0.006,,,0.194,0.006,0.08,0.4,0.176,Very low,4892199,0,2986050,5007.0,d653
+Sangareddy,Telangana,Low,Low,Low,Not prone / not listed,Low,Medium,Not prone / not listed,2,1.95,,no,no,,0.011,0.0,0.0,0.0,0.015,,,0.229,0.0,0.04,0.3,0.392,Low,1918708,0,1392945,4436.0,d654
+Siddipet,Telangana,High,Low,Low,Not prone / not listed,High,High,Not prone / not listed,2,1.32,,no,yes,,0.002,0.0,0.0,0.0,0.0,,,0.276,0.013,0.08,0.5,0.419,Low,1350721,0,1112254,3615.0,d655
+Suryapet,Telangana,High,Medium,Low,Not prone / not listed,High,High,Not prone / not listed,3,2.41,,yes,yes,,0.023,0.0,0.037,0.012,0.0,,,0.24,0.046,0.227,1.3,0.48,Medium,1353988,57,895160,3593.0,d656
+Vikarabad,Telangana,High,Low,Low,Not prone / not listed,Severe,Medium,Not prone / not listed,2,0.99,,yes,no,,0.003,0.0,0.0,0.0,0.016,,,0.2,0.007,0.12,0.5,0.17,Very low,1069711,0,2253662,3695.0,d657
+Wanaparthy,Telangana,Medium,Low,Low,Not prone / not listed,High,Medium,Not prone / not listed,2,3.49,,yes,no,,0.038,0.002,0.0,0.0,0.0,,,0.2,0.027,0.08,0.4,0.515,Medium,598195,6,486185,2205.0,d658
+Warangal,Telangana,High,Medium,Low,Not prone / not listed,Medium,Severe,Not prone / not listed,3,,,no,yes,,0.006,0.0,0.0,0.0,0.016,,,0.217,0.029,0.2,1.3,0.511,Medium,1083860,0,481351,1755.0,d659
+Yadadri Bhuvanagiri,Telangana,High,Low,Low,Not prone / not listed,Severe,Medium,Not prone / not listed,2,1.43,,yes,no,,0.004,0.0,0.0,0.0,0.0,,,0.258,0.052,0.14,0.8,0.462,Medium,1256463,0,880399,3427.0,d660
+Dhalai,Tripura,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,3.59,,no,no,110,0.025,0.002,0.148,0.054,0.19,6.3,1997,0.08,0.0,0.0,0.0,0.633,High,481040,2308,383816,2252.0,d661
+Gomti,Tripura,High,Severe,Medium,Not prone / not listed,High,Low,Not prone / not listed,5,11.45,,no,no,,0.106,0.035,0.208,0.085,0.159,,,0.04,0.0,0.0,0.0,0.529,Medium,542319,72189,471837,1667.0,d662
+Khowai,Tripura,High,Severe,Low,Not prone / not listed,Medium,Low,Not prone / not listed,5,4.98,,no,no,,0.106,0.02,0.157,0.039,0.173,7.1,1997,0.027,0.0,0.0,0.0,0.417,Low,410872,31027,575048,1018.0,d663
+North Tripura,Tripura,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,2.75,,no,no,76,0.063,0.042,0.105,0.028,0.269,6.3,1944,0.08,0.0,0.0,0.0,0.574,High,489490,103563,453567,1351.0,d664
+Sepahijala,Tripura,High,Severe,Medium,Not prone / not listed,Medium,Low,Not prone / not listed,5,9.23,,no,no,,0.255,0.165,0.208,0.074,0.145,,,0.08,0.0,0.0,0.0,0.417,Low,593443,166798,580397,1044.0,d665
+South Tripura,Tripura,High,Severe,Low,Not prone / not listed,High,Low,Medium,5,2.26,,no,no,130,0.121,0.013,0.23,0.086,0.134,,,0.08,0.0,0.0,0.0,0.532,Medium,490261,9860,400845,1460.0,d666
+Unakoti,Tripura,High,Severe,Medium,Not prone / not listed,Low,Low,Not prone / not listed,5,8.51,,no,no,,0.101,0.049,0.102,0.011,0.285,6.3,1944,0.056,0.008,0.0,0.0,0.574,High,318821,40663,234843,713.0,d667
+West Tripura,Tripura,High,Severe,Medium,Not prone / not listed,Medium,Low,High,5,10.77,,no,no,75,0.247,0.209,0.162,0.047,0.154,7.1,1918,0.05,0.0,0.0,0.0,0.414,Low,973666,448083,544128,962.0,d668
+Agra,Uttar Pradesh,High,Medium,High,Not prone / not listed,High,High,Not prone / not listed,3,17.29,,no,no,,0.127,0.017,0.0,0.0,0.0,6.7,1956,0.285,0.035,0.88,7.6,0.359,Low,6826992,103150,4400599,4035.0,d669
+Aligarh,Uttar Pradesh,High,High,Medium,Not prone / not listed,High,High,Not prone / not listed,4,8.88,,no,no,,0.102,0.031,0.0,0.0,0.004,6.7,1956,0.28,0.04,0.76,6.2,0.44,Low,4154868,28614,3637996,3711.0,d670
+Ambedkar Nagar,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Medium,Medium,Not prone / not listed,3,18.74,,no,no,,0.215,0.026,0.02,0.02,0.0,,,0.2,0.12,0.44,3.1,0.615,High,3065726,49857,2402638,2321.0,d671
+Amethi,Uttar Pradesh,Medium,Medium,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,3,14.6,,no,no,,0.117,0.0,0.0,0.0,0.0,,,0.2,0.0,0.48,2.8,0.655,High,2571447,0,2001758,2423.0,d672
+Amroha,Uttar Pradesh,Medium,High,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,4,11.57,,no,no,,0.115,0.008,0.0,0.0,0.016,6.7,1956,0.28,0.04,0.56,4.1,0.475,Medium,1775154,1020,1809815,2178.0,d673
+Auraiya,Uttar Pradesh,High,Medium,High,Not prone / not listed,Medium,High,Not prone / not listed,3,18.65,,no,no,,0.047,0.002,0.0,0.0,0.0,,,0.44,0.12,0.56,4.5,0.59,High,1698296,231,1386642,2018.0,d674
+Ayodhya,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Low,Medium,Not prone / not listed,3,16.07,,no,no,,0.15,0.045,0.001,0.001,0.0,,,0.16,0.04,0.44,3.1,0.604,High,3430738,35980,2421647,2685.0,d675
+Azamgarh,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Medium,Medium,Not prone / not listed,3,46.86,,no,no,,0.449,0.395,0.022,0.022,0.0,,,0.26,0.06,0.44,3.4,0.58,High,6309012,1830156,4555223,4214.0,d676
+Baghpat,Uttar Pradesh,Medium,High,Medium,Not prone / not listed,Medium,Medium,Not prone / not listed,4,9.15,,no,no,,0.079,0.0,0.0,0.0,0.016,6.7,1956,0.24,0.0,0.44,2.9,0.327,Very low,1397247,0,1307186,1323.0,d677
+Bahraich,Uttar Pradesh,High,High,High,Not prone / not listed,Medium,Medium,Not prone / not listed,4,17.77,,no,no,,0.468,0.541,0.005,0.005,0.004,6.2,1918,0.067,0.013,0.44,3.2,0.703,Very high,3336440,1516008,3736420,4910.0,d678
+Ballia,Uttar Pradesh,High,High,Severe,Not prone / not listed,Medium,Medium,Not prone / not listed,4,55.73,,no,no,,0.598,0.782,0.022,0.022,0.0,,,0.24,0.024,0.36,2.7,0.551,Medium,3729491,2628359,3228442,2989.0,d679
+Balrampur,Uttar Pradesh,High,High,High,Not prone / not listed,Low,Medium,Not prone / not listed,4,17.62,,no,no,,0.169,0.045,0.022,0.022,0.017,6.9,1936,0.227,0.027,0.48,3.0,0.676,Very high,2198117,86509,2170223,3343.0,d680
+Banda,Uttar Pradesh,High,Low,High,Not prone / not listed,High,High,Not prone / not listed,2,26.59,,yes,no,,0.126,0.001,0.0,0.0,0.0,,,0.288,0.064,0.64,5.0,0.569,High,2418454,250,1744150,4392.0,d681
+Bara Banki,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Low,Medium,Not prone / not listed,3,16.4,,no,no,,0.237,0.14,0.0,0.0,0.0,,,0.24,0.02,0.48,2.8,0.698,Very high,3734403,204309,3334946,3861.0,d682
+Bareilly,Uttar Pradesh,High,High,High,Not prone / not listed,Low,Medium,Not prone / not listed,4,18.96,,no,no,,0.186,0.111,0.0,0.0,0.016,,,0.32,0.04,0.4,2.9,0.467,Medium,4254613,206609,4648863,4120.0,d683
+Basti,Uttar Pradesh,High,High,High,Not prone / not listed,Low,High,Not prone / not listed,4,16.9,,no,no,,0.342,0.18,0.022,0.022,0.0,,,0.28,0.08,0.44,3.1,0.598,High,3248542,435725,2387676,2787.0,d684
+Bhadohi,Uttar Pradesh,High,Medium,High,Not prone / not listed,High,Medium,Not prone / not listed,3,33.2,,yes,no,,0.266,0.019,0.0,0.0,0.0,,,0.32,0.08,0.48,3.2,0.638,High,2291925,21121,1575226,1015.0,d685
+Bijnor,Uttar Pradesh,Medium,High,Medium,Not prone / not listed,Low,Low,Not prone / not listed,4,8.1,,no,no,,0.059,0.032,0.0,0.0,0.019,,,0.16,0.03,0.0,0.0,0.451,Medium,3521824,12552,3935433,4603.0,d686
+Budaun,Uttar Pradesh,High,High,High,Not prone / not listed,Low,Medium,Not prone / not listed,4,27.9,,no,no,,0.248,0.193,0.0,0.0,0.016,6.7,1956,0.28,0.07,0.4,2.9,0.586,High,2232338,275322,3113362,4255.0,d687
+Bulandshahr,Uttar Pradesh,Medium,High,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,4,6.01,,no,no,,0.075,0.006,0.0,0.0,0.009,6.7,1956,0.27,0.04,0.56,4.6,0.433,Low,3280948,3209,3707859,3683.0,d688
+Chandauli,Uttar Pradesh,Severe,Medium,High,Not prone / not listed,High,Severe,Not prone / not listed,3,20.51,,yes,yes,,0.309,0.29,0.011,0.011,0.0,,,0.12,0.04,0.36,2.7,0.635,High,2848316,625007,2001129,2546.0,d689
+Chitrakoot,Uttar Pradesh,High,Low,High,Not prone / not listed,High,Medium,Not prone / not listed,2,33.19,,yes,no,,0.056,0.015,0.0,0.0,0.0,,,0.233,0.013,0.64,5.0,0.649,High,1794291,40530,1061230,3250.0,d690
+Deoria,Uttar Pradesh,High,High,High,Not prone / not listed,Medium,Medium,Not prone / not listed,4,42.99,,no,no,,0.497,0.538,0.022,0.022,0.0,,,0.24,0.053,0.44,3.4,0.516,Medium,3735900,1684313,3050162,2511.0,d691
+Etah,Uttar Pradesh,Medium,Medium,Medium,Not prone / not listed,Medium,Medium,Not prone / not listed,3,12.75,,no,no,,0.127,0.0,0.0,0.0,0.0,6.7,1956,0.32,0.08,0.76,6.2,0.521,Medium,1779207,203,1714898,2423.0,d692
+Etawah,Uttar Pradesh,High,Medium,High,Not prone / not listed,Medium,Severe,Not prone / not listed,3,20.42,,no,yes,,0.09,0.001,0.0,0.0,0.0,,,0.347,0.147,0.56,4.5,0.525,Medium,2413826,936,1581496,2326.0,d693
+Farrukhabad,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Medium,Medium,Not prone / not listed,3,45.29,,no,no,,0.311,0.267,0.0,0.0,0.0,,,0.32,0.12,0.44,3.5,0.51,Medium,1600788,167419,1876399,2180.0,d694
+Fatehpur,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Low,Medium,Not prone / not listed,3,37.47,,no,no,,0.178,0.011,0.0,0.0,0.0,,,0.312,0.104,0.64,5.0,0.67,Very high,2458113,10725,2631598,4156.0,d695
+Firozabad,Uttar Pradesh,High,Medium,Medium,Not prone / not listed,Low,Severe,Not prone / not listed,3,14.99,,no,yes,,0.186,0.018,0.0,0.0,0.0,6.7,1956,0.2,0.04,0.76,6.2,0.45,Low,2914568,39780,2489623,2417.0,d696
+Gautam Buddha Nagar,Uttar Pradesh,High,High,High,Not prone / not listed,Low,Medium,Not prone / not listed,4,19.08,,no,no,,0.097,0.01,0.0,0.0,0.006,6.7,1956,0.36,0.16,0.56,4.6,0.201,Very low,6349969,7180,1580580,1247.0,d697
+Ghaziabad,Uttar Pradesh,Medium,High,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,4,10.04,,no,no,,0.073,0.0,0.0,0.0,0.016,6.7,1956,0.24,0.1,0.56,4.6,0.181,Very low,5441543,0,2380975,914.0,d698
+Ghazipur,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Low,Medium,Not prone / not listed,3,49.64,,no,no,,0.421,0.317,0.022,0.022,0.0,,,0.173,0.053,0.36,2.7,0.606,High,5068614,1000346,3620273,3380.0,d699
+Gonda,Uttar Pradesh,High,High,High,Not prone / not listed,Low,Medium,Not prone / not listed,4,17.29,,no,no,,0.314,0.259,0.011,0.011,0.0,,,0.2,0.052,0.44,3.2,0.642,High,4093843,734424,3367813,3968.0,d700
+Gorakhpur,Uttar Pradesh,High,High,High,Not prone / not listed,High,Medium,Not prone / not listed,4,45.74,,no,no,,0.366,0.249,0.022,0.022,0.0,,,0.28,0.08,0.44,3.4,0.5,Medium,6734163,797569,4381448,3330.0,d701
+Hamirpur,Uttar Pradesh,High,Low,High,Not prone / not listed,High,Medium,Not prone / not listed,2,19.41,,yes,no,,0.143,0.024,0.0,0.0,0.0,,,0.16,0.04,0.76,6.3,0.534,Medium,1464866,11579,1019772,3908.0,d702
+Hapur,Uttar Pradesh,Medium,High,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,4,7.71,,no,no,,0.105,0.003,0.0,0.0,0.009,6.7,1956,0.32,0.08,0.56,4.6,0.204,Very low,1518061,7679,2554926,1127.0,d703
+Hardoi,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Low,Medium,Not prone / not listed,3,41.6,,no,no,,0.246,0.184,0.0,0.0,0.0,,,0.18,0.04,0.44,3.2,0.685,Very high,3008965,253141,4080902,5988.0,d704
+Hathras,Uttar Pradesh,Medium,Medium,Low,Not prone / not listed,Low,Medium,Not prone / not listed,3,2.18,,no,no,,0.086,0.0,0.0,0.0,0.0,6.7,1956,0.328,0.064,0.76,6.2,0.488,Medium,1772259,0,1580411,1782.0,d705
+Jalaun,Uttar Pradesh,High,Low,High,Not prone / not listed,High,High,Not prone / not listed,2,19.36,,yes,no,,0.182,0.041,0.0,0.0,0.0,,,0.331,0.103,0.56,4.5,0.5,Medium,2299905,37184,1688622,4564.0,d706
+Jaunpur,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Medium,Medium,Not prone / not listed,3,29.25,,no,no,,0.32,0.145,0.003,0.003,0.0,,,0.176,0.04,0.48,3.2,0.589,High,6556151,771709,4497898,4034.0,d707
+Jhansi,Uttar Pradesh,Medium,Low,Medium,Not prone / not listed,Medium,High,Not prone / not listed,2,12.02,,no,no,,0.03,0.0,0.0,0.0,0.0,,,0.269,0.06,0.8,7.6,0.457,Medium,3700144,0,1974603,5023.0,d708
+Kannauj,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Medium,Medium,Not prone / not listed,3,27.57,,no,no,,0.116,0.049,0.0,0.0,0.0,,,0.23,0.07,0.56,4.5,0.532,Medium,1432005,31654,1666048,2091.0,d709
+Kanpur Dehat,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Medium,Medium,Not prone / not listed,3,17.13,,no,no,,0.127,0.018,0.0,0.0,0.0,,,0.307,0.073,0.56,4.5,0.628,High,1647946,17835,1783699,3163.0,d710
+Kanpur Nagar,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Medium,Medium,Not prone / not listed,3,34.64,,no,no,,0.212,0.06,0.0,0.0,0.0,,,0.264,0.072,0.32,2.8,0.339,Very low,5287277,217072,4590180,2995.0,d711
+Kasganj,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Medium,Medium,Not prone / not listed,3,35.96,,no,no,,0.269,0.168,0.0,0.0,0.01,6.7,1956,0.248,0.04,0.76,6.2,0.593,High,1262996,93321,1433858,1961.0,d712
+Kaushambi,Uttar Pradesh,High,Low,High,Not prone / not listed,High,Medium,Not prone / not listed,2,37.19,,yes,no,,0.186,0.026,0.0,0.0,0.0,,,0.26,0.04,0.4,3.0,0.727,Very high,2115343,34129,1425378,1809.0,d713
+Kheri,Uttar Pradesh,High,High,Low,Not prone / not listed,High,Medium,Not prone / not listed,4,,,no,no,,0.199,0.115,0.0,0.0,0.013,6.2,1966,0.108,0.04,0.36,2.8,0.676,Very high,3989486,231203,4010258,7673.0,d714
+Kushinagar,Uttar Pradesh,Medium,High,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,4,14.99,,no,no,,0.375,0.314,0.022,0.022,0.001,,,0.248,0.06,0.5,3.1,0.61,High,3796516,1134927,3576594,2902.0,d715
+Lalitpur,Uttar Pradesh,High,Low,Low,Not prone / not listed,Low,Severe,Not prone / not listed,2,0.28,,no,yes,,0.017,0.0,0.0,0.0,0.0,,,0.18,0.03,0.7,6.4,0.624,High,2107542,0,1222197,5048.0,d716
+Lucknow,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Low,Medium,Not prone / not listed,3,28.7,,no,no,,0.121,0.001,0.0,0.0,0.0,,,0.22,0.1,0.32,2.8,0.314,Very low,9311818,6480,4551341,2528.0,d717
+Mahoba,Uttar Pradesh,High,Low,Low,Not prone / not listed,High,High,Not prone / not listed,2,1.61,,yes,no,,0.02,0.0,0.0,0.0,0.0,,,0.271,0.046,0.7,5.6,0.598,High,1404080,0,977238,3255.0,d718
+Mahrajganj,Uttar Pradesh,High,High,Medium,Not prone / not listed,High,Medium,Not prone / not listed,4,6.45,,no,no,,0.306,0.052,0.022,0.022,0.005,,,0.263,0.126,0.48,3.5,0.644,High,2838439,123136,2739457,2944.0,d719
+Mainpuri,Uttar Pradesh,Medium,Medium,Medium,Not prone / not listed,High,Medium,Not prone / not listed,3,9.27,,no,no,,0.146,0.004,0.0,0.0,0.0,,,0.331,0.116,0.693,6.2,0.51,Medium,2135005,5118,1919448,2740.0,d720
+Mathura,Uttar Pradesh,High,High,High,Not prone / not listed,Medium,Medium,Not prone / not listed,4,29.1,,no,no,,0.143,0.003,0.0,0.0,0.0,6.7,1956,0.35,0.07,0.64,5.0,0.436,Low,4491094,120,2539755,3342.0,d721
+Mau,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Low,Medium,Not prone / not listed,3,48.63,,no,no,,0.469,0.467,0.022,0.022,0.0,,,0.205,0.04,0.44,3.4,0.527,Medium,3288014,1097641,2248778,1738.0,d722
+Meerut,Uttar Pradesh,Medium,High,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,4,5.83,,no,no,,0.124,0.056,0.0,0.0,0.006,6.7,1956,0.287,0.06,0.56,4.6,0.274,Very low,4441802,24936,3362809,2564.0,d723
+Mirzapur,Uttar Pradesh,High,Medium,High,Not prone / not listed,High,Medium,Not prone / not listed,3,47.02,,yes,no,,0.119,0.063,0.0,0.0,0.0,,,0.253,0.033,0.36,2.4,0.653,High,3813215,304099,2453254,4416.0,d724
+Moradabad,Uttar Pradesh,High,High,High,Not prone / not listed,Low,Medium,Not prone / not listed,4,19.48,,no,no,,0.06,0.0,0.0,0.0,0.019,,,0.2,0.02,0.56,4.1,0.457,Medium,2874696,0,2912798,2267.0,d725
+Muzaffarnagar,Uttar Pradesh,Medium,High,Low,Not prone / not listed,Low,Medium,Not prone / not listed,4,4.14,,no,no,,0.106,0.068,0.0,0.0,0.002,,,0.24,0.02,0.44,2.9,0.369,Low,2833041,25064,2753413,2697.0,d726
+Pilibhit,Uttar Pradesh,Medium,High,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,4,10.44,,no,no,,0.086,0.001,0.0,0.0,0.01,6.0,1966,0.18,0.053,0.32,2.6,0.568,High,1970730,369,2161149,3781.0,d727
+Pratapgarh,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Low,Medium,Not prone / not listed,3,24.11,,no,no,,0.103,0.008,0.0,0.0,0.0,,,0.2,0.04,0.4,3.0,0.622,High,4917540,13810,3212902,3717.0,d728
+Prayagraj,Uttar Pradesh,High,Medium,High,Not prone / not listed,Severe,Medium,Not prone / not listed,3,32.94,,yes,no,,0.18,0.052,0.0,0.0,0.0,,,0.291,0.056,0.52,4.2,0.545,Medium,9016914,571559,6123950,5454.0,d729
+Rae Bareli,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Low,Medium,Not prone / not listed,3,35.51,,no,no,,0.145,0.011,0.0,0.0,0.0,,,0.325,0.125,0.4,3.0,0.686,Very high,3608620,10931,2905128,3938.0,d730
+Rampur,Uttar Pradesh,Medium,High,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,4,12.89,,no,no,,0.099,0.001,0.0,0.0,0.016,,,0.227,0.053,0.4,2.9,0.482,Medium,2601208,8,2141963,2366.0,d731
+Saharanpur,Uttar Pradesh,Medium,High,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,4,7.43,,no,no,,0.043,0.0,0.0,0.0,0.01,,,0.2,0.02,0.44,2.9,0.437,Low,3890128,0,3454686,3721.0,d732
+Sambhal,Uttar Pradesh,Medium,High,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,4,14.99,,no,no,,0.116,0.018,0.0,0.0,0.016,6.7,1956,0.268,0.096,0.56,4.1,0.491,Medium,1797623,4104,2596195,2408.0,d733
+Sant Kabir Nagar,Uttar Pradesh,High,High,High,Not prone / not listed,Low,Medium,Not prone / not listed,4,32.19,,no,no,,0.394,0.253,0.022,0.022,0.0,,,0.253,0.027,0.44,3.4,0.609,High,2039081,402029,1742677,1640.0,d734
+Shahjahanpur,Uttar Pradesh,High,High,High,Not prone / not listed,Low,Medium,Not prone / not listed,4,23.73,,no,no,,0.269,0.248,0.0,0.0,0.003,,,0.26,0.077,0.44,3.5,0.589,High,2778298,442056,2786296,4314.0,d735
+Shamli,Uttar Pradesh,Medium,High,Medium,Not prone / not listed,Low,Medium,Not prone / not listed,4,13.52,,no,no,,0.096,0.002,0.0,0.0,0.008,,,0.222,0.044,0.44,2.9,0.369,Low,1253593,728,1329867,1305.0,d736
+Shrawasti,Uttar Pradesh,High,High,High,Not prone / not listed,Low,Medium,Not prone / not listed,4,18.75,,no,no,,0.402,0.414,0.021,0.021,0.013,6.2,1918,0.085,0.005,0.44,3.2,0.725,Very high,1180505,523750,866828,1931.0,d737
+Siddharthnagar,Uttar Pradesh,High,High,High,Not prone / not listed,Low,Medium,Not prone / not listed,4,21.86,,no,no,,0.311,0.08,0.022,0.022,0.005,,,0.243,0.043,0.48,3.3,0.612,High,2395020,147761,2608006,2897.0,d738
+Sitapur,Uttar Pradesh,High,High,High,Not prone / not listed,Low,Medium,Not prone / not listed,4,16.8,,no,no,,0.3,0.29,0.0,0.0,0.0,,,0.219,0.045,0.44,3.2,0.736,Very high,3459313,653903,4478199,5777.0,d739
+Sonbhadra,Uttar Pradesh,High,Medium,Medium,Not prone / not listed,Severe,Medium,Not prone / not listed,3,13.56,,yes,no,,0.012,0.0,0.0,0.0,0.0,,,0.227,0.024,0.35,2.5,0.719,Very high,3992882,162,1922702,6886.0,d740
+Sultanpur,Uttar Pradesh,Medium,Medium,High,Not prone / not listed,Low,Medium,Not prone / not listed,3,18.75,,no,no,,0.144,0.007,0.001,0.001,0.0,,,0.24,0.057,0.44,3.1,0.64,High,3313542,10068,2311464,2684.0,d741
+Unnao,Uttar Pradesh,High,Medium,Severe,Not prone / not listed,Low,Medium,Not prone / not listed,3,53.36,,no,no,,0.231,0.141,0.0,0.0,0.0,,,0.259,0.104,0.413,2.9,0.658,High,2890923,219660,3128632,4569.0,d742
+Varanasi,Uttar Pradesh,High,Medium,High,Not prone / not listed,Severe,Medium,Not prone / not listed,3,44.72,,yes,no,,0.311,0.089,0.004,0.004,0.0,,,0.193,0.027,0.42,2.9,0.388,Low,5959634,209787,3614126,1536.0,d743
+Almora,Uttarakhand,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,1.13,,no,no,81,0.0,0.0,0.0,0.0,0.237,7.0,1999,0.12,0.0,0.0,0.0,0.385,Low,789107,0,625158,3150.0,d744
+Bageshwar,Uttarakhand,High,Severe,Low,Not prone / not listed,Low,Low,High,5,1.81,,no,no,50,0.0,0.0,0.0,0.0,0.326,7.0,1999,0.12,0.0,0.0,0.0,0.415,Low,354627,0,253514,2229.0,d745
+Chamoli,Uttarakhand,Severe,Severe,Low,Not prone / not listed,Low,Low,Severe,5,1.33,,no,no,19,0.0,0.0,0.005,0.005,0.248,7.0,1999,0.18,0.04,0.0,0.0,0.395,Low,485502,0,392327,7821.0,d746
+Champawat,Uttarakhand,High,Severe,Low,Not prone / not listed,Low,Low,High,5,2.63,,no,no,65,0.0,0.0,0.0,0.0,0.325,7.0,1916,0.24,0.04,0.2,1.3,0.433,Low,324075,0,335813,1769.0,d747
+Dehradun,Uttarakhand,High,High,Medium,Not prone / not listed,Medium,Low,High,4,5.08,,no,no,29,0.001,0.0,0.0,0.0,0.09,6.8,1991,0.213,0.013,0.12,0.6,0.203,Very low,2314225,0,1683513,3100.0,d748
+Haridwar,Uttarakhand,Medium,High,Medium,Not prone / not listed,Low,Medium,Medium,4,7.56,,no,no,146,0.04,0.01,0.0,0.0,0.026,6.8,1991,0.2,0.023,0.44,2.9,0.337,Very low,1638261,4279,1801968,2285.0,d749
+Nainital,Uttarakhand,High,High,Low,Not prone / not listed,High,Low,High,4,2.53,,no,no,68,0.001,0.0,0.0,0.0,0.119,7.0,1999,0.224,0.04,0.0,0.0,0.302,Very low,1375323,0,921838,3990.0,d750
+Pauri Garhwal,Uttarakhand,Severe,Severe,Low,Not prone / not listed,Low,Low,Severe,5,2.47,,no,no,23,0.0,0.0,0.0,0.0,0.133,6.8,1999,0.2,0.044,0.0,0.0,0.345,Low,848230,0,682089,5280.0,d751
+Pithoragarh,Uttarakhand,High,Severe,Low,Not prone / not listed,Low,Low,Medium,5,1.83,,no,no,86,0.0,0.0,0.016,0.016,0.361,7.0,1999,0.291,0.08,0.0,0.0,0.398,Low,577779,0,482652,7233.0,d752
+Rudraprayag,Uttarakhand,Severe,Severe,Low,Not prone / not listed,Low,Low,Severe,5,1.03,,no,no,1,0.0,0.0,0.0,0.0,0.225,6.8,1991,0.26,0.06,0.0,0.0,0.362,Low,233358,0,260857,1988.0,d753
+Tehri Garhwal,Uttarakhand,Severe,Severe,Low,Not prone / not listed,Low,Low,Severe,5,1.34,,no,no,2,0.0,0.0,0.0,0.0,0.197,6.8,1991,0.22,0.03,0.0,0.0,0.369,Low,619587,0,634101,3909.0,d754
+Udham Singh Nagar,Uttarakhand,Medium,High,Medium,Not prone / not listed,Low,Low,Medium,4,5.06,,no,no,147,0.014,0.0,0.0,0.0,0.039,7.0,1966,0.23,0.037,0.184,1.4,0.363,Low,2150057,0,1585805,2671.0,d755
+Uttarkashi,Uttarakhand,Severe,Severe,Low,Not prone / not listed,Medium,Low,Severe,5,0.6,,no,no,21,0.0,0.0,0.0,0.0,0.208,6.8,1991,0.218,0.044,0.02,0.1,0.429,Low,295954,0,335192,7983.0,d756
+Alipur Duar,West Bengal,High,Severe,Medium,Not prone / not listed,Medium,Low,Not prone / not listed,5,9.41,,no,no,,0.022,0.0,0.0,0.0,0.125,7.0,1980,0.04,0.0,0.0,0.0,0.699,Very high,1845035,0,1739744,2800.0,d757
+Bankura,West Bengal,Medium,Medium,Low,Not prone / not listed,High,Medium,Not prone / not listed,3,4.51,,yes,no,,0.171,0.152,0.066,0.052,0.0,,,0.093,0.0,0.28,1.6,0.749,Very high,4838198,814920,3571966,6885.0,d758
+Birbhum,West Bengal,Medium,Medium,Medium,Not prone / not listed,Medium,High,Not prone / not listed,3,9.84,,no,yes,,0.363,0.334,0.069,0.04,0.0,,,0.272,0.016,0.24,1.4,0.723,Very high,4566986,1345283,3495995,4549.0,d759
+Dakshin Dinajpur,West Bengal,High,High,High,Not prone / not listed,Low,Low,Not prone / not listed,4,23.16,,no,no,,0.688,0.829,0.006,0.0,0.035,,,0.38,0.08,0.0,0.0,0.636,High,2525759,1943460,1729384,2234.0,d760
+Darjiling,West Bengal,High,High,Low,Not prone / not listed,Low,Low,High,4,3.73,,no,no,35,0.007,0.0,0.0,0.0,0.29,6.9,2011,0.06,0.0,0.0,0.0,0.509,Medium,2237006,0,1176425,2051.0,d761
+Haora,West Bengal,High,Medium,High,High,Low,Low,Not prone / not listed,3,36.13,P2,no,no,,0.752,0.9,0.114,0.093,0.002,,,0.08,0.04,0.04,0.2,0.308,Very low,4811493,4463118,4788583,1468.0,d762
+Hugli,West Bengal,Medium,Medium,Low,Medium,Medium,High,Not prone / not listed,3,,P3,no,yes,,0.672,0.868,0.116,0.09,0.002,,,0.12,0.04,0.04,0.2,0.413,Low,6670711,5259330,5519038,3159.0,d763
+Jalpaiguri,West Bengal,Medium,High,Medium,Not prone / not listed,Medium,Low,Not prone / not listed,4,14.55,,no,no,,0.114,0.022,0.0,0.0,0.201,6.1,1980,0.08,0.08,0.0,0.0,0.696,Very high,3745241,69145,2110730,3430.0,d764
+Jhargram,West Bengal,Medium,Medium,Low,Not prone / not listed,High,Low,Not prone / not listed,3,4.86,,yes,no,,0.279,0.235,0.112,0.083,0.0,,,0.1,0.0,0.28,1.3,0.649,High,1505407,455203,1949950,3100.0,d765
+Kalimpong,West Bengal,Medium,High,Low,Not prone / not listed,Low,Low,Not prone / not listed,4,1.48,,no,no,,0.0,0.0,0.0,0.0,0.287,6.9,2011,0.0,0.0,0.0,0.0,0.503,Medium,369125,0,629807,1093.0,d766
+Koch Bihar,West Bengal,High,Severe,High,Not prone / not listed,Medium,Low,Not prone / not listed,5,30.33,,no,no,,0.222,0.125,0.0,0.0,0.082,7.0,1980,0.084,0.0,0.0,0.0,0.666,Very high,4091673,523640,2715596,3355.0,d767
+Kolkata,West Bengal,Severe,Medium,Severe,Severe,Medium,High,Not prone / not listed,3,69.73,P1,no,yes,,0.705,0.983,0.147,0.128,0.016,,,0.2,0.04,0.04,0.2,0.099,Very low,3650202,3608017,4589442,208.0,d768
+Maldah,West Bengal,High,High,High,Not prone / not listed,Low,Low,Not prone / not listed,4,37.64,,no,no,,0.427,0.439,0.024,0.012,0.037,,,0.247,0.04,0.0,0.0,0.715,Very high,4049747,1460547,3961997,3604.0,d769
+Murshidabad,West Bengal,Medium,Medium,High,Not prone / not listed,Low,Medium,Not prone / not listed,3,29.5,,no,no,,0.675,0.833,0.085,0.032,0.004,,,0.19,0.053,0.24,1.4,0.588,High,6204984,4814579,7085513,5351.0,d770
+Nadia,West Bengal,High,Medium,High,Not prone / not listed,High,High,Not prone / not listed,3,15.02,,no,yes,,0.624,0.821,0.111,0.056,0.002,,,0.173,0.08,0.16,0.6,0.516,Medium,5722522,4007777,5114714,3893.0,d771
+North Twenty-Four Parganas,West Bengal,Severe,High,High,Severe,Medium,High,Not prone / not listed,4,38.8,P1,no,yes,,0.588,0.754,0.163,0.127,0.017,,,0.143,0.04,0.04,0.2,0.342,Very low,9239341,6832701,6765724,3995.0,d772
+Paschim Barddhaman,West Bengal,Medium,Medium,Medium,Medium,Medium,Medium,Not prone / not listed,3,10.91,P3,no,no,,0.152,0.084,0.061,0.043,0.0,,,0.2,0.01,0.28,1.6,0.547,Medium,4426723,266839,1760280,1610.0,d773
+Paschim Medinipur,West Bengal,Severe,Medium,Low,Severe,High,High,Not prone / not listed,3,,P1,yes,yes,,0.484,0.57,0.101,0.085,0.0,,,0.117,0.003,0.2,1.0,0.648,High,6146046,3316415,3965376,6275.0,d774
+Purba Barddhaman,West Bengal,Medium,Medium,Medium,Medium,Medium,High,Not prone / not listed,3,11.83,P3,no,yes,,0.63,0.84,0.104,0.074,0.0,,,0.152,0.059,0.22,1.3,0.545,Medium,6017788,5152696,5935015,5403.0,d775
+Purba Medinipur,West Bengal,Severe,Medium,High,Severe,High,Low,Not prone / not listed,3,43.24,P1,yes,no,,0.699,0.843,0.141,0.126,0.001,,,0.113,0.0,0.14,0.7,0.434,Low,5423668,4340462,4917363,3966.0,d776
+Puruliya,West Bengal,High,Medium,Low,Not prone / not listed,Severe,High,Not prone / not listed,3,4.87,,yes,yes,,0.007,0.0,0.051,0.039,0.0,,,0.124,0.014,0.36,2.1,0.815,Very high,3117153,0,2952106,6257.0,d777
+South 24parganas,West Bengal,Severe,High,Severe,Severe,Medium,High,Not prone / not listed,4,69.73,P1,no,yes,,0.483,0.533,0.225,0.16,0.025,,,0.11,0.022,0.04,0.2,0.461,Medium,8414573,7122237,11121056,7754.0,d778
+Uttar Dinajpur,West Bengal,High,High,High,Not prone / not listed,Low,Low,Not prone / not listed,4,28.09,,no,no,,0.592,0.723,0.0,0.0,0.076,,,0.152,0.008,0.01,0.1,0.74,Very high,3727172,2589474,2898397,3136.0,d779
